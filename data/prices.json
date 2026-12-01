@@ -1,73 +1,73 @@
 {
-  "lastUpdated": "2026-11-28T06:35:05Z",
-  "displayDate": "sabado 28 de noviembre, 2026",
+  "lastUpdated": "2026-12-01T00:39:19Z",
+  "displayDate": "lunes 30 de noviembre, 2026",
   "binance": {
-    "buy": 11.98,
-    "sell": 12.03,
+    "buy": 12.0,
+    "sell": 12.04,
     "available": true,
     "source": "binance_p2p"
   },
   "eldorado": {
-    "buy": 12.1,
-    "sell": 11.91,
+    "buy": 12.09,
+    "sell": 11.99,
     "available": true,
     "source": "api_dbb_eldorado"
   },
   "takenos": {
-    "buy": 12.26,
-    "sell": 11.87,
+    "buy": 12.27,
+    "sell": 11.88,
     "available": true,
     "source": "api_dbb_takenos"
   },
   "wallbit": {
-    "buy": 12.19,
-    "sell": 11.84,
+    "buy": 12.2,
+    "sell": 11.85,
     "available": true,
     "source": "api_dbb_wallbit"
   },
   "airtm": {
-    "buy": 12.25,
-    "sell": 11.73,
+    "buy": 12.26,
+    "sell": 11.74,
     "available": true,
     "source": "api_dbb_airtm"
   },
   "bybit": {
-    "buy": 12.04,
-    "sell": 11.96,
+    "buy": 12.02,
+    "sell": 12.02,
     "available": true,
     "source": "api_dbb_bybit"
   },
   "saldoar": {
-    "buy": 12.07,
-    "sell": 11.78,
+    "buy": 12.28,
+    "sell": 11.96,
     "available": true,
     "source": "api_dbb_saldoar"
   },
   "bcb": {
     "officialBuy": 11.9,
     "officialSell": 11.9,
-    "referentialBuy": 11.98,
-    "referentialSell": 12.03,
+    "referentialBuy": 12.0,
+    "referentialSell": 12.04,
     "vrdBuy": 9.79,
     "vrdSell": 10.0,
     "source": "api_dbb_officialRate",
-    "fetchedAt": "2026-11-28T06:34:59Z"
+    "fetchedAt": "2026-12-01T00:39:10Z"
   },
   "banks": [
     {
-      "name": "BNB",
-      "buy": 11.9,
+      "name": "Banco Fortaleza",
+      "buy": 11.6,
       "sell": 12.2
     },
     {
-      "name": "Banco Fortaleza",
-      "buy": 11.55,
-      "sell": 12.15
+      "name": "BCP",
+      "buy": 11.4,
+      "sell": 12.2
     },
     {
-      "name": "BCP",
-      "buy": 11.35,
-      "sell": 12.15
+      "name": "BNB",
+      "buy": 11.2,
+      "sell": 12.2
     },
     {
       "name": "Banco Bisa",
@@ -86,8 +86,8 @@
     },
     {
       "name": "Banco Unión",
-      "buy": 10.85,
-      "sell": 12.15
+      "buy": 10.9,
+      "sell": 12.2
     },
     {
       "name": "Mercantil Santa Cruz",
@@ -96,8 +96,8 @@
     },
     {
       "name": "BancoSol",
-      "buy": 10.67,
-      "sell": 12.1
+      "buy": 10.71,
+      "sell": 12.15
     },
     {
       "name": "Banco Ganadero",
@@ -108,80 +108,80 @@
   "news": [
     {
       "source": "La Razón",
-      "title": "Aprehenden a un exjefe de la FELCN por el caso ‘Roma’",
-      "desc": "El comandante de la Policía, general Adrián Álvarez, confirmó la aprehensión del exjefe antidrogas Ángel Morales.\nThe post Aprehenden a un exjefe de la FELCN por el caso ‘Roma’ appeared first on La Ra…",
-      "link": "https://larazon.bo/nacional/2026/11/27/aprehenden-a-un-exjefe-de-la-felcn-por-el-caso-roma/",
-      "date": "2026-11-28T02:44:30Z"
+      "title": "Fiscalía aún no resuelve pedido de protección para Quiroga en caso AISEM",
+      "desc": "El abogado Eduardo León afirmó que su solicitud ya cumplió los requisitos exigidos y cuestionó la demora en la respuesta del Ministerio Público.\nThe post Fiscalía aún no resuelve pedido de protección …",
+      "link": "https://larazon.bo/nacional/2026/11/30/fiscalia-aun-no-resuelve-pedido-de-proteccion-para-quiroga-en-caso-aisem/",
+      "date": "2026-12-01T00:38:08Z"
+    },
+    {
+      "source": "El Deber",
+      "title": "El clásico cruceño deja seis suspendidos y multas para Blooming y Oriente",
+      "desc": "El clásico cruceño deja seis suspendidos y multas para Blooming y Oriente. El Tribunal de Disciplina de la FBF sancionó con dos partidos de suspensión a tres jugadores de Blooming y tres del refinero.…",
+      "link": "https://eldeber.com.bo/deportes/clasico-cruceno-deja-seis-suspendidos-multas-blooming-oriente_1796085113",
+      "date": "2026-12-01T00:31:53Z"
     },
     {
       "source": "La Razón",
-      "title": "Sucre: AAPS fiscaliza a ELAPAS durante el restablecimiento del servicio de agua potable",
-      "desc": "La entidad señaló que realiza la verificación de las condiciones de tratamiento y distribución del agua a la población.\nThe post Sucre: AAPS fiscaliza a ELAPAS durante el restablecimiento del servicio…",
-      "link": "https://larazon.bo/ciudades/2026/11/27/sucre-aaps-fiscaliza-a-elapas-durante-el-restablecimiento-del-servicio-de-agua-potable/",
-      "date": "2026-11-28T01:48:14Z"
-    },
-    {
-      "source": "El Deber",
-      "title": "La COB culmina su marcha en La Paz y deja en manos de sus bases las próximas movilizaciones",
-      "desc": "La movilización descendió desde El Alto en rechazo al incremento del diésel, la descentralización de los institutos técnicos y otras medidas del Gobierno. Mario Argollo anunció gestiones para liberar …",
-      "link": "https://eldeber.com.bo/la-paz/cob-culmina-marcha-paz-deja-manos-bases-proximas-movilizaciones_1795830165",
-      "date": "2026-11-28T01:42:45Z"
-    },
-    {
-      "source": "El Deber",
-      "title": "Aprehenden al director de Régimen Penitenciario de Santa Cruz por presuntos cobros irregulares",
-      "desc": "El director de Régimen Penitenciario fue aprehendido tras declarar ante la Fiscalía de Delitos Económicos. La denuncia señala presuntas exigencias de dinero a funcionarios y personas que realizaban tr…",
-      "link": "https://eldeber.com.bo/santa-cruz/aprehenden-director-regimen-penitenciario-santa-cruz-presuntos-cobros-irregulares_1795825547",
-      "date": "2026-11-28T00:25:47Z"
+      "title": "Choferes evalúan continuidad del paro indefinido en un ampliado virtual",
+      "desc": "La dirigencia del sector analiza las medidas de presión y una eventual asistencia al diálogo con el Gobierno por el precio del diésel.\nThe post Choferes evalúan continuidad del paro indefinido en un a…",
+      "link": "https://larazon.bo/economia-y-empresa/2026/11/30/choferes-evaluan-continuidad-del-paro-indefinido-en-un-ampliado-virtual/",
+      "date": "2026-12-01T00:24:19Z"
     },
     {
       "source": "La Razón",
-      "title": "Argollo en el mitin de la COB: ‘Presidente, gobierne escuchando a su pueblo’",
-      "desc": "El máximo ejecutivo de la COB anunció que cuentan con propuestas vinculadas a la educación y el sector minero, desarrolladas por los sectores sociales.\nThe post Argollo en el mitin de la COB: &#8216;P…",
-      "link": "https://larazon.bo/nacional/2026/11/27/argollo-en-el-mitin-de-la-cob-presidente-gobierne-escuchando-a-su-pueblo/",
-      "date": "2026-11-27T23:32:08Z"
-    },
-    {
-      "source": "El Deber",
-      "title": "Bolivia y Perú sellan cuatro acuerdos y reactivan sus relaciones diplomáticas tras cinco años",
-      "desc": "El presidente boliviano calificó de exitoso el encuentro binacional en Lima, donde se firmaron cuatro acuerdos y se retomaron las relaciones diplomáticas tras cinco años de distanciamiento. También pl…",
-      "link": "https://eldeber.com.bo/pais/bolivia-peru-sellan-cuatro-acuerdos-reactivan-relaciones-diplomaticas-cinco-anos_1795820966",
-      "date": "2026-11-27T23:09:26Z"
-    },
-    {
-      "source": "El Deber",
-      "title": "La reserva de Oriente emprende rumbo a Potosí la noche de este viernes",
-      "desc": "El equipo refinero viajará a las 23:30 hasta Sucre y luego continuará por tierra para enfrentar este sábado a Nacional Potosí, por la fecha 27 del torneo Todos contra Todos.",
-      "link": "https://eldeber.com.bo/deportes/reserva-oriente-emprende-rumbo-potosi-noche-este-viernes_1795819880",
-      "date": "2026-11-27T22:52:03Z"
+      "title": "Prudencio Flores renuncia a la Procuraduría tras críticas por el caso Hotel Las Américas",
+      "desc": "El exfiscal fue señalado por el sobreviviente Elöd Tóásó por su participación en la investigación del operativo policial de 2009.\nThe post Prudencio Flores renuncia a la Procuraduría tras críticas por…",
+      "link": "https://larazon.bo/nacional/2026/11/30/prudencio-flores-renuncia-a-la-procuraduria-tras-criticas-por-el-caso-hotel-las-americas/",
+      "date": "2026-12-01T00:17:59Z"
     },
     {
       "source": "La Razón",
-      "title": "CNI y su par de Perú acuerdan impulsar inversiones y negocios industriales entre ambos países",
-      "desc": "El convenio tendrá una vigencia de dos años y contempla ruedas de negocios, misiones empresariales, cooperación tecnológica e intercambio de conocimientos\nThe post CNI y su par de Perú acuerdan impuls…",
-      "link": "https://larazon.bo/economia-y-empresa/2026/11/27/cni-y-su-par-de-peru-acuerdan-impulsar-inversiones-y-negocios-industriales-entre-ambos-paises/",
-      "date": "2026-11-27T22:48:33Z"
-    },
-    {
-      "source": "La Razón",
-      "title": "Multarán a los que dejen basura en la calle en Santa Cruz",
-      "desc": "Las multas definidas en la nueva ley municipal van desde los 1.600 hasta más de 100.000 bolivianos\nThe post Multarán a los que dejen basura en la calle en Santa Cruz appeared first on La Razón.",
-      "link": "https://larazon.bo/ciudades/2026/11/27/multaran-a-los-que-dejen-basura-en-la-calle-en-santa-cruz/",
-      "date": "2026-11-27T22:48:09Z"
+      "title": "Educación expondrá presupuesto escolar en foro de la CBDE",
+      "desc": "La actividad cobra urgencia luego de que el propio Ministerio difundiera los resultados de la evaluación regional ERCE 2023 de la Unesco.\nThe post Educación expondrá presupuesto escolar en foro de la …",
+      "link": "https://larazon.bo/sociedad/2026/11/30/educacion-expondra-presupuesto-escolar-en-foro-de-la-cbde/",
+      "date": "2026-11-30T23:10:38Z"
     },
     {
       "source": "El Deber",
-      "title": "Bolivia y Perú buscan abrir más negocios e inversiones",
-      "desc": "Los gobiernos presentaron 48 propuestas, de las cuales 33 ya fueron consensuadas. El objetivo es convertir los acuerdos en proyectos de comercio, infraestructura, seguridad y desarrollo productivo.",
-      "link": "https://eldeber.com.bo/economia/bolivia-peru-buscan-abrir-negocios-inversiones_1795819130",
-      "date": "2026-11-27T22:38:50Z"
+      "title": "Choferes de Bolivia definen, vía on line, si continúan o suspenden sus movilizaciones",
+      "desc": "El sector estaba convocado para este lunes a las 14:00, a un encuentro con el gobierno nacional, pero determinaron no acudir",
+      "link": "https://eldeber.com.bo/pais/choferes-bolivia-definen-via-on-line-si-continuan-suspenden-movilizaciones_1796079829",
+      "date": "2026-11-30T23:03:49Z"
     },
     {
-      "source": "Google — FMI Bolivia",
-      "title": "El FMI aprueba a Bolivia y analiza dar otro crédito - Correo del Sur",
-      "desc": "El FMI aprueba a Bolivia y analiza dar otro crédito&nbsp;&nbsp;Correo del Sur",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQ0Z3SUlDcDZuZlhZNk5tSlBEeW5PUHVvM3NfUUd2U0ZHTmdZMjc4RS1hMkNCemNsZ2piLVdNNVppcFFKYjNDSHA4YkFsTE9JSnBmUUFrblAyUW9OallWdms3N183Z0hJTXBudnU0TDVKZEdSdFdlRWF3SW9EaXExVEtEVWV3ckVPQmYxN0doR3BneGlRU0laUEwwWEJKUnMx?oc=5",
-      "date": "2026-11-27T08:23:00Z"
+      "source": "El Deber",
+      "title": "Deflagración de gas en el penal de San Pedro deja tres internos heridos",
+      "desc": "Los tres heridos fueron trasladados desde el penal paceño a diferentes centros médicos de la ciudad para recibir atención médica",
+      "link": "https://eldeber.com.bo/la-paz/deflagracion-gas-penal-san-pedro-deja-tres-internos-heridos_1796079219",
+      "date": "2026-11-30T22:53:39Z"
+    },
+    {
+      "source": "El Deber",
+      "title": "Gobierno ofrece fondo de garantía y crédito productivo a choferes",
+      "desc": "Ambos beneficios tienen tasas de interés del 12% y 6,5% y busca fortalecer la actividad de miles de transportistas.",
+      "link": "https://eldeber.com.bo/bolivia/gobierno-ofrece-fondo-garantia-credito-productivo-choferes_1796077829",
+      "date": "2026-11-30T22:30:29Z"
+    },
+    {
+      "source": "El Deber",
+      "title": "Funcionaria de la Magistratura irá ante el juez por el secuestro de una mujer y sus tres hijos",
+      "desc": "Cuatro personas fueron aprehendidas por este caso. Una de ellas trabaja como personal de apoyo en el Consejo de la Magistratura de Santa Cruz. La Fiscalía amplió la investigación contra estas personas…",
+      "link": "https://eldeber.com.bo/santa-cruz/funcionaria-magistratura-ira-juez-secuestro-mujer-tres-hijos_1796076700",
+      "date": "2026-11-30T22:11:40Z"
+    },
+    {
+      "source": "Google — Dólar Bolivia",
+      "title": "BCB fija el tipo de cambio en Bs. 11,90 por dólar - La Patria Bolivia",
+      "desc": "BCB fija el tipo de cambio en Bs. 11,90 por dólar&nbsp;&nbsp;La Patria Bolivia",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcUNoRkhrQ0JfS3NuT3FQT1ZsRmZINjNub0IzdDBiQjh4cjk1ejN4RER4b29YeXlCQWN3Y0Zpa3NDVHZHaWxYM19LZTBaMXBUYzFmdnFmb2ZDZ0g1TzlsZ2VKQWlTT1VNME5ETHVyUWdOOUxmbGJGaGd1dVg2SUxhTA?oc=5",
+      "date": "2026-11-28T19:06:42Z"
+    },
+    {
+      "source": "Google — Dólar Bolivia",
+      "title": "Banco Central de Bolivia vende $us 35 millones a bancos a un tipo de cambio inferior al de la cotización diaria - ANF Agencia de Noticias Fides Bolivia",
+      "desc": "Banco Central de Bolivia vende $us 35 millones a bancos a un tipo de cambio inferior al de la cotización diaria&nbsp;&nbsp;ANF Agencia de Noticias Fides Bolivia",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQ2JTRVUzMjh5MDQ5UEpCakdyX2QzYTZseTREQUZCRW1kdEM0LUFENUtjRGZJTmo2YjVWOGt4eGFha19Hekc5dWc3RHdHZWQ3TmZoMUtMbGI2VmFTQUN2MkZZTFJleEtyWkNFWmtwM2ttZVJVaG9GR2JkeENkdGxGbXFnWHl6Y2d2Z1Y2TkNqTUJnMDdGSGhHNzBOR0hfejh4d2NNb21GUjB5c2lHNC1XaTJ0NGctVTJwYUxrUktad0FUUUV5eUxCRDhvRVZDdURnY3hHTS1VOXZ6X1ZiT2RrcjFQRQ?oc=5",
+      "date": "2026-11-28T09:20:59Z"
     },
     {
       "source": "Google — FMI Bolivia",
@@ -199,10 +199,17 @@
     },
     {
       "source": "Google — FMI Bolivia",
+      "title": "FMI aprueba aplicación de reformas en Bolivia y analiza segundo desembolso de $us 212 millones - Correo del Sur",
+      "desc": "FMI aprueba aplicación de reformas en Bolivia y analiza segundo desembolso de $us 212 millones&nbsp;&nbsp;Correo del Sur",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZUREUEJ1WTdYVzlDZ0FOb1VoekZmdWYwUFlTTVlSZTJnZnBSc1k5djlZSUlJUjd5YjNmaUQza3JmOTUxNG1NbXNtWXNnM0NtM1FaenAycWhpdjBtVTF1S3JhM1hwa1NRVVdmS25LbGRTOVI5S3FORkFNbzFhSDhFVU9McmktT0VOM1l0bVlUa192a0s5cVREX1E0TEZ3dkQxTTlGZS1jVDc3OWNjRFcxU3E1TGdULU1YU3JnakdnZ1NrZjU0Zm5vOElwd1RoT0QxUlhnNVd3VzQ?oc=5",
+      "date": "2026-11-26T16:28:00Z"
+    },
+    {
+      "source": "Google — FMI Bolivia",
       "title": "Bolivia y FMI analizan políticas para segundo desembolso - La Patria Bolivia",
       "desc": "Bolivia y FMI analizan políticas para segundo desembolso&nbsp;&nbsp;La Patria Bolivia",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMlRxZHhzbVBLdEZ0V1dwZE85M0t2MEtQQnhibXZsZkVwNGU2VXVLeUlKdHZ4WHNrNGFQTkFwSXBvVTFPdGhGZ1NmSE9BYjJRUXNRQVVWOUlFY1JuSzZhRl9aMjhNRkJZV0FtQTlHM09MREFJdUI1d2EwOUJ6RkJiakU5b1pnV2ItSlFGYThrUnBhSl81cGtpOWxTbw?oc=5",
-      "date": "2026-11-26T16:25:21Z"
+      "date": "2026-11-26T16:26:29Z"
     },
     {
       "source": "Google — FMI Bolivia",
@@ -219,13 +226,6 @@
       "date": "2026-11-25T00:33:08Z"
     },
     {
-      "source": "Google — Dólar Bolivia",
-      "title": "Banco Central de Bolivia vende $us 35 millones a bancos a un tipo de cambio inferior al de la cotización diaria - ANF Agencia de Noticias Fides Bolivia",
-      "desc": "Banco Central de Bolivia vende $us 35 millones a bancos a un tipo de cambio inferior al de la cotización diaria&nbsp;&nbsp;ANF Agencia de Noticias Fides Bolivia",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQ2JTRVUzMjh5MDQ5UEpCakdyX2QzYTZseTREQUZCRW1kdEM0LUFENUtjRGZJTmo2YjVWOGt4eGFha19Hekc5dWc3RHdHZWQ3TmZoMUtMbGI2VmFTQUN2MkZZTFJleEtyWkNFWmtwM2ttZVJVaG9GR2JkeENkdGxGbXFnWHl6Y2d2Z1Y2TkNqTUJnMDdGSGhHNzBOR0hfejh4d2NNb21GUjB5c2lHNC1XaTJ0NGctVTJwYUxrUktad0FUUUV5eUxCRDhvRVZDdURnY3hHTS1VOXZ6X1ZiT2RrcjFQRQ?oc=5",
-      "date": "2026-11-24T22:37:15Z"
-    },
-    {
       "source": "Google — FMI Bolivia",
       "title": "Bolivia está cumpliendo indicadores acordados con FMI, espera desembolso en diciembre: banco central - El Nuevo Herald",
       "desc": "Bolivia está cumpliendo indicadores acordados con FMI, espera desembolso en diciembre: banco central&nbsp;&nbsp;El Nuevo Herald",
@@ -233,25 +233,18 @@
       "date": "2026-11-24T16:52:10Z"
     },
     {
-      "source": "Google — Economía Bolivia",
-      "title": "BOLIVIA REDUCE LA INFLACIÓN, MULTIPLICA SUS RESERVAS Y RECUPERA CONFIANZA INTERNACIONAL EN EL PRIMER AÑO DEL GOBIERNO DE RODRIGO PAZ | MEFP - MEFP",
-      "desc": "BOLIVIA REDUCE LA INFLACIÓN, MULTIPLICA SUS RESERVAS Y RECUPERA CONFIANZA INTERNACIONAL EN EL PRIMER AÑO DEL GOBIERNO DE RODRIGO PAZ | MEFP&nbsp;&nbsp;MEFP",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwZEVWZmRzVERvUzZKTzFGZUlIS0swOU5URHVUV3dLOHNPOVhDWWlfQ3lYZjM0c1dmUHNVcjNHQURUSjVpZ2E2d1V4R1N5ZWFNOUZsRDBfdmVsc3M?oc=5",
-      "date": "2026-11-20T12:00:00Z"
-    },
-    {
       "source": "Google — INE inflación",
-      "title": "BOLIVIA REGISTRA UNA VARIACIÓN MENSUAL DEL IPC DE 2,07% EN OCTUBRE DE 2026 - Ine.gob.bo",
-      "desc": "BOLIVIA REGISTRA UNA VARIACIÓN MENSUAL DEL IPC DE 2,07% EN OCTUBRE DE 2026&nbsp;&nbsp;Ine.gob.bo",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOalFIajhuWWFuVmZCblJMZ2FOTEVQMDlQc21ZWWNPOUhzQ240TXY2SHQ3Y3EyOU5qQ3JNQVFHeS10SVVpRlNrVGwyQXVabXFDUXZWM1hlYno4aWJyR0ZZNUY2NzB2TV84cVZXQTV4akpCa19QbVZSSFRLZ3RUSTBpekdhU0N3TU1nWE9QRzRJM0MtNklNY04tYlcyZS1DY1c0MWY1SGpnUy0wdw?oc=5",
-      "date": "2026-11-05T08:00:00Z"
+      "title": "INE: Bolivia registró una inflación de 2,15% en el Índice de Precios al Consumidor - Economy Bolivia",
+      "desc": "INE: Bolivia registró una inflación de 2,15% en el Índice de Precios al Consumidor&nbsp;&nbsp;Economy Bolivia",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNLThXWUVfWmxwbFdJRUdhZ0E4c2Z0bXl2WW0tRlppS19oNVN0dTZKZVF3dVNJc2JUMFhvUy05U0hldkJ2RVZ2aVNRdExBZFUyVjFuYWlIa3FGZnRTOW9hZGFZZTc0ckNhRkVnanY2LWtCWVNreV9wcS01anAwNXREQWEzaWRVZDYxcFc1Sk5iZGJiM1V3TFhXNThnSkloZ0doeWpJcGE0SC1BMDg?oc=5",
+      "date": "2026-11-10T19:20:01Z"
     },
     {
-      "source": "Google — USDT Bolivia",
-      "title": "Deuda de Bolivia superará su PIB: el riesgo de emisión que bitcoin no tiene - CriptoNoticias",
-      "desc": "Deuda de Bolivia superará su PIB: el riesgo de emisión que bitcoin no tiene&nbsp;&nbsp;CriptoNoticias",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZjJRdVZXQmRFZ2hpUGhGdlNZa1J6aEZYYkJCMkhBQmpuMTI5d2FmaHA5bXZiWkRfUWZoZWcxb01VM3NDR0hsQ0ljbkF0S1ZfTWNEYzVONmNZV0l3XzFjUVl6b1B2OGxJVVdNVFlmX1VTdGN4UWM5dHVwZ1U3a21ObTJLbmhKRHVv?oc=5",
-      "date": "2026-10-12T07:00:00Z"
+      "source": "Google — Dólar Bolivia",
+      "title": "¿El dólar seguirá bajando? Así se cotiza la divisa este martes 10 de noviembre en Bolivia - El Deber",
+      "desc": "¿El dólar seguirá bajando? Así se cotiza la divisa este martes 10 de noviembre en Bolivia&nbsp;&nbsp;El Deber",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeGEzZllfYlFEVXVQNkgxTnRtcUxGMnZRRjZrX3FzVEZCcnl6TkhMa0ZHYnhYZm1ObUV1VVVOdWRDOGFVUkM4WEVWaHhxZTAwXzA0VmRrQjJnZXNWMXNOZ1pfRnJLMVRBdnFONklFWnpMMUJWblJrU2g2b3psVUJyVTltY0N6OFotNjF0amJ4SGFoeGtTcDMwaDRMUEhBTXYyX01CVExTSW5MSVpybGhscy1KQjc0dw?oc=5",
+      "date": "2026-11-10T08:00:00Z"
     },
     {
       "source": "Google — BCB reservas",
@@ -268,6 +261,13 @@
       "date": "2026-10-09T07:00:00Z"
     },
     {
+      "source": "Google — Economía Bolivia",
+      "title": "Gobierno de Bolivia confirma segundo desembolso del FMI - La Patria Bolivia",
+      "desc": "Gobierno de Bolivia confirma segundo desembolso del FMI&nbsp;&nbsp;La Patria Bolivia",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOFFUUEhHS3RhMWRkRjhYaDlNNkhBVkV0bEJhM3lMNS1Dd1BaeUtPdExZLTNzWUZULXNWd1BQUFFuaFZXb3d0Rm5uSGZNeDU1X3JOSWFOdTg0cExNaXBDazROMFZSNnVDZ1Q5OElObnFVWUR5WS1HY0xEUzFVTnplbkpleEpCUzNoTnU1OFZlQXRkSy1leURGZXp3?oc=5",
+      "date": "2026-10-07T07:00:00Z"
+    },
+    {
       "source": "Google — INE inflación",
       "title": "EL ÍNDICE DE PRECIOS AL CONSUMIDOR EN BOLIVIA PRESENTÓ UNA VARIACIÓN POSITIVA DE 0,85% EN SEPTIEMBRE DE 2026 - Ine.gob.bo",
       "desc": "EL ÍNDICE DE PRECIOS AL CONSUMIDOR EN BOLIVIA PRESENTÓ UNA VARIACIÓN POSITIVA DE 0,85% EN SEPTIEMBRE DE 2026&nbsp;&nbsp;Ine.gob.bo",
@@ -275,18 +275,18 @@
       "date": "2026-10-05T07:00:00Z"
     },
     {
-      "source": "Google — Dólar Bolivia",
-      "title": "Dólar hoy en Bolivia: precio y cotización de la divisa este martes 22 de septiembre de 2026 - Clarin.com",
-      "desc": "Dólar hoy en Bolivia: precio y cotización de la divisa este martes 22 de septiembre de 2026&nbsp;&nbsp;Clarin.com",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQYjZEQlRZUmFYQlI3NXJFM2lyalZGWEx3LTQzX252SWZUemVzS3RpYlBPNl9wYVdsdGZUMzBWYl9fZURMazNrRk1LbWFwamZlc2RCZ1VnMzEzVzViUjU4LWh6aENieHRiQVBTa0xYaWIwN2NaeXV0cG1URWpwOElZai1kX2dqbk50dW9KSmpHQTRlTElKdzhCQ1RqYzFhZGR1ZFQ4UkVjUC1iRENodHRRTnhiRVJybGxJU01sZ2ZReW9GeEdwd01Yd2l4WDRnNS0wOE44ZHpOTdIB3AFBVV95cUxOeFV0NVBTallqY3gzRHdQWmpHVVJuOEZEcW9OSFhKS1YzVXhIaHZndW5UYnVQNUhuYTd1RTBncVR0ZjllNXdXVE1nM1dKVnI2YldlSGhjbzhEZm5odUgyMkVTbkI0MzkweW5ERkJMU2tpUXVCUlhhRGRKVmoyd1JJSmYzYThOYU1CMXdKX0NxSUxsVVYzbC1jTHRFcFF1c083NW9oVlZEaG9OSy1GZHUxaHRSaGZfY3dhRDNJeWg0NV83bWVBcUVtcGZiT1BQcVo2cW0yWW9nT2ZJZFJW?oc=5",
-      "date": "2026-09-22T07:00:00Z"
+      "source": "Google — USDT Bolivia",
+      "title": "¿Por qué el FMI prefiere USDT en Bolivia pero rechaza bitcoin en El Salvador? - CriptoNoticias",
+      "desc": "¿Por qué el FMI prefiere USDT en Bolivia pero rechaza bitcoin en El Salvador?&nbsp;&nbsp;CriptoNoticias",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSjR1WGJXb2tLRGpQTjRDY0J5YjlMLV93T3FzOGFZczhvdFJYSVY2T3E4Q0tXQXNTSkFzU2xsQVFtcmdKVzl6VnB3amRISDM3RTg1VmxzeVlOdmRTS0VXZzNja3hvTHd3dkNpeWFOckw2Rlp2dHRVVTlteTIzY184UzItQ2hObzNOVkViaFlCemV4Tkd6QkplQ0lXUQ?oc=5",
+      "date": "2026-09-21T07:00:00Z"
     }
   ],
   "prediction": {
-    "buyTomorrow": 12.02,
-    "sellTomorrow": 12.07,
-    "changeBuy": 0.04,
-    "changeSell": 0.04,
+    "buyTomorrow": 12.01,
+    "sellTomorrow": 12.06,
+    "changeBuy": 0.01,
+    "changeSell": 0.02,
     "trend": "alza",
     "confidence": "alta",
     "basedOnDays": 7
@@ -4406,6 +4406,11 @@
       "date": "2026-11-28",
       "buy": 11.98,
       "sell": 12.03
+    },
+    {
+      "date": "2026-11-30",
+      "buy": 12.0,
+      "sell": 12.04
     }
   ]
 }
