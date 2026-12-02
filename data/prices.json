@@ -1,20 +1,20 @@
 {
-  "lastUpdated": "2026-12-01T14:38:24Z",
-  "displayDate": "martes 1 de diciembre, 2026",
+  "lastUpdated": "2026-12-02T09:45:57Z",
+  "displayDate": "miercoles 2 de diciembre, 2026",
   "binance": {
-    "buy": 11.99,
-    "sell": 12.03,
+    "buy": 11.98,
+    "sell": 12.04,
     "available": true,
     "source": "binance_p2p"
   },
   "eldorado": {
     "buy": 12.08,
-    "sell": 11.96,
+    "sell": 11.91,
     "available": true,
     "source": "api_dbb_eldorado"
   },
   "takenos": {
-    "buy": 12.26,
+    "buy": 12.28,
     "sell": 11.87,
     "available": true,
     "source": "api_dbb_takenos"
@@ -26,13 +26,13 @@
     "source": "api_dbb_wallbit"
   },
   "airtm": {
-    "buy": 12.25,
-    "sell": 11.73,
+    "buy": 12.26,
+    "sell": 11.74,
     "available": true,
     "source": "api_dbb_airtm"
   },
   "bybit": {
-    "buy": 12.01,
+    "buy": 12.02,
     "sell": 12.0,
     "available": true,
     "source": "api_dbb_bybit"
@@ -44,14 +44,14 @@
     "source": "api_dbb_saldoar"
   },
   "bcb": {
-    "officialBuy": 11.91,
-    "officialSell": 11.91,
-    "referentialBuy": 11.99,
-    "referentialSell": 12.03,
+    "officialBuy": 11.96,
+    "officialSell": 11.96,
+    "referentialBuy": 11.98,
+    "referentialSell": 12.04,
     "vrdBuy": 9.79,
     "vrdSell": 10.0,
     "source": "api_dbb_officialRate",
-    "fetchedAt": "2026-12-01T14:38:18Z"
+    "fetchedAt": "2026-12-02T09:45:51Z"
   },
   "banks": [
     {
@@ -61,28 +61,28 @@
     },
     {
       "name": "BCP",
-      "buy": 11.41,
-      "sell": 12.21
-    },
-    {
-      "name": "BNB",
-      "buy": 11.21,
-      "sell": 12.21
-    },
-    {
-      "name": "Banco Bisa",
-      "buy": 11.21,
-      "sell": 12.14
-    },
-    {
-      "name": "Banco FIE",
-      "buy": 10.91,
+      "buy": 11.46,
       "sell": 12.26
     },
     {
+      "name": "BNB",
+      "buy": 11.26,
+      "sell": 12.26
+    },
+    {
+      "name": "Banco Bisa",
+      "buy": 11.26,
+      "sell": 12.2
+    },
+    {
+      "name": "Banco FIE",
+      "buy": 10.96,
+      "sell": 12.31
+    },
+    {
       "name": "Banco Económico",
-      "buy": 10.91,
-      "sell": 12.21
+      "buy": 10.96,
+      "sell": 12.26
     },
     {
       "name": "Banco Unión",
@@ -91,8 +91,8 @@
     },
     {
       "name": "Mercantil Santa Cruz",
-      "buy": 10.81,
-      "sell": 12.21
+      "buy": 10.86,
+      "sell": 12.26
     },
     {
       "name": "BancoSol",
@@ -102,72 +102,65 @@
     {
       "name": "Banco Ganadero",
       "buy": null,
-      "sell": 12.21
+      "sell": 12.26
     }
   ],
   "news": [
     {
-      "source": "El Deber",
-      "title": "La cruda realidad de Oriente: un grande que entrena en canchas de barrio",
-      "desc": "El equipo refinero no cuenta con un escenario en condiciones adecuadas para trabajar. La cancha de su sede, en San Antonio, está descuidada y el plantel debe buscar otros espacios para cumplir con sus…",
-      "link": "https://eldeber.com.bo/deportes/cruda-realidad-oriente-grande-entrena-canchas-barrio_1796135101",
-      "date": "2026-12-01T14:25:01Z"
-    },
-    {
-      "source": "El Deber",
-      "title": "El paro del transporte dejó 45 arrestados y por segundo día altera la movilidad de la población",
-      "desc": "La Defensoría del Pueblo no reportó heridos ni fallecidos durante la primera jornada de protestas. Los choferes cuestionan el mecanismo de fijación del precio del diésel, mientras el Gobierno advierte…",
-      "link": "https://eldeber.com.bo/pais/paro-transporte-dejo-45-arrestados-segundo-dia-altera-movilidad-poblacion_1796134896",
-      "date": "2026-12-01T14:21:36Z"
-    },
-    {
-      "source": "El Deber",
-      "title": "Hamacas FC logró un triunfo ante Vasco da Gama y definirá su clasificación en la última fecha",
-      "desc": "El representante boliviano igualó 4-4 ante el pentacampeón de la Copa Libertadores de Fútbol Playa y se impuso por 5-3 en la tanda de penales. Ahora buscará el pase a los Cuartos de Final frente a Joc…",
-      "link": "https://eldeber.com.bo/deportes/hamacas-fc-logro-triunfo-vasco-da-gama-definira-clasificacion-ultima-fecha_1796132780",
-      "date": "2026-12-01T13:46:20Z"
+      "source": "La Razón",
+      "title": "El Gobierno ratifica que el DS 5716 no se toca y choferes siguen en paro",
+      "desc": "Los ministros de Obras Públicas, de Hidrocarburos y de Economía ratificaron que el Gobierno no dará marcha atrás con la normativa.\nThe post El Gobierno ratifica que el DS 5716 no se toca y choferes si…",
+      "link": "https://larazon.bo/economia-y-empresa/2026/12/02/el-gobierno-ratifica-que-el-ds-5716-no-se-toca-y-choferes-siguen-en-paro/",
+      "date": "2026-12-02T04:52:42Z"
     },
     {
       "source": "La Razón",
-      "title": "En riesgo llegada de misión comercial que quiere comprar paiche boliviano",
-      "desc": "La firma brasileña acordó llegar a Riberalta tras gestiones realizadas ante la sede de la Unesco. Los conflictos sociales y bloqueos ponen en alerta a los empresarios\nThe post En riesgo llegada de mis…",
-      "link": "https://larazon.bo/economia-y-empresa/2026/12/01/en-riesgo-llegada-de-mision-comercial-que-quiere-comprar-paiche-boliviano/",
-      "date": "2026-12-01T13:39:56Z"
+      "title": "El disciplinamiento integral y riguroso del Partido: la lógica fundamental de la gobernanza de China",
+      "desc": "La 5ª Sesión Plenaria del XX Comité Central (CC) del Partido Comunista de China (PCCh) se celebró en Beijing del 26 al 29 de octubre de 2026. Se examinó y aprobó la «Decisión del CC del PCCh sobre cie…",
+      "link": "https://larazon.bo/voces/2026/12/02/el-disciplinamiento-integral-y-riguroso-del-partido-la-logica-fundamental-de-la-gobernanza-de-china/",
+      "date": "2026-12-02T04:38:40Z"
     },
     {
       "source": "El Deber",
-      "title": "Tras cuestionamientos, exfiscal del 'caso terrorismo' renunció a su cargo en la Procuraduría",
-      "desc": "El Director General de Litigio y Control de la Procuraduría General del Estado renunció a ese cargo para no perjudicar la gestión del actual procurador.",
-      "link": "https://eldeber.com.bo/pais/cuestionamientos-exfiscal-caso-terrorismo-renuncio-cargo-procuraduria_1796130553",
-      "date": "2026-12-01T13:09:13Z"
+      "title": "Constitucionalista ve posible otro estado de excepción en 2027, pero sujeto a condiciones",
+      "desc": "William Herrera explicó en el programa Otra Noche de EL DEBER que la Constitución contempla un límite de dos estados de excepción por año. Señaló que la evolución del conflicto por el precio del diése…",
+      "link": "https://eldeber.com.bo/pais/constitucionalista-ve-posible-otro-estado-excepcion-2027-sujeto-condiciones_1796179644",
+      "date": "2026-12-02T02:47:24Z"
     },
     {
       "source": "El Deber",
-      "title": "Oriente y el día D: los jugadores esperan el pago para jugar ante Bolívar",
-      "desc": "El plantel refinero retomó los entrenamientos tras recibir un porcentaje de una cuota salarial, pero espera que la dirigencia cumpla este martes con el compromiso de completar el pago. De lo contrario…",
-      "link": "https://eldeber.com.bo/deportes/oriente-dia-d-jugadores-esperan-pago-jugar-bolivar_1796130493",
-      "date": "2026-12-01T13:08:13Z"
+      "title": "Diésel: bloqueos inciden en el acceso a insumos agrícolas en la Chiquitania",
+      "desc": "El Ministerio de Producción Sostenible, Medio Ambiente y Agua, a través de Insumos Bolivia, tenía programada dos jornadas de presentación y comercialización para los días 3 y 4 de diciembre, respectiv…",
+      "link": "https://eldeber.com.bo/santa-cruz/diesel-bloqueos-inciden-acceso-insumos-agricolas-chiquitania_1796178022",
+      "date": "2026-12-02T02:20:22Z"
     },
     {
-      "source": "La Razón",
-      "title": "Boliviano Sanjinés es presidente de la Federación Sudamericana de Golf",
-      "desc": "El fin de semana, durante el desarrollo del LXXX Campeonato Sudamericano por Equipos Copa Los Andes en Lima, se dio la nominación\nThe post Boliviano Sanjinés es presidente de la Federación Sudamerican…",
-      "link": "https://larazon.bo/marcas/2026/12/01/boliviano-sanjines-es-presidente-de-la-federacion-sudamericana-de-golf/",
-      "date": "2026-12-01T12:57:43Z"
+      "source": "El Deber",
+      "title": "Caso Roma: allanan galpón en Santa Cruz que almacenaba sustancias químicas",
+      "desc": "El inmueble está ubicado en el cuarto anillo, entre la avenida Radial 10 y San Aurelio. La Fiscalía descartó realizar otros actos de investigación durante el procedimiento y no reportó aprehensiones n…",
+      "link": "https://eldeber.com.bo/santa-cruz/caso-roma-allanan-galpon-santa-cruz-almacenaba-sustancias-quimicas_1796177313",
+      "date": "2026-12-02T02:08:33Z"
     },
     {
-      "source": "La Razón",
-      "title": "En segundo día de paro, choferes instalan bloqueo en Cuatro Cañadas",
-      "desc": "Los choferes cumplen el segundo día de paro nacional del transporte y protestan por la fluctuación en el precio del diésel\nThe post En segundo día de paro, choferes instalan bloqueo en Cuatro Cañadas …",
-      "link": "https://larazon.bo/economia-y-empresa/2026/12/01/en-segundo-dia-de-paro-choferes-instalan-bloqueo-en-cuatro-canadas/",
-      "date": "2026-12-01T12:03:36Z"
+      "source": "El Deber",
+      "title": "Diésel: \"esperemos no llegar al paro\", afirman desde la dirigencia del transporte urbano en Santa Cruz",
+      "desc": "Los transportistas cruceños que se reunieron este martes con representantes del gobierno nacional, se dieron como plazo una semana para \"avanzar\", en las demandas del sector",
+      "link": "https://eldeber.com.bo/santa-cruz/diesel-esperemos-no-llegar-paro-afirman-dirigencia-transporte-urbano-santa-cruz_1796176788",
+      "date": "2026-12-02T01:59:48Z"
+    },
+    {
+      "source": "El Deber",
+      "title": "Acciones desgastadas y desacreditadas",
+      "desc": "",
+      "link": "https://eldeber.com.bo/opinion/acciones-desgastadas-desacreditadas_1796164996",
+      "date": "2026-12-01T22:43:16Z"
     },
     {
       "source": "Google — Dólar Bolivia",
-      "title": "Dólar hoy en Bolivia: cotización de cierre del 30 de noviembre - Infobae",
-      "desc": "Dólar hoy en Bolivia: cotización de cierre del 30 de noviembre&nbsp;&nbsp;Infobae",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPM1hxdjd0ZmhzOFUzbEJFQXNpMl9oZUhrcjUxRzRGOG5TYzJURkhFZzdDSXkwTTdJLXZhOTdSNEg2dDBFNGx5anNWTk9wOWh4X3dWZXY5STBGMlBZUXdiaXhXeklmTXNhV0VEM3l3VlBwaG1aNzBGZHlxOVFHZ0UtRV8tREYza3NlYjkzeUswa3dvbFdEU0NwSDRFV1dOS3BVczBKSkFWWU1JUdIBxAFBVV95cUxObjJ0QjZqZ3FlVkx1cGY5Mnl1dDUtaVpzZGlFWHJiQ0JEWGIzc2Y0RFZMWWJfS21SQWQ5UHVUY0E1SlRLdlJoNXRTcWVObnZSOGVrS1JveWNZMFF1RWhucDdtQVFaMHA2LVpyaF8zQXNTd2RDdXBLZ3JzbURFVm05YnI2MzlGU3VCOGhXbG9mWmpxV1pPeURqd19lWU1ZYmIxNnZZVnBWNkh1SGdTckNEdUwzNjR2LWNWRVlWNnJxSjQyLUVt?oc=5",
-      "date": "2026-11-30T19:01:00Z"
+      "title": "Precio del dólar hoy en Bolivia: cotización de cierre del 1 de diciembre - Infobae",
+      "desc": "Precio del dólar hoy en Bolivia: cotización de cierre del 1 de diciembre&nbsp;&nbsp;Infobae",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPM01qQl9RSXV6NV9aeGl0aFZJSTE3RnRhQ085NE5UamduN2RJSDdlbzk4UzBqQjJCZ2JBX3A5bHhqNUtNbXpwLWgxWTEwc05LbC1SSC1MSXBfWGVFYm1tNlRhU19qUVN4U3JTODZPQWh3RDFod1ZRYkF1bkdtM21ocXF0bHNxT1E3ZEdoZWJ2SEJGRG1Vb0s3Y0d3VjFadDZ5LTJLSmdhZkpDUWptN2ZhaW9MazdMM03SAdIBQVVfeXFMUEpXeXVQSVVlcVJhZW1hTXd3REVsb01GYlREcDdWbHhJVjVCMHF0VDY0ZFc0R0VNc1B2cE53dUt4WW1Ob20xa0NaLTV6NHF6ZnIwTlNhRFRXMkk2Z1k2MU9vSmpDS3FnRlVYSnVqeU96bElsVkZHd1ZfUG94T0ctU0RTb0FYY2V5RkN3NzRvdm5lOGozWWItTTlWb2hFZkt6QzlSNFJsZGo0MjRrLVVWbHZsbHAxUER4b0JRRmctLUxvb2c2aWItV3BLOXpwSUt5UE53?oc=5",
+      "date": "2026-12-01T19:01:00Z"
     },
     {
       "source": "Google — Dólar Bolivia",
@@ -177,13 +170,6 @@
       "date": "2026-11-28T19:06:42Z"
     },
     {
-      "source": "Google — Dólar Bolivia",
-      "title": "Banco Central de Bolivia vende $us 35 millones a bancos a un tipo de cambio inferior al de la cotización diaria - ANF Agencia de Noticias Fides Bolivia",
-      "desc": "Banco Central de Bolivia vende $us 35 millones a bancos a un tipo de cambio inferior al de la cotización diaria&nbsp;&nbsp;ANF Agencia de Noticias Fides Bolivia",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQ2JTRVUzMjh5MDQ5UEpCakdyX2QzYTZseTREQUZCRW1kdEM0LUFENUtjRGZJTmo2YjVWOGt4eGFha19Hekc5dWc3RHdHZWQ3TmZoMUtMbGI2VmFTQUN2MkZZTFJleEtyWkNFWmtwM2ttZVJVaG9GR2JkeENkdGxGbXFnWHl6Y2d2Z1Y2TkNqTUJnMDdGSGhHNzBOR0hfejh4d2NNb21GUjB5c2lHNC1XaTJ0NGctVTJwYUxrUktad0FUUUV5eUxCRDhvRVZDdURnY3hHTS1VOXZ6X1ZiT2RrcjFQRQ?oc=5",
-      "date": "2026-11-28T09:20:59Z"
-    },
-    {
       "source": "Google — BCB reservas",
       "title": "Fundación Milenio pide restituir la independencia del Banco Central para remontar la crisis - Economy Bolivia",
       "desc": "Fundación Milenio pide restituir la independencia del Banco Central para remontar la crisis&nbsp;&nbsp;Economy Bolivia",
@@ -191,32 +177,11 @@
       "date": "2026-11-28T05:27:46Z"
     },
     {
-      "source": "Google — FMI Bolivia",
+      "source": "Google — BCB reservas",
       "title": "Bolivia accedió a un segundo desembolso del FMI por USD 212 millones y buscará impulsar la reactivación productiva - Infobae",
       "desc": "Bolivia accedió a un segundo desembolso del FMI por USD 212 millones y buscará impulsar la reactivación productiva&nbsp;&nbsp;Infobae",
       "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPUS1BdExqb3Y1QlZuZE8yejdZTEJUMFUyazg3RFA5ZTNHZGtGdmg1QTBJcWotWG9rNlpScDZTSHE3c2hRYU5BakphMnBsRGo4d1pTaGs4djhLNEowdmJtWmRLaUZaTFc4NXdTcllxTWF4cXAyMTZNcUE2M2lTTTRUQ2JRN05iemV5UjZubWhvSkljR2tYcmZsUnVEYkROUGxJaG1hZEtTVmIxWC1JbnBQQ2I1WUdFbWZTYUxjY2RRYm41YUszNzVnemZlYWtXdm11Uzh1TENmWjVOZWxkNGtPMndINVpIRmQtUVVtSlJ6T1lUNi13VE14eF9jaEN5Ylk1MVl30gGeAkFVX3lxTE1WRkt1RnktTzBlRWNCT2IydUU5UWNOZHd5eC1qZDhZYUtkSVA0cGdncGRLeFF0Mzg1NlVyMGhRdnlNSXpSODJiQ0RaaHNCbzZ0aVZ3bHUzY2tWc2ZscldDQWJMU1dWMkNyZ3UyWVZqNEdSNHQ5bmxYczR1VzFISUE0RFpiZE5abHJBOFpwbUhjcUN0NjB5UHRtdDd0M1h3WUFfRmN5Tl9jZmNReHkxbzJQZkotUFh3bWt6MHBnbnlyS2hPd1FhOWFDYWV3bWtYTC0zYUJ1aHZaV19KYnFuRGtYM1ZvejZFTlpZZmRYa256Nmp2aHBxVlpSZkVhYUhaSXJlOXRnNGlYNm1idVJFV2pqMVhPWFF4YWItUDgyMUE?oc=5",
       "date": "2026-11-27T05:50:00Z"
-    },
-    {
-      "source": "Google — FMI Bolivia",
-      "title": "FMI aprueba aplicación de reformas en Bolivia y analiza segundo desembolso de $us 212 millones - Correo del Sur",
-      "desc": "FMI aprueba aplicación de reformas en Bolivia y analiza segundo desembolso de $us 212 millones&nbsp;&nbsp;Correo del Sur",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZUREUEJ1WTdYVzlDZ0FOb1VoekZmdWYwUFlTTVlSZTJnZnBSc1k5djlZSUlJUjd5YjNmaUQza3JmOTUxNG1NbXNtWXNnM0NtM1FaenAycWhpdjBtVTF1S3JhM1hwa1NRVVdmS25LbGRTOVI5S3FORkFNbzFhSDhFVU9McmktT0VOM1l0bVlUa192a0s5cVREX1E0TEZ3dkQxTTlGZS1jVDc3OWNjRFcxU3E1TGdULU1YU3JnakdnZ1NrZjU0Zm5vOElwd1RoT0QxUlhnNVd3VzQ?oc=5",
-      "date": "2026-11-26T16:28:00Z"
-    },
-    {
-      "source": "Google — FMI Bolivia",
-      "title": "Bolivia recibirá segundo desembolso del FMI de $us 211 millones - La Patria Bolivia",
-      "desc": "Bolivia recibirá segundo desembolso del FMI de $us 211 millones&nbsp;&nbsp;La Patria Bolivia",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOamZhVTJodC04RVhCMW5wRjNiNTBheEJuV3NZbWMtQVdaZFZXSWw3b3dSd0loN3F2TlV0aUVvMUZMdDl6TUdfaHNpLUhJS2lDT1RuU2owSHVweEM3SHRCRmswLVE3dG4yOHowZnNpMGNpVi1xd0Zva05HR3ZNX3htTUxpSU9kTUlWbzV2ZWxlak1KelU2NDZVTWJMMA?oc=5",
-      "date": "2026-11-25T20:46:25Z"
-    },
-    {
-      "source": "Google — FMI Bolivia",
-      "title": "Economía.- El FMI cierra con Bolivia la primera revisión del acuerdo del Servicio Ampliado del Fondo por 193 millones - Bolsamania",
-      "desc": "Economía.- El FMI cierra con Bolivia la primera revisión del acuerdo del Servicio Ampliado del Fondo por 193 millones&nbsp;&nbsp;Bolsamania",
-      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOa0NJY0h5aG9LT2N2OWNOVEtzb194ejVRbC1lSkNKbDhGNGZNVjliWnlGUjYxU1F3M1ZBT2dvRXhaajNlbXdqekRGdVVNNlYtRHplUFJuU3FCcndYYW1CSUpoNU0zZWQ0ZE5PRVBJcUM0Si13MGtwREVzVHdDYWpiTjN3X2l2Mm1fVmU1TVNxWHZLX2p6b01hQUpfODJlNjlWMFFlc0I5ZS1lRGJ5M1U0OFgwenU1a25DYmdQVC1iQ3JUR2R5R3FfOGI5NkVvbUhnVTVIMUZkcm1zTlFVYWJud1hUWS1aS3pLdjFLWm9fb2hfR3VDeHRIVTc4dXZtd1FENUJMbUZUQdIBjAJBVV95cUxPWUlSUTgxRUJqMG9fdE5NQWxNQlNvbFNmUHl0Y2R4OEhIRFFNUW1scktDVTlqVTdRQjVnVXRFUEtlbWJjWXdzZUJMdTZfeXdpTzlwa0toQk9kX0pZcmx3MnJQU094MXdCRXJCRzBmVFp3VTlldHJHVTRKVVlCNWJwVUJyUE84QkRzQ3poRm1xV3o3MUt4cGlXa0Fub1EyRmxMR0dFbHJrTHlBOENDRFl0cHZKOGZqemJUdkQyVGFlYTdlbkZrSTE2ekpHZE1TWHhsQ0JZa1pNODRGOFV0UTRYWDN1UklCRk5ZbGw2ZHplX0gwVnpJVkxBMm1PT1daZ2FUQmViVExHRHBvZHN2?oc=5",
-      "date": "2026-11-25T18:08:27Z"
     },
     {
       "source": "Google — BCB reservas",
@@ -227,31 +192,10 @@
     },
     {
       "source": "Google — BCB reservas",
-      "title": "BCB reporta reservas por $us 3.965 millones, pero aún debe devolver $us 1.366 millones - Asuntos Centrales",
-      "desc": "BCB reporta reservas por $us 3.965 millones, pero aún debe devolver $us 1.366 millones&nbsp;&nbsp;Asuntos Centrales",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZDQ1T25HUkZ3akd5Ymc1SFpNaEtqUG1jRGFiMWJ6a2JSaDBxNVAxdF93NnhHN1V4QzlWMTNxQXZTaHowOGF6TmRVWHpEZ0c5QXFEcE9SMjJUX2NrZS1SMGxsbTFfZERIY0QwSXBzakZYR21jWHUzODc3eElaR01ZWlN6eVFEeWJHUUtHazhHQkd2cUpUcVVzV0x6ZDVGallma2pNYTV3Wk9MbEFrZU85TURwbw?oc=5",
-      "date": "2026-11-24T19:04:09Z"
-    },
-    {
-      "source": "Google — BCB reservas",
       "title": "BCB busca triplicar las reservas en dólares y propone convertir parte del oro el dólares - Opinión Bolivia",
       "desc": "BCB busca triplicar las reservas en dólares y propone convertir parte del oro el dólares&nbsp;&nbsp;Opinión Bolivia",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWW5zdHBQbFZfTnk3dWVKdzB5c0lJRmFBQUQ3Szlzb3IzWl9VTk44ZVczektwbVBrbFA5RUVLVmhaX1NrVXlkS3BrRDZkS3dtNVN1QlRVcS1Ic0E0QlVqaUJMX0VjOUhMSHllRVhYX1A2dEt0S0FmR0xvSFZLX25VaHk1Q3k0MnN0c014dlhBR2twYnY5ZEVZV09Qb1I0U1hiYXI1LV9uVjU0Tkdod0R1NERpMVg2LXFYdEduV2phVXRKaDAwSkcxSVV30gHPAUFVX3lxTE1RNzB1cWJWTWtoMHplTU1RT3RqYVBWaXUwQ0tkdXNqOEM1SXJqeDBfRUtjU3lxTnRXQWszSFZCSmNQRjFQZWIwZXFGampNUENxSlZkYXNheDdnLUJUd2VKRWkwV1F0bHlzLV9YWDdyVWxseFhualJQLThWdWczWmNTTlRnWkJZTDBjVU5oWm84N2RFSkhGMTlvRFQ5OExsSEprUXR4bTkwY05iTDhkT3N4am1KRTdSd3dpUi1xMng5OXJVMXhra1llSG1VZVNudw?oc=5",
       "date": "2026-11-24T19:03:21Z"
-    },
-    {
-      "source": "Google — FMI Bolivia",
-      "title": "Bolivia está cumpliendo indicadores acordados con FMI, espera desembolso en diciembre: banco central - El Nuevo Herald",
-      "desc": "Bolivia está cumpliendo indicadores acordados con FMI, espera desembolso en diciembre: banco central&nbsp;&nbsp;El Nuevo Herald",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUUFOc1ItZW54b3pyQjVvWGN4T1dNQnJaR2FwZFE2S3A2NktlT2psek1tY2IyQ2JmVTdEcVdMS01JVy11SE03blRaU0Y1UXJVRF9kZzhuRk1BeGxpV2Z6ZlZUWFF3RklOU1JGc29fZzlGUV9PdDY3djFWVThIRlVYTA?oc=5",
-      "date": "2026-11-24T16:52:10Z"
-    },
-    {
-      "source": "Google — USDT Bolivia",
-      "title": "Comunidad Andina llevará capacitación sobre delitos con criptomonedas a Bolivia - CriptoNoticias",
-      "desc": "Comunidad Andina llevará capacitación sobre delitos con criptomonedas a Bolivia&nbsp;&nbsp;CriptoNoticias",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ1M2WUJCRlBTM1N2R2JzcEtoUy0yNlVXNkhaWUNwdGhrZkJBVENXekFYS1VCbm1BWjhzUzdxZlNmVkZ6V1Y3NlFSTHRhWnV5YmcxRjVDXy1NalV6RFZrMlJWam5vY3hHbGRZOXNzMXFITkdCSjM5cEhsQzNfTkU0cW0wXzJnRGNJdzZRaGdLcDRNWjZjRHVZUEh0cWMtMHIzaW9ZaQ?oc=5",
-      "date": "2026-11-24T14:33:00Z"
     },
     {
       "source": "Google — INE inflación",
@@ -268,26 +212,82 @@
       "date": "2026-10-09T07:00:00Z"
     },
     {
-      "source": "Google — Economía Bolivia",
-      "title": "Gobierno de Bolivia confirma segundo desembolso del FMI - La Patria Bolivia",
-      "desc": "Gobierno de Bolivia confirma segundo desembolso del FMI&nbsp;&nbsp;La Patria Bolivia",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOFFUUEhHS3RhMWRkRjhYaDlNNkhBVkV0bEJhM3lMNS1Dd1BaeUtPdExZLTNzWUZULXNWd1BQUFFuaFZXb3d0Rm5uSGZNeDU1X3JOSWFOdTg0cExNaXBDazROMFZSNnVDZ1Q5OElObnFVWUR5WS1HY0xEUzFVTnplbkpleEpCUzNoTnU1OFZlQXRkSy1leURGZXp3?oc=5",
-      "date": "2026-10-07T07:00:00Z"
-    },
-    {
       "source": "Google — INE inflación",
       "title": "EL ÍNDICE DE PRECIOS AL CONSUMIDOR EN BOLIVIA PRESENTÓ UNA VARIACIÓN POSITIVA DE 0,85% EN SEPTIEMBRE DE 2026 - Ine.gob.bo",
       "desc": "EL ÍNDICE DE PRECIOS AL CONSUMIDOR EN BOLIVIA PRESENTÓ UNA VARIACIÓN POSITIVA DE 0,85% EN SEPTIEMBRE DE 2026&nbsp;&nbsp;Ine.gob.bo",
       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNeTIxSWFjLUx4NGJxREZGZFhBUG5vZjZQc1p2SUFWOEFydlQyb3lvU3lrNHZkVDNXaXVqX25Wa3daYkVzOWMwRG9UYVZEbHBVb2hJcHRObXB2WHlHWHFuVWN6ZmJ2NndRTzZ5V0lwZ0JUNndMV2oweDZQWTV0U3hPNHhJc0l4SzdEMVdJT0ZQcXBqa0IxQkUzaDB1OVJ6RDRDOHdlUjJOdDFVaXhLVHJKaUY2eVdDZFYwYkFNMWhwdjJRbkhWcm83NFBDb1EyU0pmMG9OMG4zMA?oc=5",
       "date": "2026-10-05T07:00:00Z"
+    },
+    {
+      "source": "Google — USDT Bolivia",
+      "title": "¿Por qué el FMI prefiere USDT en Bolivia pero rechaza bitcoin en El Salvador? - CriptoNoticias",
+      "desc": "¿Por qué el FMI prefiere USDT en Bolivia pero rechaza bitcoin en El Salvador?&nbsp;&nbsp;CriptoNoticias",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSjR1WGJXb2tLRGpQTjRDY0J5YjlMLV93T3FzOGFZczhvdFJYSVY2T3E4Q0tXQXNTSkFzU2xsQVFtcmdKVzl6VnB3amRISDM3RTg1VmxzeVlOdmRTS0VXZzNja3hvTHd3dkNpeWFOckw2Rlp2dHRVVTlteTIzY184UzItQ2hObzNOVkViaFlCemV4Tkd6QkplQ0lXUQ?oc=5",
+      "date": "2026-09-21T07:00:00Z"
+    },
+    {
+      "source": "Google — INE inflación",
+      "title": "EL ÍNDICE DE PRECIOS AL CONSUMIDOR (IPC) PRESENTÓ UNA VARIACIÓN POSITIVA DE 1,10% EN AGOSTO DE 2026 - Ine.gob.bo",
+      "desc": "EL ÍNDICE DE PRECIOS AL CONSUMIDOR (IPC) PRESENTÓ UNA VARIACIÓN POSITIVA DE 1,10% EN AGOSTO DE 2026&nbsp;&nbsp;Ine.gob.bo",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdnBkQk5zczY5ekNqYkFYSlpQYW5ZR2VBbFhDMktHcGZfQndSUWMtTHFFSjB6bW1mMExpT2V0LVUyLTI5MWhrTV9HRFpsc01NR1p5eEo4RTNhQXdSVDVYcXh6dFBUZmZkam81Umpsall0RzRuT1lsM1FzSHRyazlBeFRXMWlvZHI5QmhwbmdFcElwcm5SLVNETWVsTU1qeHJEV0NpZDdUTHJoVGtrSktKMFBraEVvdC13c3RnZWtsQmFNMGstdms1MA?oc=5",
+      "date": "2026-09-03T07:00:00Z"
+    },
+    {
+      "source": "Google — INE inflación",
+      "title": "El Índice de Precios al Consumidor disminuyó 2,79% en Bolivia durante julio de 2026 - Ine.gob.bo",
+      "desc": "El Índice de Precios al Consumidor disminuyó 2,79% en Bolivia durante julio de 2026&nbsp;&nbsp;Ine.gob.bo",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQc2M5UkFad3ZIamY2QzMtVTZxbmVEaURSMmFmeGRyU3p2V3A1M2lPa3JNX2w2T25felhoOHVveC1OV2NjQTlMend6Vk1qVUgtSzNpcGNZa1M2ZmROT3VfNTFBel8wRnhfUUhZV2dLdk9iWXlrRmdEclF5azBXc0hkWE80THloT1RCUEl4RHF0alBVa2dfR2hXSXZDREozYTFIZlZOVTRsOS01Qk5wR0hXN20zN3gzZw?oc=5",
+      "date": "2026-08-04T07:00:00Z"
+    },
+    {
+      "source": "Google — USDT Bolivia",
+      "title": "A falta de dólares, la banca migra a las criptomonedas con la norma del BCB - Los Tiempos",
+      "desc": "A falta de dólares, la banca migra a las criptomonedas con la norma del BCB&nbsp;&nbsp;Los Tiempos",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUjhoSTkwalJydnYxZWxrOGdTQTZBaXA0UWVHU1NDYTVqTkFWMmpwNkJvOHNqMHpubFRvTV9FektGdEZpT1o1VVI5YUNBWldub3BzU0pkYWVZMTBLY0lmcUQtbkxGZTYtNEFOYTgxU1ZJN3F4TE5sZlZCSnAtY0pHdXZHalNraFpMUzA3ZVdJNjJzSjJuUHlRUVNVSUZMaUNWLXl0OHllMGpzaldLblE?oc=5",
+      "date": "2026-07-26T07:00:00Z"
+    },
+    {
+      "source": "Google — Dólar Bolivia",
+      "title": "El nuevo esquema cambiario debuta en Bolivia con una devaluación del 10% de la moneda local - EL PAÍS",
+      "desc": "El nuevo esquema cambiario debuta en Bolivia con una devaluación del 10% de la moneda local&nbsp;&nbsp;EL PAÍS",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTy1XNTBIWndrUmpWdl9KTzJfaFJOX2tOZFpVeTd6bHBBYmgwUnN4bGl2MkNMU0hHbElfZlJLQW9PdlloOWczMU14U0UwOG54ZWwyc3czNFliNWhyQWZQcTJXRzFhcEE4UnRzM3l0ckdhV0tqa0ZlLTcxeVh3amF6QnE5NVhrdjBxMEUwYktpZ1dkaUNILUVvbXhlNTVENTRwNmMzblpWS2g3MkpYRVo1WVY3SzVYWTRsaW9vMU1DeWEteFVMX05GamVXMDN1d9IB4gFBVV95cUxOb0JfZ0hIM3NrV3JhNFlMZDBGSGtUd0hXZ3VVTXU0YmwwdlhRYUhPdEdtenJfOTdMRHY3R3BjMWRCNEVUTHFURGZ6SW56SDVZdVZCd2EtN0JodzBKTXk5MTF2VXc1WjBSRnd5RGl2a1l1aDBETXN5R3dCTUVwbm5fVTJnSEZ2ZUpicVRLZlYxMXFNTWFhakxuZHNKZGNpUHBSdUxISVJjNm5zODBROEpFWU45VDJ0M2VsYlVrZ1Ftcm1uTTBRSElHMUUya2NqQU9MX0JFMEM4dnhLU01Pck13Rk9n?oc=5",
+      "date": "2026-07-20T07:00:00Z"
+    },
+    {
+      "source": "Google — USDT Bolivia",
+      "title": "Bolivia considera agregar el USDT de Tether a su sistema nacional de pagos - CoinDesk",
+      "desc": "Bolivia considera agregar el USDT de Tether a su sistema nacional de pagos&nbsp;&nbsp;CoinDesk",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORHJicnJLbzU4b0dIOUxlZGRtUG1tVEhhT2dJNlc0SVR0cDZabFVTU1VlUF9UbGlpWER5VU4zMXBDdEFmbmZxX1FfSjlfYnRUaDd2U0p2RDNiTjhkZXhzOWRlbm1CdlBlbmFkWmpGWDdDUkVCMW5BLWZzcVpmYmZZOFE1MlUtaUFmT1ltNmFMRUxUcV9SY1QtZGV0ZHEwbmx1THRvSlp4QTk5aEFXSnNDVUxQVVpUdw?oc=5",
+      "date": "2026-07-13T07:00:00Z"
+    },
+    {
+      "source": "Google — USDT Bolivia",
+      "title": "Bolivia May Add USDT to National Payments, Why Not BTC? - TradingView",
+      "desc": "Bolivia May Add USDT to National Payments, Why Not BTC?&nbsp;&nbsp;TradingView",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSWlXbW5ScTExNjRlQ081bXc1aWFJTWJhVVVHdzZEYlRwOUZpNmstck9RQWRacDlaRXNnbjNoQVRHQ0MxeHRBcDUwbXlXN3UzUTlFYlhNdnRYRXBzdndqN29hdDdudXNmMXBaZ3JybmJ3Zi1aMWhYNWNhV2pGb2hFNllOekFIYmpxNHpPdU9pa2FoS0JBMkUxcktfTG9hU2dia19tSWhTR3Rlc0NrTlVTMFVR?oc=5",
+      "date": "2026-07-13T07:00:00Z"
+    },
+    {
+      "source": "Google — INE inflación",
+      "title": "Bolivia alcanzó una variación positiva de 2,15% en el Índice de Precios al Consumidor en junio de 2026 - Ine.gob.bo",
+      "desc": "Bolivia alcanzó una variación positiva de 2,15% en el Índice de Precios al Consumidor en junio de 2026&nbsp;&nbsp;Ine.gob.bo",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSVotcUhWNnhUZXlxc2NlSXYxU0RKUDZQZmVvVVgybHdIaFpBNUlkT1FzYXlYN2FTU241a20zeGw0QXN4S0xmbi1iZm83MlBHZUY0aXZidERDbGFhNUowdjhaQ1RabkkwTW11djdxYXB4dVNZMkNHM2pxN0RUbVdHQUZIMUNNRTFEMXhOOUJqbEsyb081azE1ZHFXMjd1b3FnYWJSZnRyX2lNTHpBU3pkWDg1WEpUc0R4YXlubnRJOVFTMlNrUFdDaTZuZ2xlT28?oc=5",
+      "date": "2026-07-03T07:00:00Z"
+    },
+    {
+      "source": "Google — Dólar Bolivia",
+      "title": "Bolivia adopta un Régimen de Tipo de Cambio Flexible - Dentons",
+      "desc": "Bolivia adopta un Régimen de Tipo de Cambio Flexible&nbsp;&nbsp;Dentons",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMkpTd0ZpbFVNSDhsX1FsSmNjX0sxb19PM2NTTGhuT3ZPUm5veEJGUlBSWWdfUGxVM2I3OXd3OGdta1FuUy1Ec3RIZEUxMHZyRGNISXdLVWVXMUZEdjlIVk1iWFFRWjNTaThvQ0JMYXlqMFRmOXVOdjMzTWNqYV9nV1pFTHpwdzM0V0Zzc1NOdktSMWU2djk4eTBnV1Jicm91YVhJ?oc=5",
+      "date": "2026-07-01T07:00:00Z"
     }
   ],
   "prediction": {
-    "buyTomorrow": 11.99,
-    "sellTomorrow": 12.03,
-    "changeBuy": 0.0,
-    "changeSell": 0.0,
-    "trend": "estable",
+    "buyTomorrow": 11.97,
+    "sellTomorrow": 12.02,
+    "changeBuy": -0.01,
+    "changeSell": -0.02,
+    "trend": "baja",
     "confidence": "alta",
     "basedOnDays": 7
   },
@@ -4416,6 +4416,11 @@
       "date": "2026-12-01",
       "buy": 11.99,
       "sell": 12.03
+    },
+    {
+      "date": "2026-12-02",
+      "buy": 11.98,
+      "sell": 12.04
     }
   ]
 }
