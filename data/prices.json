@@ -1,57 +1,57 @@
 {
-  "lastUpdated": "2026-12-03T14:08:06Z",
+  "lastUpdated": "2026-12-03T23:59:10Z",
   "displayDate": "jueves 3 de diciembre, 2026",
   "binance": {
-    "buy": 12.08,
-    "sell": 12.13,
+    "buy": 12.03,
+    "sell": 12.09,
     "available": true,
     "source": "binance_p2p"
   },
   "eldorado": {
-    "buy": 12.11,
-    "sell": 12.0,
+    "buy": 12.13,
+    "sell": 12.03,
     "available": true,
     "source": "api_dbb_eldorado"
   },
   "takenos": {
-    "buy": 12.37,
-    "sell": 11.97,
+    "buy": 12.32,
+    "sell": 11.92,
     "available": true,
     "source": "api_dbb_takenos"
   },
   "wallbit": {
-    "buy": 12.3,
-    "sell": 11.93,
+    "buy": 12.25,
+    "sell": 11.88,
     "available": true,
     "source": "api_dbb_wallbit"
   },
   "airtm": {
-    "buy": 12.41,
-    "sell": 11.86,
+    "buy": 12.34,
+    "sell": 11.79,
     "available": true,
     "source": "api_dbb_airtm"
   },
   "bybit": {
     "buy": 12.08,
-    "sell": 12.08,
+    "sell": 12.04,
     "available": true,
     "source": "api_dbb_bybit"
   },
   "saldoar": {
-    "buy": 12.31,
-    "sell": 11.98,
+    "buy": 12.29,
+    "sell": 12.0,
     "available": true,
     "source": "api_dbb_saldoar"
   },
   "bcb": {
     "officialBuy": 12.03,
     "officialSell": 12.03,
-    "referentialBuy": 12.08,
-    "referentialSell": 12.13,
+    "referentialBuy": 12.03,
+    "referentialSell": 12.09,
     "vrdBuy": 9.79,
     "vrdSell": 10.0,
     "source": "api_dbb_officialRate",
-    "fetchedAt": "2026-12-03T14:08:01Z"
+    "fetchedAt": "2026-12-03T23:59:04Z"
   },
   "banks": [
     {
@@ -86,8 +86,8 @@
     },
     {
       "name": "Banco Unión",
-      "buy": 10.96,
-      "sell": 12.26
+      "buy": 11.03,
+      "sell": 12.33
     },
     {
       "name": "Mercantil Santa Cruz",
@@ -107,74 +107,81 @@
   ],
   "news": [
     {
-      "source": "La Razón",
-      "title": "Muere el legendario inversionista estadounidense Warren Buffett",
-      "desc": "El multimillonario estadounidense Warren Buffett, que convirtió una fábrica textil en declive de Nueva Inglaterra en el gigante de las inversiones Berkshire Hathaway y llegó a ser uno de los inversore…",
-      "link": "https://larazon.bo/premium/2026/12/03/muere-el-legendario-inversionista-estadounidense-warren-buffett-2/",
-      "date": "2026-12-03T14:06:33Z"
+      "source": "El Deber",
+      "title": "Ya se identificó a los responsables de la gasolina de mala calidad, según Marinkovic",
+      "desc": "Entre los principales hallazgos, el informe señala que YPFB contrató a la empresa Futura Energy sin verificar adecuadamente su existencia y capacidad operativa",
+      "link": "https://eldeber.com.bo/pais/identifico-responsables-gasolina-mala-calidad-marinkovic_1796340828",
+      "date": "2026-12-03T23:33:48Z"
     },
     {
       "source": "La Razón",
-      "title": "Asonada: Fiscalía debe procesar a Arce y exautoridades en 72 horas",
-      "desc": "El abogado Eduardo León afirmó que la Fiscalía tiene un plazo de 72 horas para iniciar un proceso contra el expresidente Luis Arce y cuatro exautoridades, por los hechos del 26 de junio de 2024. Según…",
-      "link": "https://larazon.bo/premium/2026/12/03/asonada-fiscalia-debe-procesar-a-arce-y-exautoridades-en-72-horas/",
-      "date": "2026-12-03T14:03:20Z"
+      "title": "Caso Mariaca: aprehenden al exfiscal departamental Alexander Mendoza",
+      "desc": "El exfiscal de Beni y Chuquisaca se suma a una lista de exautoridades del Ministerio Público alcanzadas por la investigación, entre ellas el exfiscal general Roger Mariaca.\nThe post Caso Mariaca: apre…",
+      "link": "https://larazon.bo/nacional/2026/12/03/caso-mariaca-aprehenden-al-exfiscal-departamental-alexander-mendoza/",
+      "date": "2026-12-03T23:02:49Z"
+    },
+    {
+      "source": "La Razón",
+      "title": "Comisión legislativa reinstala sesión en la que prevé tratar la Ley de Inversiones",
+      "desc": "La inclusión de la propuesta de inversiones en la agenda se produce después de que la comisión declarara cuarto intermedio, el miércoles\nThe post Comisión legislativa reinstala sesión en la que prevé …",
+      "link": "https://larazon.bo/economia-y-empresa/2026/12/03/comision-legislativa-reinstala-sesion-en-la-que-preve-tratar-la-ley-de-inversiones/",
+      "date": "2026-12-03T22:54:34Z"
     },
     {
       "source": "El Deber",
-      "title": "Exministro Reymi Ferreira se presenta ante la Fiscalía a declarar por el 'caso radares'",
-      "desc": "La comparecencia se produce después de que la fiscal departamental de La Paz, Gabriel Quiroga, advirtió que podría emitirse una orden de aprehensión contra Ferreira si no se presentaba a la convocator…",
-      "link": "https://eldeber.com.bo/pais/exministro-reymi-ferreira-presenta-fiscalia-declarar-caso-radares_1796306483",
-      "date": "2026-12-03T14:01:23Z"
+      "title": "Aprehenden al ex fiscal departamental del Beni, Alexander Mendoza",
+      "desc": "La exautoridad salió de las instalaciones de la Fiscalía con esposas y bajo custodia policial. Ante las consultas de los medios de comunicación, se declaró inocente del proceso por prevaricato por el …",
+      "link": "https://eldeber.com.bo/beni/aprehenden-ex-fiscal-departamental-beni-alexander-mendoza_1796337915",
+      "date": "2026-12-03T22:45:15Z"
     },
     {
       "source": "La Razón",
-      "title": "El Gobierno ratifica que el DS 5716 no se toca y choferes siguen en paro",
-      "desc": "Por tercera vez, el Gobierno y los representantes del autotransporte no lograron instalar una mesa de diálogo para resolver el conflicto por el precio del diésel. El Ejecutivo afirma que el decreto 57…",
-      "link": "https://larazon.bo/premium/2026/12/03/el-gobierno-ratifica-que-el-ds-5716-no-se-toca-y-choferes-siguen-en-paro-2/",
-      "date": "2026-12-03T13:55:32Z"
+      "title": "Rodrigo Paz llega a Uruguay para la cumbre del Mercosur",
+      "desc": "El mandatario boliviano participará este 4 de diciembre en el encuentro de jefes de Estado, donde buscará financiamiento para proyectos de infraestructura y desarrollo.\nThe post Rodrigo Paz llega a Ur…",
+      "link": "https://larazon.bo/nacional/2026/12/03/rodrigo-paz-llega-a-uruguay-para-la-cumbre-del-mercosur/",
+      "date": "2026-12-03T22:44:07Z"
     },
     {
       "source": "El Deber",
-      "title": "Oriente Petrolero, un club a la deriva: crisis económica, deportiva e institucional",
-      "desc": "El equipo albiverde vuelve a cerrar una temporada marcada por la inestabilidad económica, los conflictos dirigenciales y las dificultades para trabajar con normalidad. Ronald Raldes está en el centro …",
-      "link": "https://eldeber.com.bo/deportes/oriente-petrolero-club-deriva-crisis-economica-deportiva-institucional_1796305807",
-      "date": "2026-12-03T13:50:20Z"
+      "title": "Bolivia presenta plan de trabajo para su incorporación plena al Mercosur",
+      "desc": "El canciller boliviano hizo la presentación durante la reunión de cancilleres y ministros de Economía del bloque, dentro de la Cumbre de Presidentes de los Estados Partes del Mercosur y Estados Asocia…",
+      "link": "https://eldeber.com.bo/pais/bolivia-presenta-plan-trabajo-incorporacion-plena-mercosur_1796337613",
+      "date": "2026-12-03T22:40:21Z"
     },
     {
       "source": "La Razón",
-      "title": "El taekwondo norcoreano es patrimonio inmaterial de Unesco",
-      "desc": "Corea del Sur impulsó también la inscripción conjunta del 'taekwondo' en la Unesco con Corea del Norte, pero sin éxito\nThe post El taekwondo norcoreano es patrimonio inmaterial de Unesco appeared firs…",
-      "link": "https://larazon.bo/marcas/2026/12/03/el-taekwondo-norcoreano-es-patrimonio-inmaterial-de-unesco/",
-      "date": "2026-12-03T12:57:57Z"
-    },
-    {
-      "source": "El Deber",
-      "title": "Librecambista asaltado dos veces: fue herido con cuatro disparos y la Policía identifica una motocicleta",
-      "desc": "Los antisociales no lograron robar el dinero del librecambista, quien puso resistencia tras ser atacado con disparos. La Policía busca el paradero de los atracadores que huyeron en una motocicleta",
-      "link": "https://eldeber.com.bo/santa-cruz/librecambista-asaltado-dos-veces-fue-herido-cuatro-disparos-policia-identifica-motocicleta_1796302577",
-      "date": "2026-12-03T12:56:17Z"
+      "title": "Zamora deriva a Hidrocarburos y Economía el análisis técnico del precio del diésel",
+      "desc": "El ministro explicó que la fórmula de cálculo responde a 'criterios técnicos y financieros' definidos precisamente por esas dos carteras de Estado\nThe post Zamora deriva a Hidrocarburos y Economía el …",
+      "link": "https://larazon.bo/economia-y-empresa/2026/12/03/zamora-deriva-a-hidrocarburos-y-economia-el-analisis-tecnico-del-precio-del-diesel/",
+      "date": "2026-12-03T22:36:35Z"
     },
     {
       "source": "La Razón",
-      "title": "DT Leonardo Jardim deja el Flamengo pese a ganar el Brasileirão",
-      "desc": "La prensa brasileña ya lanzó un desfile de nombres como candidatos a tomar el relevo de Jardim, entre los cuales figura André Jardine, DT olímpico de Brasil 2020\nThe post DT Leonardo Jardim deja el Fl…",
-      "link": "https://larazon.bo/marcas/2026/12/03/dt-leonardo-jardim-deja-el-flamengo-pese-a-ganar-el-brasileirao/",
-      "date": "2026-12-03T12:43:34Z"
+      "title": "El petróleo cae tras repunte por las tensiones en Oriente Medio",
+      "desc": "El precio del barril de Brent del Mar del Norte cayó un 2,51%, hasta los 92,94 dólares.\nThe post El petróleo cae tras repunte por las tensiones en Oriente Medio appeared first on La Razón.",
+      "link": "https://larazon.bo/mundo/2026/12/03/el-petroleo-cae-tras-repunte-por-las-tensiones-en-oriente-medio/",
+      "date": "2026-12-03T22:34:31Z"
     },
     {
       "source": "El Deber",
-      "title": "\"¿Por qué pagamos tan caro y quién negoció esto?\": Gobernación cruceña cuestiona pago de $us 188 a intermediarios por cada metro cúbico de diésel",
-      "desc": "El vocero de la Gobernación cruceña comparó el monto con lo que pagan Perú y Paraguay y pidió al Gobierno transparentar el contrato con los traders. Advirtió que la diferencia podría representar más d…",
-      "link": "https://eldeber.com.bo/santa-cruz/pagamos-tan-caro-quien-negocio-esto-gobernacion-crucena-cuestiona-pago-us-188-intermediarios-cada-metro-cubico-diesel_1796301686",
-      "date": "2026-12-03T12:41:26Z"
+      "title": "Transportistas bolivianos cruzan a Brasil para comprar diésel y elevan la demanda hasta un 70%",
+      "desc": "En Corumbá, el litro de diésel se comercializa desde R$ 7,29, mientras que en Bolivia alcanza los Bs 18,86, equivalentes aproximadamente a R$ 8,95. Esta diferencia de precios incentiva a los transport…",
+      "link": "https://eldeber.com.bo/economia/transportistas-bolivianos-cruzan-brasil-comprar-diesel-elevan-demanda-70_1796336858",
+      "date": "2026-12-03T22:27:38Z"
     },
     {
-      "source": "Google — BCB reservas",
-      "title": "Reservas Internacionales Netas suman $us 3.158 millones al 30 de abril - Economy Bolivia",
-      "desc": "Reservas Internacionales Netas suman $us 3.158 millones al 30 de abril&nbsp;&nbsp;Economy Bolivia",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcVJkaFRBZTVsQ0hBcEEwTG1kUkdfc0ZIYzlvWkI5YzA2aDJRb1V5ckxMenluMkFxN0xlWENJWE9CX3NpczBRTzBnaUNXR3RCaElTa19FS0tWRGt6aEV2RHg0OVVGS240REtkX25vUTB0QnUzcHRUZW9lTjBlc3h3bzh2bEFvOTJfcE5RSF9EUDA2a21fazNCeHR1WXlfX1JI?oc=5",
-      "date": "2026-12-02T15:31:29Z"
+      "source": "El Deber",
+      "title": "Bolivia registra un superávit comercial de $us 2.320 millones entre enero y octubre",
+      "desc": "En los primeros diez meses de 2026, el valor de las exportaciones fue de 11.733 millones de dólares, mientras que las importaciones totalizaron 9.414 millones, según un análisis elaborado por el IBCE …",
+      "link": "https://eldeber.com.bo/economia/bolivia-registra-superavit-comercial-us-2-320-millones-enero-octubre_1796335881",
+      "date": "2026-12-03T22:11:21Z"
+    },
+    {
+      "source": "Google — Dólar Bolivia",
+      "title": "Dólar hoy en Bolivia: cotización de apertura del 3 de diciembre - Infobae",
+      "desc": "Dólar hoy en Bolivia: cotización de apertura del 3 de diciembre&nbsp;&nbsp;Infobae",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMzlxb1lxN2pzS2xoeEJoMERNTDd1OVlDWFlSUW9RTFE1SFpDYjVDUTRmdGdSUlEyTy02c2l4VVJxWVYzLVF0UXZfMFI2ZGpMbDJWWWl3UnU2RmxhX2cySnBqTkxsNHMzZzdublNjcUFvblJfSEt6bGh3X1VuQTBTNHcwTjFkdUQ2NnpSakI2WUZHcUZPNlhqSFFzSlBuSy1xcnVLUkdUeGtLOW_SAcYBQVVfeXFMTXJzNy1ScmRiZTVtT2pkMW1ZMVF1Q0RKaTNuTUh6N2d2aU5PeE5sQUU3UGp0LWtQUlc5TlhIN0R2R1RhaFZqYVhUM0tEZlVSOEplNFVLRDc4ZWhYcDZVTWxVN0VJWW51SWlJd0VOQkxUQ0NtYmlxTEc5eVJjZG50WHRHbG1SRDJfMGl6NDBncHA4MU9DUXZhRUd3Qi1meVU5TlE2eEZNQ1pEYU81TlFPZFBEMjE3VVJGQkNOTzNKeWx0U3Q3LUV3?oc=5",
+      "date": "2026-12-03T12:17:00Z"
     },
     {
       "source": "Google — Dólar Bolivia",
@@ -185,13 +192,6 @@
     },
     {
       "source": "Google — Dólar Bolivia",
-      "title": "Precio del dólar hoy en Bolivia: cotización de cierre del 1 de diciembre - Infobae",
-      "desc": "Precio del dólar hoy en Bolivia: cotización de cierre del 1 de diciembre&nbsp;&nbsp;Infobae",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPM01qQl9RSXV6NV9aeGl0aFZJSTE3RnRhQ085NE5UamduN2RJSDdlbzk4UzBqQjJCZ2JBX3A5bHhqNUtNbXpwLWgxWTEwc05LbC1SSC1MSXBfWGVFYm1tNlRhU19qUVN4U3JTODZPQWh3RDFod1ZRYkF1bkdtM21ocXF0bHNxT1E3ZEdoZWJ2SEJGRG1Vb0s3Y0d3VjFadDZ5LTJLSmdhZkpDUWptN2ZhaW9MazdMM03SAdIBQVVfeXFMUEpXeXVQSVVlcVJhZW1hTXd3REVsb01GYlREcDdWbHhJVjVCMHF0VDY0ZFc0R0VNc1B2cE53dUt4WW1Ob20xa0NaLTV6NHF6ZnIwTlNhRFRXMkk2Z1k2MU9vSmpDS3FnRlVYSnVqeU96bElsVkZHd1ZfUG94T0ctU0RTb0FYY2V5RkN3NzRvdm5lOGozWWItTTlWb2hFZkt6QzlSNFJsZGo0MjRrLVVWbHZsbHAxUER4b0JRRmctLUxvb2c2aWItV3BLOXpwSUt5UE53?oc=5",
-      "date": "2026-12-01T19:01:00Z"
-    },
-    {
-      "source": "Google — Dólar Bolivia",
       "title": "BCB fija el tipo de cambio en Bs. 11,90 por dólar - La Patria Bolivia",
       "desc": "BCB fija el tipo de cambio en Bs. 11,90 por dólar&nbsp;&nbsp;La Patria Bolivia",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcUNoRkhrQ0JfS3NuT3FQT1ZsRmZINjNub0IzdDBiQjh4cjk1ejN4RER4b29YeXlCQWN3Y0Zpa3NDVHZHaWxYM19LZTBaMXBUYzFmdnFmb2ZDZ0g1TzlsZ2VKQWlTT1VNME5ETHVyUWdOOUxmbGJGaGd1dVg2SUxhTA?oc=5",
@@ -199,24 +199,10 @@
     },
     {
       "source": "Google — BCB reservas",
-      "title": "RIN: BCB prevé triplicar divisas en 2027 - Correo del Sur",
-      "desc": "RIN: BCB prevé triplicar divisas en 2027&nbsp;&nbsp;Correo del Sur",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeXpQMjN0akFQOWdmZlQ4LTdYdS04Q0lkYV82MlpPYzJtb2xvdkctOHdDTUZyMm56SGFVVEFFZXpMbXRLbVlwdzItZHlkVE9IVUV1NF80UHhhcUhFX041VUI1YlNMWnhDaGIxcjE5T09UclNzeFhlaHlGX0xpUFV5WGVsbXd1TF9XRTBPbjU3MFU?oc=5",
-      "date": "2026-11-25T07:29:00Z"
-    },
-    {
-      "source": "Google — BCB reservas",
       "title": "Banco Central de Bolivia proyecta triplicar en 2027 reservas internacionales en divisas - El Potosí",
       "desc": "Banco Central de Bolivia proyecta triplicar en 2027 reservas internacionales en divisas&nbsp;&nbsp;El Potosí",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOekNoWUFjejBLMjYtMl9KREpEell0RXBpOVFtLVVUTHZnQWhZTDRFdjZ3bkpZamQ5ZWVSZ3BtZ3A4dmczN1VfTnFzVlUwSVJHejR6cDVrSUYxY1VwVFA2TE9CUkdPSE14RVVsQnlIMXU0amVwcGI4bWtGNGhJSnU0Nkc0OUJjd0ZjYlVwSmRWMTZRM3ZINnV5MEh3U09GOFRkeEZ4NEpNLTdJS0diWkl4NDl2T250ZU1NaEdqSURzcjRwYUJqS3owakRRUQ?oc=5",
       "date": "2026-11-25T00:33:08Z"
-    },
-    {
-      "source": "Google — BCB reservas",
-      "title": "BCB busca triplicar las reservas en dólares y propone convertir parte del oro el dólares - Opinión Bolivia",
-      "desc": "BCB busca triplicar las reservas en dólares y propone convertir parte del oro el dólares&nbsp;&nbsp;Opinión Bolivia",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWW5zdHBQbFZfTnk3dWVKdzB5c0lJRmFBQUQ3Szlzb3IzWl9VTk44ZVczektwbVBrbFA5RUVLVmhaX1NrVXlkS3BrRDZkS3dtNVN1QlRVcS1Ic0E0QlVqaUJMX0VjOUhMSHllRVhYX1A2dEt0S0FmR0xvSFZLX25VaHk1Q3k0MnN0c014dlhBR2twYnY5ZEVZV09Qb1I0U1hiYXI1LV9uVjU0Tkdod0R1NERpMVg2LXFYdEduV2phVXRKaDAwSkcxSVV30gHPAUFVX3lxTE1RNzB1cWJWTWtoMHplTU1RT3RqYVBWaXUwQ0tkdXNqOEM1SXJqeDBfRUtjU3lxTnRXQWszSFZCSmNQRjFQZWIwZXFGampNUENxSlZkYXNheDdnLUJUd2VKRWkwV1F0bHlzLV9YWDdyVWxseFhualJQLThWdWczWmNTTlRnWkJZTDBjVU5oWm84N2RFSkhGMTlvRFQ5OExsSEprUXR4bTkwY05iTDhkT3N4am1KRTdSd3dpUi1xMng5OXJVMXhra1llSG1VZVNudw?oc=5",
-      "date": "2026-11-24T19:03:21Z"
     },
     {
       "source": "Google — USDT Bolivia",
@@ -227,17 +213,24 @@
     },
     {
       "source": "Google — Economía Bolivia",
-      "title": "BOLIVIA REDUCE LA INFLACIÓN, MULTIPLICA SUS RESERVAS Y RECUPERA CONFIANZA INTERNACIONAL EN EL PRIMER AÑO DEL GOBIERNO DE RODRIGO PAZ | MEFP - MEFP",
-      "desc": "BOLIVIA REDUCE LA INFLACIÓN, MULTIPLICA SUS RESERVAS Y RECUPERA CONFIANZA INTERNACIONAL EN EL PRIMER AÑO DEL GOBIERNO DE RODRIGO PAZ | MEFP&nbsp;&nbsp;MEFP",
+      "title": "BOLIVIA REDUCE LA INFLACIÓN, MULTIPLICA SUS RESERVAS Y RECUPERA CONFIANZA INTERNACIONAL EN EL PRIMER AÑO DEL GOBIERNO DE RODRIGO PAZ - MEFP",
+      "desc": "BOLIVIA REDUCE LA INFLACIÓN, MULTIPLICA SUS RESERVAS Y RECUPERA CONFIANZA INTERNACIONAL EN EL PRIMER AÑO DEL GOBIERNO DE RODRIGO PAZ&nbsp;&nbsp;MEFP",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwZEVWZmRzVERvUzZKTzFGZUlIS0swOU5URHVUV3dLOHNPOVhDWWlfQ3lYZjM0c1dmUHNVcjNHQURUSjVpZ2E2d1V4R1N5ZWFNOUZsRDBfdmVsc3M?oc=5",
       "date": "2026-11-20T08:00:00Z"
     },
     {
+      "source": "Google — Economía Bolivia",
+      "title": "Informe revela avances en la economía boliviana en 2026 - La Patria Bolivia",
+      "desc": "Informe revela avances en la economía boliviana en 2026&nbsp;&nbsp;La Patria Bolivia",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZW1uWFVQakRFUmk3OEVaWmItYnE4ODBuSTdYVmFOTWgwUzE1TzJqT3p3cjl0VzJ6SUNmTy1Gc0l4UXMyZkpsRnY1SUV1UW16SHNiWjBPRUJCMXVRQmxUeHA0TDdGblFuWTFxelFaR1QtVlFJSC1lS2JHcGFkYS0wMkRMMUNYaXN3VlNXY2tBX3E?oc=5",
+      "date": "2026-11-20T08:00:00Z"
+    },
+    {
       "source": "Google — INE inflación",
-      "title": "INE: Bolivia registró una inflación de 2,15% en el Índice de Precios al Consumidor - Economy Bolivia",
-      "desc": "INE: Bolivia registró una inflación de 2,15% en el Índice de Precios al Consumidor&nbsp;&nbsp;Economy Bolivia",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNLThXWUVfWmxwbFdJRUdhZ0E4c2Z0bXl2WW0tRlppS19oNVN0dTZKZVF3dVNJc2JUMFhvUy05U0hldkJ2RVZ2aVNRdExBZFUyVjFuYWlIa3FGZnRTOW9hZGFZZTc0ckNhRkVnanY2LWtCWVNreV9wcS01anAwNXREQWEzaWRVZDYxcFc1Sk5iZGJiM1V3TFhXNThnSkloZ0doeWpJcGE0SC1BMDg?oc=5",
-      "date": "2026-11-10T19:20:01Z"
+      "title": "BOLIVIA REGISTRA UNA VARIACIÓN MENSUAL DEL IPC DE 2,07% EN OCTUBRE DE 2026 - Ine.gob.bo",
+      "desc": "BOLIVIA REGISTRA UNA VARIACIÓN MENSUAL DEL IPC DE 2,07% EN OCTUBRE DE 2026&nbsp;&nbsp;Ine.gob.bo",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOalFIajhuWWFuVmZCblJMZ2FOTEVQMDlQc21ZWWNPOUhzQ240TXY2SHQ3Y3EyOU5qQ3JNQVFHeS10SVVpRlNrVGwyQXVabXFDUXZWM1hlYno4aWJyR0ZZNUY2NzB2TV84cVZXQTV4akpCa19QbVZSSFRLZ3RUSTBpekdhU0N3TU1nWE9QRzRJM0MtNklNY04tYlcyZS1DY1c0MWY1SGpnUy0wdw?oc=5",
+      "date": "2026-11-05T08:00:00Z"
     },
     {
       "source": "Google — FMI Bolivia",
@@ -248,9 +241,16 @@
     },
     {
       "source": "Google — BCB reservas",
-      "title": "A septiembre, reservas del BCB suman $us 932,8 MM; 8,7% más que en el segundo trimestre - La Razón Digital Bolivia",
-      "desc": "A septiembre, reservas del BCB suman $us 932,8 MM; 8,7% más que en el segundo trimestre&nbsp;&nbsp;La Razón Digital Bolivia",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNVc2TnRwOUNadVYtUGNrZEZqVzdMX2o1djdWejN6S0FTLWVpZVJQNkFQX2pSY3BGQnU1c2hKSF9JRWo2b1ZMZTFKZ2QwYnVSSS1sSDlRQ1NUckNxdmlXM09ucWxfMXpXSGh1UHFHcUZaWHo2NEU0Q0p0b2dLYXBNWE9STEt5b0dGM1RNM3VsVXU3bm5kMi1LU1JKU3ptXzVJclpSdUxWaC02NzBRdkdZdVRmanNDdTdBMlU3OTcyUGJWTEtWT1VjSnF4Yw?oc=5",
+      "title": "BCB reporta incremento en reservas internacionales de Bolivia - La Patria Bolivia",
+      "desc": "BCB reporta incremento en reservas internacionales de Bolivia&nbsp;&nbsp;La Patria Bolivia",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMFA2Z0VWZFhtbkNOOVNmSlVsZlAtZkJxNno5SUVzSDRnZ1AxNGtFT0pSR0NqNjZaVVVMOU1FMzhxZXV2aUpZcEIwa2pHTy1TQ0pjMHhINGdMUkU0NWwyWkNzbUlzS3lkWkg5bWI1NnVtMGdDTHRBLWdvZkRwTDRraUV2UzNYZ2VPMHVxTDU4SGNKQVowclRSYzNvcURtOVFFbkIw?oc=5",
+      "date": "2026-10-09T07:00:00Z"
+    },
+    {
+      "source": "Google — BCB reservas",
+      "title": "Reservas Internacionales alcanzan a $us 3.932,8 millones a septiembre, según el BCB - Opinión Bolivia",
+      "desc": "Reservas Internacionales alcanzan a $us 3.932,8 millones a septiembre, según el BCB&nbsp;&nbsp;Opinión Bolivia",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcUxneDk4bTdrRERzczh2ZXJvZm9hc0NOcmYyeHBEU0h2REhVSTdFWUlUMkZPMXdKQVpVdm9QOVFhQnY0aHliaV84ZXFTRFlkUEltOVhwSVN3ZXhaaEtwRGtGa2huMXBHNWVOb0k2OXlIRWZkQmU0NXdJNFVIYTYwUl82bkNSR3huN29tZVVZc0VQZFBnU184VzZ5UUFGQkRzbnphNnBIYk5ZWWc4Vjd3QkJwakpSWHM1SUtRWU4td2E2b3fSAcgBQVVfeXFMT0pTbDdOLXoxcGdKektkcVhqZW41N1ptRjhyR1lQR1czM3hUanRyYkFYb3ZBTlJWMlk5a1E0QWIydHV3cVJrbEZLalV6QXdWTzdqanQ0Z19iR3R1RjVJaU5uUU0xbWdERDFEazRIVVJNS3B5Y0VzN0xsLUFiTFBiTFo2TDZKM2wxSVFRcmZpeFBxbEdGMVlmZWI3a3A3bXFBZldiZDc3VDVxTGI4RFY2M0JrdEZ6WFZsRkRrZnVBTmtYUFZCdFJraWY?oc=5",
       "date": "2026-10-09T07:00:00Z"
     },
     {
@@ -283,10 +283,10 @@
     }
   ],
   "prediction": {
-    "buyTomorrow": 12.04,
-    "sellTomorrow": 12.08,
-    "changeBuy": -0.04,
-    "changeSell": -0.05,
+    "buyTomorrow": 12.01,
+    "sellTomorrow": 12.06,
+    "changeBuy": -0.02,
+    "changeSell": -0.03,
     "trend": "baja",
     "confidence": "alta",
     "basedOnDays": 7
@@ -4424,8 +4424,8 @@
     },
     {
       "date": "2026-12-03",
-      "buy": 12.08,
-      "sell": 12.13
+      "buy": 12.03,
+      "sell": 12.09
     }
   ]
 }
