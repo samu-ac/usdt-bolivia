@@ -1,21 +1,21 @@
 {
-  "lastUpdated": "2026-12-04T08:47:27Z",
+  "lastUpdated": "2026-12-04T13:23:11Z",
   "displayDate": "viernes 4 de diciembre, 2026",
   "binance": {
-    "buy": 12.05,
-    "sell": 12.14,
+    "buy": 12.07,
+    "sell": 12.12,
     "available": true,
     "source": "binance_p2p"
   },
   "eldorado": {
     "buy": 12.12,
-    "sell": 11.96,
+    "sell": 11.97,
     "available": true,
     "source": "api_dbb_eldorado"
   },
   "takenos": {
-    "buy": 12.36,
-    "sell": 11.95,
+    "buy": 12.35,
+    "sell": 11.96,
     "available": true,
     "source": "api_dbb_takenos"
   },
@@ -26,38 +26,38 @@
     "source": "api_dbb_wallbit"
   },
   "airtm": {
-    "buy": 12.36,
-    "sell": 11.81,
+    "buy": 12.35,
+    "sell": 11.8,
     "available": true,
     "source": "api_dbb_airtm"
   },
   "bybit": {
-    "buy": 12.08,
+    "buy": 12.09,
     "sell": 12.05,
     "available": true,
     "source": "api_dbb_bybit"
   },
   "saldoar": {
     "buy": 12.28,
-    "sell": 11.98,
+    "sell": 12.0,
     "available": true,
     "source": "api_dbb_saldoar"
   },
   "bcb": {
     "officialBuy": 12.07,
     "officialSell": 12.07,
-    "referentialBuy": 12.05,
-    "referentialSell": 12.14,
+    "referentialBuy": 12.07,
+    "referentialSell": 12.12,
     "vrdBuy": 9.79,
     "vrdSell": 10.0,
     "source": "api_dbb_officialRate",
-    "fetchedAt": "2026-12-04T08:47:21Z"
+    "fetchedAt": "2026-12-04T13:23:05Z"
   },
   "banks": [
     {
       "name": "Banco Fortaleza",
-      "buy": 11.73,
-      "sell": 12.33
+      "buy": 11.77,
+      "sell": 12.37
     },
     {
       "name": "BCP",
@@ -108,87 +108,66 @@
   "news": [
     {
       "source": "La Razón",
-      "title": "ANH baja el diésel en 31 centavos y fija el litro en Bs 18,55",
-      "desc": "La nueva tarifa rige desde las 00.00 de este viernes, en medio del conflicto con el transporte- \nThe post ANH baja el diésel en 31 centavos y fija el litro en Bs 18,55 appeared first on La Razón.",
-      "link": "https://larazon.bo/economia-y-empresa/2026/12/04/anh-baja-el-diesel-en-31-centavos-y-fija-el-litro-en-bs-1855/",
-      "date": "2026-12-04T05:08:30Z"
+      "title": "El Niño golpea a 215 municipios y el Gobierno activa financiamiento externo",
+      "desc": "El viceministro de Defensa Civil, Roberto Rivero, reportó este jueves que, hasta el 30 de noviembre, los fenómenos climáticos afectaron a 215 municipios del país. Si bien la sequía y las heladas se co…",
+      "link": "https://larazon.bo/premium/2026/12/04/el-nino-golpea-a-215-municipios-y-el-gobierno-activa-financiamiento-externo-2/",
+      "date": "2026-12-04T13:22:17Z"
     },
     {
       "source": "La Razón",
-      "title": "Nvidia: El retorno del rey",
-      "desc": "En el set del poder contemporáneo, la liturgia importa más que las cifras. El martes 24 de noviembre, Jensen Huang cruzó nuevamente los pasillos de la sede de Nvidia en Santa Clara, despojado de su ac…",
-      "link": "https://larazon.bo/voces/2026/12/04/nvidia-el-retorno-del-rey/",
-      "date": "2026-12-04T04:46:17Z"
+      "title": "Doria Medina califica de ‘chacota’ el sistema de precios del diésel",
+      "desc": "Samuel Doria Medina cuestionó en X que el precio del diésel haya vuelto a cambiar cuatro días después de la última variación, cuando se había anunciado una revisión cada siete días\nThe post Doria Medi…",
+      "link": "https://larazon.bo/economia-y-empresa/2026/12/04/doria-medina-califica-de-chacota-el-sistema-de-precios-del-diesel/",
+      "date": "2026-12-04T12:54:52Z"
+    },
+    {
+      "source": "El Deber",
+      "title": "El Gobierno busca frenar el paro del transporte y pide a los choferes llegar al diálogo con propuestas",
+      "desc": "El ministro de Obras Públicas, Mauricio Zamora, confirmó que la reunión será este viernes a las 14:00 en Santa Cruz. Señaló que el precio del diésel volvió a bajar y espera alcanzar una solución defin…",
+      "link": "https://eldeber.com.bo/santa-cruz/gobierno-busca-frenar-paro-transporte-pide-choferes-llegar-dialogo-propuestas_1796387550",
+      "date": "2026-12-04T12:32:30Z"
     },
     {
       "source": "La Razón",
-      "title": "¿Por qué no probar un horario de verano en Bolivia?",
-      "desc": "Cada noviembre, cuando el sol empieza a iluminar las calles cruceñas a las 05:29 de la mañana y las paceñas poco antes de las 06:00, muchos bolivianos seguimos durmiendo. Horas más tarde, al caer la t…",
-      "link": "https://larazon.bo/voces/2026/12/04/por-que-no-probar-un-horario-de-verano-en-bolivia/",
-      "date": "2026-12-04T04:41:48Z"
-    },
-    {
-      "source": "La Razón",
-      "title": "Bolivia y el costo de la inestabilidad",
-      "desc": "¿Puede la historia económica y social de Bolivia ayudarnos a comprender su actual situación política? Sin duda. Revisar nuestro desempeño frente a otros países de América Latina durante los últimos 13…",
-      "link": "https://larazon.bo/voces/2026/12/04/bolivia-y-el-costo-de-la-inestabilidad/",
-      "date": "2026-12-04T04:38:06Z"
+      "title": "Gasolina basura: Comisión identifica a unos 10 responsables, Dorgathen y Akly entre ellos",
+      "desc": "La investigación de la Comisión del Senado reveló como uno de los principales problemas a la empresa Futura, una firma unipersonal constituida apenas 18 días antes de recibir un contrato.\nThe post Gas…",
+      "link": "https://larazon.bo/economia-y-empresa/2026/12/04/gasolina-basura-comision-identifica-a-unos-10-responsables-dorgathen-y-akly-entre-ellos/",
+      "date": "2026-12-04T12:06:45Z"
     },
     {
       "source": "El Deber",
-      "title": "San Ramón anuncia bloqueo mientras el Gobierno y transportistas buscan una salida al conflicto",
-      "desc": "Sectores gremiales, transportistas, campesinos, mineros y organizaciones territoriales resolvieron en un cabildo iniciar un bloqueo de caminos desde las cero horas de este viernes. La medida se anunci…",
-      "link": "https://eldeber.com.bo/pais/san-ramon-anuncia-bloqueo-mientras-gobierno-transportistas-buscan-salida-conflicto_1796352844",
-      "date": "2026-12-04T02:54:04Z"
+      "title": "Aprehenden a Reymi Ferreira por contratos lesivos en caso 'radares'",
+      "desc": "La Fiscalía alista imputación contra el exministro de Defensa de Evo Morales por cuatro delitos. Una auditoría estableció que solo dos de los 13 radares adquiridos a la empresa francesa Thales operaba…",
+      "link": "https://eldeber.com.bo/pais/aprehenden-reymi-ferreira-contratos-lesivos-caso-radares_1796384460",
+      "date": "2026-12-04T11:41:00Z"
     },
     {
       "source": "El Deber",
-      "title": "EEUU apuesta por Bolivia, respalda el gobierno de Paz y plantea reformas para atraer inversiones",
-      "desc": "El secretario adjunto para Asuntos del Hemisferio Occidental, Juan Pablo Segura, destacó la asistencia de más de $us 72 millones otorgada a Bolivia y planteó fortalecer las normas para atraer capital …",
-      "link": "https://eldeber.com.bo/pais/eeuu-apuesta-bolivia-respalda-gobierno-paz-plantea-reformas-atraer-inversiones_1796351485",
-      "date": "2026-12-04T02:31:25Z"
+      "title": "CAF aporta $us 150.000 para diseñar la política ferroviaria y fijar las normas del sector",
+      "desc": "Ayer se presentó la Hoja de Ruta para el Transporte Ferroviario 2026–2037, que identifica 16 proyectos para integrar las redes Oriental y Andina y mejorar la conexión logística del país, que demandan …",
+      "link": "https://eldeber.com.bo/economia/caf-aporta-us-150-000-disenar-politica-ferroviaria-fijar-normas-sector_1796383492",
+      "date": "2026-12-04T11:24:52Z"
     },
     {
       "source": "El Deber",
-      "title": "Diésel: despliegan personal de las Fuerzas Armadas y Policía para evitar nuevos bloqueos",
-      "desc": "El ministro también indicó que la ampliación vigente del estado de excepción está próxima a concluir y que su continuidad podrá ser analizada de cara a enero",
-      "link": "https://eldeber.com.bo/pais/diesel-despliegan-personal-fuerzas-armadas-policia-evitar-nuevos-bloqueos_1796350870",
-      "date": "2026-12-04T02:21:10Z"
+      "title": "Washington apuesta por Paz con una agenda de inversiones y seguridad",
+      "desc": "El subsecretario Segura concentró en Santa Cruz una intensa agenda política y empresarial. Cuestionó los bloqueos, defendió las reformas del Gobierno y pidió que se ejerza presión contra grupos crimin…",
+      "link": "https://eldeber.com.bo/pais/washington-apuesta-paz-agenda-inversiones-seguridad_1796382631",
+      "date": "2026-12-04T11:10:31Z"
     },
     {
       "source": "El Deber",
-      "title": "Diésel: hay alta expectativa por la reunión de este viernes entre el gobierno y los transportistas",
-      "desc": "La cita esta fijada para este viernes, a las 14:30 en YPFB. Para ello, el dirigente de los Choferes de Bolivia, Lucio Gómez, llegó este jueves a la capital cruceña",
-      "link": "https://eldeber.com.bo/pais/diesel-hay-alta-expectativa-reunion-este-viernes-gobierno-transportistas_1796348435",
-      "date": "2026-12-04T01:40:35Z"
+      "title": "El diésel baja a Bs 18,55 por litro: la actualización llega antes del diálogo entre el Gobierno y los choferes",
+      "desc": "La ANH anunció una nueva actualización del precio del carburante. La rebaja se conoce antes de la reunión que sostendrán hoy los choferes y el Gobierno en Santa Cruz.",
+      "link": "https://eldeber.com.bo/pais/diesel-baja-bs-18-55-litro-actualizacion-llega-antes-dialogo-gobierno-choferes_1796381242",
+      "date": "2026-12-04T10:47:22Z"
     },
     {
-      "source": "El Deber",
-      "title": "Blooming, sancionado por la FIFA tras la demanda de Antony Vásquez",
-      "desc": "El club celeste deberá cancelar la deuda con el delantero colombiano para levantar la prohibición de registrar nuevos futbolistas.",
-      "link": "https://eldeber.com.bo/deportes/blooming-sancionado-fifa-demanda-antony-vasquez_1796348406",
-      "date": "2026-12-04T01:40:06Z"
-    },
-    {
-      "source": "La Razón",
-      "title": "EEUU busca fortalecer lucha contra el crimen organizado e inversión para Bolivia",
-      "desc": "El subsecretario de Estado de dicho país destacó \"la amistad\" con el Gobierno nacional y destacó el potencial de Bolivia.\nThe post EEUU busca fortalecer lucha contra el crimen organizado e inversión p…",
-      "link": "https://larazon.bo/nacional/2026/12/03/eeuu-busca-fortalecer-lucha-contra-el-crimen-organizado-e-inversion-para-bolivia/",
-      "date": "2026-12-04T00:53:19Z"
-    },
-    {
-      "source": "Google — BCB reservas",
-      "title": "BCB afirma que $us 3.158 millones de reservas cubren “satisfactoriamente” deuda externa e importaciones - Economy Bolivia",
-      "desc": "BCB afirma que $us 3.158 millones de reservas cubren “satisfactoriamente” deuda externa e importaciones&nbsp;&nbsp;Economy Bolivia",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYW1qWGFzN1VoV2lYYkxNUDRQcm9QM1R5RzFOV0RUUmdMUHNQQWtwWmtJN2lnY3VQVGV5Mnd4NkZCMnhuck1BVExCeTlKOTZCYVI5UWZ6Nmt2QmNVQXN4SzUzUjYtZnFHNlJVWDBidEZjSGlZU280amZhM0RHaEhhY3k5REZFOGdlS09iS2s5dFZZT00zYXhYRVMxMW04MXVFdFFoQkFad1p2MHYwVFBPeThUQW5LMENQZXpRcExEUXIzdFI4T2UwYmV4MA?oc=5",
-      "date": "2026-12-03T22:23:37Z"
-    },
-    {
-      "source": "Google — BCB reservas",
-      "title": "BCB: Reservas Internacionales Netas registran un saldo de $us 1.905 millones a agosto el 2024 - Economy Bolivia",
-      "desc": "BCB: Reservas Internacionales Netas registran un saldo de $us 1.905 millones a agosto el 2024&nbsp;&nbsp;Economy Bolivia",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRWI5TFFHWEN2aW9lSDE0ZE1mMjl2cUNXaEJRaWhUZHcxT0RWWWVFb1FQYkw1dlJNRjdCM2dFQi1EWWlhTVYwQ2IzMUdQMTVmQ3ZsNUZtQkU2d2F2SlRtSGhiSXlUWjREazFKWEtnTHpzdkZSRWdZemlzckx5TnBCS3dORUkzZjJtY2NOVkxvVm85Mkx6TXBLYndoX19LdDc0WGZFcW1iZ2lKQl9NeGxpeGRVb3BZdkE?oc=5",
-      "date": "2026-12-03T20:55:46Z"
+      "source": "Google — Dólar Bolivia",
+      "title": "El dólar registra nuevos cambios en Bolivia: estos son los valores de este viernes - Red Uno",
+      "desc": "El dólar registra nuevos cambios en Bolivia: estos son los valores de este viernes&nbsp;&nbsp;Red Uno",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORUNjU2xlTk40US15TWJDRndaM1VhQW5wSmF4LWR3SnJtNlNtUm9VX3RQTllESU9nT00td0RPUkt0YU1SS0F0RlRlY0JuZ2phZ3ZyNHRCdzlVeFBHRzJwcWZ6STkwUkNRNHdDR1RBWEZsdHJQVkNMMUxFaUZFVndpbDRqcUFCaGxISGoxbVVLZ0h0TzQzNVcwR0FOQTRrN1g5eE9vamRsZVJqV1hxMXBUWTkzVDlJV0hDUzFZSkZoR1pnX3VNTlVRWA?oc=5",
+      "date": "2026-12-04T10:37:45Z"
     },
     {
       "source": "Google — Dólar Bolivia",
@@ -196,13 +175,6 @@
       "desc": "Dólar hoy en Bolivia: cotización de apertura del 3 de diciembre&nbsp;&nbsp;Infobae",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMzlxb1lxN2pzS2xoeEJoMERNTDd1OVlDWFlSUW9RTFE1SFpDYjVDUTRmdGdSUlEyTy02c2l4VVJxWVYzLVF0UXZfMFI2ZGpMbDJWWWl3UnU2RmxhX2cySnBqTkxsNHMzZzdublNjcUFvblJfSEt6bGh3X1VuQTBTNHcwTjFkdUQ2NnpSakI2WUZHcUZPNlhqSFFzSlBuSy1xcnVLUkdUeGtLOW_SAcYBQVVfeXFMTXJzNy1ScmRiZTVtT2pkMW1ZMVF1Q0RKaTNuTUh6N2d2aU5PeE5sQUU3UGp0LWtQUlc5TlhIN0R2R1RhaFZqYVhUM0tEZlVSOEplNFVLRDc4ZWhYcDZVTWxVN0VJWW51SWlJd0VOQkxUQ0NtYmlxTEc5eVJjZG50WHRHbG1SRDJfMGl6NDBncHA4MU9DUXZhRUd3Qi1meVU5TlE2eEZNQ1pEYU81TlFPZFBEMjE3VVJGQkNOTzNKeWx0U3Q3LUV3?oc=5",
       "date": "2026-12-03T12:17:00Z"
-    },
-    {
-      "source": "Google — Dólar Bolivia",
-      "title": "¿A cuánto se cotiza el dólar después de la nueva actualización del BCB? - Red Uno",
-      "desc": "¿A cuánto se cotiza el dólar después de la nueva actualización del BCB?&nbsp;&nbsp;Red Uno",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS0tCMjVQeEpPYWdZWjdOY0pVdXE2QXFxelZXRWQwZmlNQXJyWkJCSEp0YXpJeFVBc0IwWXlmcFFVV0ZZUklYVTFiaEoydF9MeHBnY1RMNHhKV1JpdURGbDdyRFJUN0ZDZzJsd0RpM1VXYjY3UUpHVTl2VlVWZFpNV3RuOE1rZnl6OHFibjJQYS1Mb0ZvWHJnd3dFWXlfQlk?oc=5",
-      "date": "2026-12-03T10:49:45Z"
     },
     {
       "source": "Google — Dólar Bolivia",
@@ -226,18 +198,25 @@
       "date": "2026-11-25T00:33:08Z"
     },
     {
-      "source": "Google — BCB reservas",
-      "title": "BCB busca triplicar las reservas en dólares y propone convertir parte del oro el dólares - Opinión Bolivia",
-      "desc": "BCB busca triplicar las reservas en dólares y propone convertir parte del oro el dólares&nbsp;&nbsp;Opinión Bolivia",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWW5zdHBQbFZfTnk3dWVKdzB5c0lJRmFBQUQ3Szlzb3IzWl9VTk44ZVczektwbVBrbFA5RUVLVmhaX1NrVXlkS3BrRDZkS3dtNVN1QlRVcS1Ic0E0QlVqaUJMX0VjOUhMSHllRVhYX1A2dEt0S0FmR0xvSFZLX25VaHk1Q3k0MnN0c014dlhBR2twYnY5ZEVZV09Qb1I0U1hiYXI1LV9uVjU0Tkdod0R1NERpMVg2LXFYdEduV2phVXRKaDAwSkcxSVV30gHPAUFVX3lxTE1RNzB1cWJWTWtoMHplTU1RT3RqYVBWaXUwQ0tkdXNqOEM1SXJqeDBfRUtjU3lxTnRXQWszSFZCSmNQRjFQZWIwZXFGampNUENxSlZkYXNheDdnLUJUd2VKRWkwV1F0bHlzLV9YWDdyVWxseFhualJQLThWdWczWmNTTlRnWkJZTDBjVU5oWm84N2RFSkhGMTlvRFQ5OExsSEprUXR4bTkwY05iTDhkT3N4am1KRTdSd3dpUi1xMng5OXJVMXhra1llSG1VZVNudw?oc=5",
-      "date": "2026-11-24T19:03:21Z"
-    },
-    {
       "source": "Google — USDT Bolivia",
       "title": "Comunidad Andina llevará capacitación sobre delitos con criptomonedas a Bolivia - CriptoNoticias",
       "desc": "Comunidad Andina llevará capacitación sobre delitos con criptomonedas a Bolivia&nbsp;&nbsp;CriptoNoticias",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ1M2WUJCRlBTM1N2R2JzcEtoUy0yNlVXNkhaWUNwdGhrZkJBVENXekFYS1VCbm1BWjhzUzdxZlNmVkZ6V1Y3NlFSTHRhWnV5YmcxRjVDXy1NalV6RFZrMlJWam5vY3hHbGRZOXNzMXFITkdCSjM5cEhsQzNfTkU0cW0wXzJnRGNJdzZRaGdLcDRNWjZjRHVZUEh0cWMtMHIzaW9ZaQ?oc=5",
       "date": "2026-11-24T08:00:00Z"
+    },
+    {
+      "source": "Google — Economía Bolivia",
+      "title": "BOLIVIA REDUCE LA INFLACIÓN, MULTIPLICA SUS RESERVAS Y RECUPERA CONFIANZA INTERNACIONAL EN EL PRIMER AÑO DEL GOBIERNO DE RODRIGO PAZ - MEFP",
+      "desc": "BOLIVIA REDUCE LA INFLACIÓN, MULTIPLICA SUS RESERVAS Y RECUPERA CONFIANZA INTERNACIONAL EN EL PRIMER AÑO DEL GOBIERNO DE RODRIGO PAZ&nbsp;&nbsp;MEFP",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwZEVWZmRzVERvUzZKTzFGZUlIS0swOU5URHVUV3dLOHNPOVhDWWlfQ3lYZjM0c1dmUHNVcjNHQURUSjVpZ2E2d1V4R1N5ZWFNOUZsRDBfdmVsc3M?oc=5",
+      "date": "2026-11-20T08:00:00Z"
+    },
+    {
+      "source": "Google — Economía Bolivia",
+      "title": "Informe revela avances en la economía boliviana en 2026 - La Patria Bolivia",
+      "desc": "Informe revela avances en la economía boliviana en 2026&nbsp;&nbsp;La Patria Bolivia",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZW1uWFVQakRFUmk3OEVaWmItYnE4ODBuSTdYVmFOTWgwUzE1TzJqT3p3cjl0VzJ6SUNmTy1Gc0l4UXMyZkpsRnY1SUV1UW16SHNiWjBPRUJCMXVRQmxUeHA0TDdGblFuWTFxelFaR1QtVlFJSC1lS2JHcGFkYS0wMkRMMUNYaXN3VlNXY2tBX3E?oc=5",
+      "date": "2026-11-20T08:00:00Z"
     },
     {
       "source": "Google — INE inflación",
@@ -248,9 +227,16 @@
     },
     {
       "source": "Google — BCB reservas",
-      "title": "A septiembre, reservas del BCB suman $us 932,8 MM; 8,7% más que en el segundo trimestre - La Razón Digital Bolivia",
-      "desc": "A septiembre, reservas del BCB suman $us 932,8 MM; 8,7% más que en el segundo trimestre&nbsp;&nbsp;La Razón Digital Bolivia",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNVc2TnRwOUNadVYtUGNrZEZqVzdMX2o1djdWejN6S0FTLWVpZVJQNkFQX2pSY3BGQnU1c2hKSF9JRWo2b1ZMZTFKZ2QwYnVSSS1sSDlRQ1NUckNxdmlXM09ucWxfMXpXSGh1UHFHcUZaWHo2NEU0Q0p0b2dLYXBNWE9STEt5b0dGM1RNM3VsVXU3bm5kMi1LU1JKU3ptXzVJclpSdUxWaC02NzBRdkdZdVRmanNDdTdBMlU3OTcyUGJWTEtWT1VjSnF4Yw?oc=5",
+      "title": "BCB reporta incremento en reservas internacionales de Bolivia - La Patria Bolivia",
+      "desc": "BCB reporta incremento en reservas internacionales de Bolivia&nbsp;&nbsp;La Patria Bolivia",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMFA2Z0VWZFhtbkNOOVNmSlVsZlAtZkJxNno5SUVzSDRnZ1AxNGtFT0pSR0NqNjZaVVVMOU1FMzhxZXV2aUpZcEIwa2pHTy1TQ0pjMHhINGdMUkU0NWwyWkNzbUlzS3lkWkg5bWI1NnVtMGdDTHRBLWdvZkRwTDRraUV2UzNYZ2VPMHVxTDU4SGNKQVowclRSYzNvcURtOVFFbkIw?oc=5",
+      "date": "2026-10-09T07:00:00Z"
+    },
+    {
+      "source": "Google — BCB reservas",
+      "title": "Reservas Internacionales alcanzan a $us 3.932,8 millones a septiembre, según el BCB - Opinión Bolivia",
+      "desc": "Reservas Internacionales alcanzan a $us 3.932,8 millones a septiembre, según el BCB&nbsp;&nbsp;Opinión Bolivia",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcUxneDk4bTdrRERzczh2ZXJvZm9hc0NOcmYyeHBEU0h2REhVSTdFWUlUMkZPMXdKQVpVdm9QOVFhQnY0aHliaV84ZXFTRFlkUEltOVhwSVN3ZXhaaEtwRGtGa2huMXBHNWVOb0k2OXlIRWZkQmU0NXdJNFVIYTYwUl82bkNSR3huN29tZVVZc0VQZFBnU184VzZ5UUFGQkRzbnphNnBIYk5ZWWc4Vjd3QkJwakpSWHM1SUtRWU4td2E2b3fSAcgBQVVfeXFMT0pTbDdOLXoxcGdKektkcVhqZW41N1ptRjhyR1lQR1czM3hUanRyYkFYb3ZBTlJWMlk5a1E0QWIydHV3cVJrbEZLalV6QXdWTzdqanQ0Z19iR3R1RjVJaU5uUU0xbWdERDFEazRIVVJNS3B5Y0VzN0xsLUFiTFBiTFo2TDZKM2wxSVFRcmZpeFBxbEdGMVlmZWI3a3A3bXFBZldiZDc3VDVxTGI4RFY2M0JrdEZ6WFZsRkRrZnVBTmtYUFZCdFJraWY?oc=5",
       "date": "2026-10-09T07:00:00Z"
     },
     {
@@ -280,13 +266,27 @@
       "desc": "GOBIERNO TRANSPARENTA LOS ALCANCES DEL ACUERDO CON EL FMI Y EXPLICA CÓMO CONTRIBUIRÁ A LA RECUPERACIÓN ECONÓMICA DEL PAÍS | MEFP&nbsp;&nbsp;MEFP",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80eFRQOEprd3V6bXJOQ0w4X0xGeDhJaWx5VHdCeldrdzVjbjNJQURtM3FLU29hLWdYcEdrUmFMZHJGSVBOTzZwbG04R2tMX0ZIRE5tSnhNZ19uRzg?oc=5",
       "date": "2026-09-10T07:00:00Z"
+    },
+    {
+      "source": "Google — INE inflación",
+      "title": "EL ÍNDICE DE PRECIOS AL CONSUMIDOR (IPC) PRESENTÓ UNA VARIACIÓN POSITIVA DE 1,10% EN AGOSTO DE 2026 - Ine.gob.bo",
+      "desc": "EL ÍNDICE DE PRECIOS AL CONSUMIDOR (IPC) PRESENTÓ UNA VARIACIÓN POSITIVA DE 1,10% EN AGOSTO DE 2026&nbsp;&nbsp;Ine.gob.bo",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdnBkQk5zczY5ekNqYkFYSlpQYW5ZR2VBbFhDMktHcGZfQndSUWMtTHFFSjB6bW1mMExpT2V0LVUyLTI5MWhrTV9HRFpsc01NR1p5eEo4RTNhQXdSVDVYcXh6dFBUZmZkam81Umpsall0RzRuT1lsM1FzSHRyazlBeFRXMWlvZHI5QmhwbmdFcElwcm5SLVNETWVsTU1qeHJEV0NpZDdUTHJoVGtrSktKMFBraEVvdC13c3RnZWtsQmFNMGstdms1MA?oc=5",
+      "date": "2026-09-03T07:00:00Z"
+    },
+    {
+      "source": "Google — Economía Bolivia",
+      "title": "Quién es Christian Morales, el nuevo ministro de Economía en Bolivia - Infobae",
+      "desc": "Quién es Christian Morales, el nuevo ministro de Economía en Bolivia&nbsp;&nbsp;Infobae",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdUN2bGVsNjZJMUMxMW1FVHZLWnNKSVB1X0NXdzBGZm9yWnVkTXRKYVdnamg4VEpmSS1LcWtSbkdlZ0x1NFp4dG9aOGZzVWZBSVU3YzJEZFNzNy03WHBUX1lUYXFGUS1Oc1JRcEZWRnRxMEZ3bjMwVjZtSlRhdXlCRTN5ZlJEOTgzc0JFUDk0Uk1jOVlxM3lfclI3Q3Nac1ZlNHZ5N1Y2S2d1MDlCSWZhZXp4SUNkRGt4cUJYNkl2aU4tY2NM0gHfAUFVX3lxTE5KU29rVUNIbk9ROURENXRhX1hHUnFETFpxaDhVcDFPbHpYS0dDbXFQVUNmejlOTkw4c3NUc0RaTDFlU1dfdFl6YlpnN3JwUEdnMnlic2ROLWxsdkpfRjJMQ05ORjRvVkN4bHcxOG1wam91SER5QTdGR05icTdiTEtkNzlqdnlVWVVsU1RHUGVxU2g3LTgwX2wyOVdvTWFtWDRreUFNUk8tZXVXaWptVVoxSWloNDY4YmxZLWw5ZHFZb1JKN3A0LV9zWVlnMHZLRGVERFVUTlhLaWc0UDBBaUk?oc=5",
+      "date": "2026-08-26T07:00:00Z"
     }
   ],
   "prediction": {
-    "buyTomorrow": 12.05,
-    "sellTomorrow": 12.13,
-    "changeBuy": 0.0,
-    "changeSell": -0.01,
+    "buyTomorrow": 12.06,
+    "sellTomorrow": 12.12,
+    "changeBuy": -0.01,
+    "changeSell": 0.0,
     "trend": "estable",
     "confidence": "alta",
     "basedOnDays": 7
@@ -4429,8 +4429,8 @@
     },
     {
       "date": "2026-12-04",
-      "buy": 12.05,
-      "sell": 12.14
+      "buy": 12.07,
+      "sell": 12.12
     }
   ]
 }
