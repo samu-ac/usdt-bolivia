@@ -1,57 +1,57 @@
 {
-  "lastUpdated": "2026-12-04T20:05:10Z",
+  "lastUpdated": "2026-12-05T03:12:47Z",
   "displayDate": "viernes 4 de diciembre, 2026",
   "binance": {
-    "buy": 12.06,
-    "sell": 12.11,
+    "buy": 12.09,
+    "sell": 12.15,
     "available": true,
     "source": "binance_p2p"
   },
   "eldorado": {
-    "buy": 12.11,
-    "sell": 12.0,
+    "buy": 12.13,
+    "sell": 12.05,
     "available": true,
     "source": "api_dbb_eldorado"
   },
   "takenos": {
-    "buy": 12.35,
-    "sell": 11.94,
+    "buy": 12.38,
+    "sell": 11.98,
     "available": true,
     "source": "api_dbb_takenos"
   },
   "wallbit": {
-    "buy": 12.27,
-    "sell": 11.9,
+    "buy": 12.31,
+    "sell": 11.94,
     "available": true,
     "source": "api_dbb_wallbit"
   },
   "airtm": {
-    "buy": 12.34,
-    "sell": 11.79,
+    "buy": 12.39,
+    "sell": 11.84,
     "available": true,
     "source": "api_dbb_airtm"
   },
   "bybit": {
-    "buy": 12.09,
-    "sell": 12.08,
+    "buy": 12.11,
+    "sell": 12.1,
     "available": true,
     "source": "api_dbb_bybit"
   },
   "saldoar": {
-    "buy": 12.15,
-    "sell": 11.81,
+    "buy": 12.19,
+    "sell": 11.84,
     "available": true,
     "source": "api_dbb_saldoar"
   },
   "bcb": {
     "officialBuy": 12.07,
     "officialSell": 12.07,
-    "referentialBuy": 12.06,
-    "referentialSell": 12.11,
+    "referentialBuy": 12.09,
+    "referentialSell": 12.15,
     "vrdBuy": 9.79,
     "vrdSell": 10.0,
     "source": "api_dbb_officialRate",
-    "fetchedAt": "2026-12-04T20:05:03Z"
+    "fetchedAt": "2026-12-05T03:12:42Z"
   },
   "banks": [
     {
@@ -107,60 +107,53 @@
   ],
   "news": [
     {
-      "source": "La Razón",
-      "title": "YPFB programa despacho de 14 millones de litros de combustibles y garantiza suministro nacional",
-      "desc": "La estatal petrolera prevé distribuir más de 8 millones de litros de gasolina y 5,9 millones de litros de diésel en el mercado interno\nThe post YPFB programa despacho de 14 millones de litros de combu…",
-      "link": "https://larazon.bo/economia-y-empresa/2026/12/04/ypfb-programa-despacho-de-14-millones-de-litros-de-combustibles-y-garantiza-suministro-nacional/",
-      "date": "2026-12-04T20:00:32Z"
+      "source": "El Deber",
+      "title": "EBA reporta una deuda de Bs 64,4 millones de municipios por alimentación escolar",
+      "desc": "De acuerdo con un comunicado de la empresa, las cuentas por cobrar ascienden a Bs 64.490.378,29 y corresponden a obligaciones económicas pendientes de diferentes municipios por la provisión de aliment…",
+      "link": "https://eldeber.com.bo/economia/eba-reporta-deuda-bs-64-4-millones-municipios-alimentacion-escolar_1796437573",
+      "date": "2026-12-05T02:26:13Z"
     },
     {
       "source": "El Deber",
-      "title": "Reymi Ferreira recibe detención domiciliaria y arraigo por el caso radares",
-      "desc": "La Justicia rechazó el pedido de la Fiscalía, que había solicitado seis meses de detención preventiva en la cárcel de San Pedro. El exministro deberá presentar cuatro garantes personales y cumplir con…",
-      "link": "https://eldeber.com.bo/la-paz/reymi-ferreira-recibe-detencion-domiciliaria-arraigo-caso-radares_1796414210",
-      "date": "2026-12-04T19:56:50Z"
+      "title": "Bolivia acumula una inflación de 7,20 % entre enero y noviembre de este año",
+      "desc": "La variación positiva del 1,10 % registrada en noviembre se explica por el aumento de precios sobre todo en las divisiones de alimentos y bebidas no alcohólicas, muebles, bienes y servicios domésticos…",
+      "link": "https://eldeber.com.bo/economia/bolivia-acumula-inflacion-7-20-enero-noviembre-este-ano_1796436832",
+      "date": "2026-12-05T02:13:52Z"
     },
     {
       "source": "El Deber",
-      "title": "Binance y OKX llegarán a Santa Cruz para capacitar sobre criptomonedas en la Criptoconferencia 2026",
-      "desc": "El encuentro reunirá a 30 expositores nacionales e internacionales el próximo 12 de diciembre en Fexpocruz. Se prevé la participación de más de 1.500 personas y habrá talleres prácticos sobre Bitcoin,…",
-      "link": "https://eldeber.com.bo/te-puede-interesar/binance-okx-llegaran-santa-cruz-capacitar-criptomonedas-criptoconferencia-2026_1796414134",
-      "date": "2026-12-04T19:55:34Z"
-    },
-    {
-      "source": "La Razón",
-      "title": "Instalan mesa de diálogo en Santa Cruz para buscar una salida al conflicto por el diésel",
-      "desc": "Minutos antes del inicio del encuentro, la tensión se apoderó de la zona. Algunos choferes instalaron un bloqueo vigilia en inmediaciones de las oficinas de YPFB\nThe post Instalan mesa de diálogo en S…",
-      "link": "https://larazon.bo/economia-y-empresa/2026/12/04/instalan-mesa-de-dialogo-en-santa-cruz-para-buscar-una-salida-al-conflicto-por-el-diesel/",
-      "date": "2026-12-04T19:52:15Z"
+      "title": "La senadora Quiroga descarta la ampliación del estado de excepción",
+      "desc": "Por otro lado, la misma senadora afirma que el Presupuesto General del Estado 2027 será al menos tratado antes de concluir el 2026, puesto que ingresan a receso el 23 de diciembre y retornan en enero",
+      "link": "https://eldeber.com.bo/pais/senadora-quiroga-descarta-ampliacion-estado-excepcion_1796435342",
+      "date": "2026-12-05T01:49:02Z"
     },
     {
       "source": "El Deber",
-      "title": "Oriente Petrolero rompe una espera de tres años y vuelve al plano internacional",
-      "desc": "El empate entre Aurora e Independiente le permitió al equipo refinero asegurar matemáticamente su clasificación a un torneo internacional para 2027. La última vez que disputó la Copa Sudamericana fue …",
-      "link": "https://eldeber.com.bo/deportes/oriente-petrolero-rompe-espera-tres-anos-vuelve-plano-internacional_1796413771",
-      "date": "2026-12-04T19:49:31Z"
+      "title": "Justicia rechaza liberar a Fernando Cerimedo, seguirá en Chonchocoro",
+      "desc": "El exasesor presidencial deberá continuar con detención preventiva en Chonchocoro, mientras se resuelve la apelación presentada por su abogada. La defensa cuestiona que el juez haya rechazado la cesac…",
+      "link": "https://eldeber.com.bo/la-paz/justicia-rechaza-liberar-fernando-cerimedo-seguira-chonchocoro_1796429535",
+      "date": "2026-12-05T00:12:15Z"
     },
     {
       "source": "El Deber",
-      "title": "Caso radares: en audiencia cautelar, Fiscalía pide seis meses de cárcel para Reymi Ferreira",
-      "desc": "El Ministerio Público solicitó que la exautoridad sea enviada preventivamente al penal de San Pedro, en La Paz, mientras avanzan las investigaciones por presuntas irregularidades en la adquisición e i…",
-      "link": "https://eldeber.com.bo/la-paz/caso-radares-audiencia-cautelar-fiscalia-pide-seis-meses-carcel-reymi-ferreira_1796412941",
-      "date": "2026-12-04T19:35:41Z"
+      "title": "Diésel: \"no es una ruptura del diálogo\", aclaró el ministro Zamora, tras reunirse con los transportistas",
+      "desc": "Después de casi cinco horas de reunión, el diálogo entre el gobierno nacional y los transportistas no llegó a buen puerto. Se dieron plazo hasta el lunes",
+      "link": "https://eldeber.com.bo/pais/diesel-no-puede-dar-precio-fijo-reitero-ministro-defensa-dialogo-transportistas_1796429286",
+      "date": "2026-12-05T00:08:06Z"
     },
     {
       "source": "La Razón",
-      "title": "Cofecay se sumará al paro del transporte si no se resuelve la crisis del diésel",
-      "desc": "Los dirigentes de las tres provincias de los Yungas dieron plazo hasta este viernes al Gobierno para solucionar el problema del abastecimiento y el precio del combustible.\nThe post Cofecay se sumará a…",
-      "link": "https://larazon.bo/nacional/2026/12/04/cofecay-se-sumara-a-movilizaciones-del-transporte-si-no-se-resuelve-la-crisis-del-diesel/",
-      "date": "2026-12-04T19:17:12Z"
+      "title": "La Paz: Uso obligatorio de GPS en el transporte público",
+      "desc": "El plan piloto comenzó en septiembre con la implementación de SUBEN\nThe post La Paz: Uso obligatorio de GPS en el transporte público appeared first on La Razón.",
+      "link": "https://larazon.bo/ciudades/2026/12/04/la-paz-uso-obligatorio-de-gps-en-el-transporte-publico/",
+      "date": "2026-12-04T22:45:46Z"
     },
     {
-      "source": "El Deber",
-      "title": "En Tundy, ministro Zamora afirma: la gente y las obras son nuestra prioridad",
-      "desc": "Con 80 viviendas entregadas y Bs 6,3 millones invertidos, el ministro de Obras Públicas resume su gestión en la frase primero los bolivianos",
-      "link": "https://eldeber.com.bo/santa-cruz/tundy-ministro-zamora-afirma-primero-gente-despues-obras_1796406964",
-      "date": "2026-12-04T17:56:04Z"
+      "source": "Google — Dólar Bolivia",
+      "title": "Banco Central de Bolivia vende $us 35 millones a bancos a un tipo de cambio inferior al de la cotización diaria - ANF Agencia de Noticias Fides Bolivia",
+      "desc": "Banco Central de Bolivia vende $us 35 millones a bancos a un tipo de cambio inferior al de la cotización diaria&nbsp;&nbsp;ANF Agencia de Noticias Fides Bolivia",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQ2JTRVUzMjh5MDQ5UEpCakdyX2QzYTZseTREQUZCRW1kdEM0LUFENUtjRGZJTmo2YjVWOGt4eGFha19Hekc5dWc3RHdHZWQ3TmZoMUtMbGI2VmFTQUN2MkZZTFJleEtyWkNFWmtwM2ttZVJVaG9GR2JkeENkdGxGbXFnWHl6Y2d2Z1Y2TkNqTUJnMDdGSGhHNzBOR0hfejh4d2NNb21GUjB5c2lHNC1XaTJ0NGctVTJwYUxrUktad0FUUUV5eUxCRDhvRVZDdURnY3hHTS1VOXZ6X1ZiT2RrcjFQRQ?oc=5",
+      "date": "2026-12-03T23:31:27Z"
     },
     {
       "source": "Google — BCB reservas",
@@ -168,6 +161,13 @@
       "desc": "BCB: Proyecto de ley sobre compra de oro fortalecerá las Reservas Internacionales Netas&nbsp;&nbsp;Economy Bolivia",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOa3RnMnlCWXVjaThoTW5BbVd3dVFOQlBJU3BsTnZ3ZmRRMmRFZHA3U0VZOGlBQVFWRWRxQk10V2IwUlY5dnRMd0VDNXBjdjNINXcwMXJjZ1RVaUkyT096STd4OXBaenE5ei03VFZ3SzFmYzhJdjFfdTEwOUtnOWZzY0R0akl5REJaTVNJSGhBQ1pzYTBPYlg1VVp4cjJ5T0o4UUFGUjFWbXJER3M?oc=5",
       "date": "2026-12-03T21:21:25Z"
+    },
+    {
+      "source": "Google — BCB reservas",
+      "title": "BCB: Reservas Internacionales Netas registran un saldo de $us 1.905 millones a agosto el 2024 - Economy Bolivia",
+      "desc": "BCB: Reservas Internacionales Netas registran un saldo de $us 1.905 millones a agosto el 2024&nbsp;&nbsp;Economy Bolivia",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRWI5TFFHWEN2aW9lSDE0ZE1mMjl2cUNXaEJRaWhUZHcxT0RWWWVFb1FQYkw1dlJNRjdCM2dFQi1EWWlhTVYwQ2IzMUdQMTVmQ3ZsNUZtQkU2d2F2SlRtSGhiSXlUWjREazFKWEtnTHpzdkZSRWdZemlzckx5TnBCS3dORUkzZjJtY2NOVkxvVm85Mkx6TXBLYndoX19LdDc0WGZFcW1iZ2lKQl9NeGxpeGRVb3BZdkE?oc=5",
+      "date": "2026-12-03T20:55:46Z"
     },
     {
       "source": "Google — INE inflación",
@@ -185,17 +185,17 @@
     },
     {
       "source": "Google — Dólar Bolivia",
-      "title": "Banco Central de Bolivia vende $us 35 millones a bancos a un tipo de cambio inferior al de la cotización diaria - ANF Agencia de Noticias Fides Bolivia",
-      "desc": "Banco Central de Bolivia vende $us 35 millones a bancos a un tipo de cambio inferior al de la cotización diaria&nbsp;&nbsp;ANF Agencia de Noticias Fides Bolivia",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQ2JTRVUzMjh5MDQ5UEpCakdyX2QzYTZseTREQUZCRW1kdEM0LUFENUtjRGZJTmo2YjVWOGt4eGFha19Hekc5dWc3RHdHZWQ3TmZoMUtMbGI2VmFTQUN2MkZZTFJleEtyWkNFWmtwM2ttZVJVaG9GR2JkeENkdGxGbXFnWHl6Y2d2Z1Y2TkNqTUJnMDdGSGhHNzBOR0hfejh4d2NNb21GUjB5c2lHNC1XaTJ0NGctVTJwYUxrUktad0FUUUV5eUxCRDhvRVZDdURnY3hHTS1VOXZ6X1ZiT2RrcjFQRQ?oc=5",
-      "date": "2026-12-02T07:48:23Z"
-    },
-    {
-      "source": "Google — Dólar Bolivia",
       "title": "BCB fija el tipo de cambio en Bs. 11,90 por dólar - La Patria Bolivia",
       "desc": "BCB fija el tipo de cambio en Bs. 11,90 por dólar&nbsp;&nbsp;La Patria Bolivia",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcUNoRkhrQ0JfS3NuT3FQT1ZsRmZINjNub0IzdDBiQjh4cjk1ejN4RER4b29YeXlCQWN3Y0Zpa3NDVHZHaWxYM19LZTBaMXBUYzFmdnFmb2ZDZ0g1TzlsZ2VKQWlTT1VNME5ETHVyUWdOOUxmbGJGaGd1dVg2SUxhTA?oc=5",
       "date": "2026-11-28T19:06:42Z"
+    },
+    {
+      "source": "Google — FMI Bolivia",
+      "title": "Bolivia espera un segundo desembolso del FMI tras superar la primera evaluación - Bolivia.com",
+      "desc": "Bolivia espera un segundo desembolso del FMI tras superar la primera evaluación&nbsp;&nbsp;Bolivia.com",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONS1GcTc4NkdTd2FXMHNLcTNxYVdBcGVFaWJpa3NYZjFHNmhjTkJDM05ZdzZKWUVwZGhBNXNZU0tkY1VJSGJDQVBOY3h2Z1I3Tkc4NXdLUEtESU5mREN1V2RnN0lUODc1ZlRuOVY4bWVSUlhDa29WRUlYVnUwVlM4cEl5a0YtNmdRdC0zN1dHLWtVNDNpUnFpajUtZ0dzY2Q3dUx3WnJPZkl2S0gtUGtabGJYcGgxRU02WHNCUWFUX1o?oc=5",
+      "date": "2026-11-27T18:02:38Z"
     },
     {
       "source": "Google — FMI Bolivia",
@@ -206,17 +206,17 @@
     },
     {
       "source": "Google — FMI Bolivia",
-      "title": "Bolivia accedió a un segundo desembolso del FMI por USD 212 millones y buscará impulsar la reactivación productiva - Infobae",
-      "desc": "Bolivia accedió a un segundo desembolso del FMI por USD 212 millones y buscará impulsar la reactivación productiva&nbsp;&nbsp;Infobae",
-      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPUS1BdExqb3Y1QlZuZE8yejdZTEJUMFUyazg3RFA5ZTNHZGtGdmg1QTBJcWotWG9rNlpScDZTSHE3c2hRYU5BakphMnBsRGo4d1pTaGs4djhLNEowdmJtWmRLaUZaTFc4NXdTcllxTWF4cXAyMTZNcUE2M2lTTTRUQ2JRN05iemV5UjZubWhvSkljR2tYcmZsUnVEYkROUGxJaG1hZEtTVmIxWC1JbnBQQ2I1WUdFbWZTYUxjY2RRYm41YUszNzVnemZlYWtXdm11Uzh1TENmWjVOZWxkNGtPMndINVpIRmQtUVVtSlJ6T1lUNi13VE14eF9jaEN5Ylk1MVl30gGeAkFVX3lxTE1WRkt1RnktTzBlRWNCT2IydUU5UWNOZHd5eC1qZDhZYUtkSVA0cGdncGRLeFF0Mzg1NlVyMGhRdnlNSXpSODJiQ0RaaHNCbzZ0aVZ3bHUzY2tWc2ZscldDQWJMU1dWMkNyZ3UyWVZqNEdSNHQ5bmxYczR1VzFISUE0RFpiZE5abHJBOFpwbUhjcUN0NjB5UHRtdDd0M1h3WUFfRmN5Tl9jZmNReHkxbzJQZkotUFh3bWt6MHBnbnlyS2hPd1FhOWFDYWV3bWtYTC0zYUJ1aHZaV19KYnFuRGtYM1ZvejZFTlpZZmRYa256Nmp2aHBxVlpSZkVhYUhaSXJlOXRnNGlYNm1idVJFV2pqMVhPWFF4YWItUDgyMUE?oc=5",
-      "date": "2026-11-27T05:50:00Z"
-    },
-    {
-      "source": "Google — FMI Bolivia",
       "title": "Bolivia accederá al segundo desembolso de $us 212 millones del FMI tras superar primera revisión - Opinión Bolivia",
       "desc": "Bolivia accederá al segundo desembolso de $us 212 millones del FMI tras superar primera revisión&nbsp;&nbsp;Opinión Bolivia",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcmNVdkhVT1V2c3h6SEltMjJCUVM5Tk9zeXV0Nno4YWhaLXNhc1ZvQ01nNGJ6MjBCZmZZSXVoOWhvVVBoQmRFYnNObjJmeWtHX3liU1BFcVhJNFN3bmVSajhqbU50SWdNTEdWYk91VTNQYzFiOGtBS2hzR0hwR0hMcjluaGMxY19pT2lhbml6cHY5Zy1YQ2F2dGZ6aFhVemd0OFI4VE9LNWR4QTA4M204V2k1a1lVd0kyeTZOYkxVQkpuM0pIQnpKaWNPM3JnZGd0MEhNTNIB2gFBVV95cUxQSUNsMjdrS3ozWGhZY2RDeVNveTU0UGdRTy1BWVlsMFFRdHFwYktvTUVXYzcwNUJZNEFId3lTanAzbm12Y1h4Y0lmQjZwT3k3UnVXVldfY3F4azlwYzM4a2h0Nk1WSlA4Sy1mVF9RSmVWU0o5SEQtazdycW83elFFTGYtVGdyLWdKdW9VV3d0X3owVUlXeHJvbkRZNkVKVHk4VVJJRjJFbFRRVXFsTTBpS2llMXl2MGhvTXAwMGFKX29JWDFfZDFrVlZxejZUWjlqbjNqR0U2cV9DZw?oc=5",
       "date": "2026-11-27T01:58:22Z"
+    },
+    {
+      "source": "Google — FMI Bolivia",
+      "title": "Bolivia accedió a un segundo desembolso del FMI por USD 212 millones y buscará impulsar la reactivación productiva - Infobae",
+      "desc": "Bolivia accedió a un segundo desembolso del FMI por USD 212 millones y buscará impulsar la reactivación productiva&nbsp;&nbsp;Infobae",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPUS1BdExqb3Y1QlZuZE8yejdZTEJUMFUyazg3RFA5ZTNHZGtGdmg1QTBJcWotWG9rNlpScDZTSHE3c2hRYU5BakphMnBsRGo4d1pTaGs4djhLNEowdmJtWmRLaUZaTFc4NXdTcllxTWF4cXAyMTZNcUE2M2lTTTRUQ2JRN05iemV5UjZubWhvSkljR2tYcmZsUnVEYkROUGxJaG1hZEtTVmIxWC1JbnBQQ2I1WUdFbWZTYUxjY2RRYm41YUszNzVnemZlYWtXdm11Uzh1TENmWjVOZWxkNGtPMndINVpIRmQtUVVtSlJ6T1lUNi13VE14eF9jaEN5Ylk1MVl30gGeAkFVX3lxTE1WRkt1RnktTzBlRWNCT2IydUU5UWNOZHd5eC1qZDhZYUtkSVA0cGdncGRLeFF0Mzg1NlVyMGhRdnlNSXpSODJiQ0RaaHNCbzZ0aVZ3bHUzY2tWc2ZscldDQWJMU1dWMkNyZ3UyWVZqNEdSNHQ5bmxYczR1VzFISUE0RFpiZE5abHJBOFpwbUhjcUN0NjB5UHRtdDd0M1h3WUFfRmN5Tl9jZmNReHkxbzJQZkotUFh3bWt6MHBnbnlyS2hPd1FhOWFDYWV3bWtYTC0zYUJ1aHZaV19KYnFuRGtYM1ZvejZFTlpZZmRYa256Nmp2aHBxVlpSZkVhYUhaSXJlOXRnNGlYNm1idVJFV2pqMVhPWFF4YWItUDgyMUE?oc=5",
+      "date": "2026-11-26T08:00:00Z"
     },
     {
       "source": "Google — BCB reservas",
@@ -224,6 +224,13 @@
       "desc": "Banco Central de Bolivia proyecta triplicar en 2027 reservas internacionales en divisas&nbsp;&nbsp;El Potosí",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOekNoWUFjejBLMjYtMl9KREpEell0RXBpOVFtLVVUTHZnQWhZTDRFdjZ3bkpZamQ5ZWVSZ3BtZ3A4dmczN1VfTnFzVlUwSVJHejR6cDVrSUYxY1VwVFA2TE9CUkdPSE14RVVsQnlIMXU0amVwcGI4bWtGNGhJSnU0Nkc0OUJjd0ZjYlVwSmRWMTZRM3ZINnV5MEh3U09GOFRkeEZ4NEpNLTdJS0diWkl4NDl2T250ZU1NaEdqSURzcjRwYUJqS3owakRRUQ?oc=5",
       "date": "2026-11-25T00:33:08Z"
+    },
+    {
+      "source": "Google — BCB reservas",
+      "title": "BCB busca triplicar las reservas en dólares y propone convertir parte del oro el dólares - Opinión Bolivia",
+      "desc": "BCB busca triplicar las reservas en dólares y propone convertir parte del oro el dólares&nbsp;&nbsp;Opinión Bolivia",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWW5zdHBQbFZfTnk3dWVKdzB5c0lJRmFBQUQ3Szlzb3IzWl9VTk44ZVczektwbVBrbFA5RUVLVmhaX1NrVXlkS3BrRDZkS3dtNVN1QlRVcS1Ic0E0QlVqaUJMX0VjOUhMSHllRVhYX1A2dEt0S0FmR0xvSFZLX25VaHk1Q3k0MnN0c014dlhBR2twYnY5ZEVZV09Qb1I0U1hiYXI1LV9uVjU0Tkdod0R1NERpMVg2LXFYdEduV2phVXRKaDAwSkcxSVV30gHPAUFVX3lxTE1RNzB1cWJWTWtoMHplTU1RT3RqYVBWaXUwQ0tkdXNqOEM1SXJqeDBfRUtjU3lxTnRXQWszSFZCSmNQRjFQZWIwZXFGampNUENxSlZkYXNheDdnLUJUd2VKRWkwV1F0bHlzLV9YWDdyVWxseFhualJQLThWdWczWmNTTlRnWkJZTDBjVU5oWm84N2RFSkhGMTlvRFQ5OExsSEprUXR4bTkwY05iTDhkT3N4am1KRTdSd3dpUi1xMng5OXJVMXhra1llSG1VZVNudw?oc=5",
+      "date": "2026-11-24T19:03:21Z"
     },
     {
       "source": "Google — USDT Bolivia",
@@ -247,17 +254,10 @@
       "date": "2026-11-20T08:00:00Z"
     },
     {
-      "source": "Google — INE inflación",
-      "title": "BOLIVIA REGISTRA UNA VARIACIÓN MENSUAL DEL IPC DE 2,07% EN OCTUBRE DE 2026 - Ine.gob.bo",
-      "desc": "BOLIVIA REGISTRA UNA VARIACIÓN MENSUAL DEL IPC DE 2,07% EN OCTUBRE DE 2026&nbsp;&nbsp;Ine.gob.bo",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOalFIajhuWWFuVmZCblJMZ2FOTEVQMDlQc21ZWWNPOUhzQ240TXY2SHQ3Y3EyOU5qQ3JNQVFHeS10SVVpRlNrVGwyQXVabXFDUXZWM1hlYno4aWJyR0ZZNUY2NzB2TV84cVZXQTV4akpCa19QbVZSSFRLZ3RUSTBpekdhU0N3TU1nWE9QRzRJM0MtNklNY04tYlcyZS1DY1c0MWY1SGpnUy0wdw?oc=5",
-      "date": "2026-11-05T08:00:00Z"
-    },
-    {
       "source": "Google — BCB reservas",
-      "title": "BCB reporta incremento en reservas internacionales de Bolivia - La Patria Bolivia",
-      "desc": "BCB reporta incremento en reservas internacionales de Bolivia&nbsp;&nbsp;La Patria Bolivia",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMFA2Z0VWZFhtbkNOOVNmSlVsZlAtZkJxNno5SUVzSDRnZ1AxNGtFT0pSR0NqNjZaVVVMOU1FMzhxZXV2aUpZcEIwa2pHTy1TQ0pjMHhINGdMUkU0NWwyWkNzbUlzS3lkWkg5bWI1NnVtMGdDTHRBLWdvZkRwTDRraUV2UzNYZ2VPMHVxTDU4SGNKQVowclRSYzNvcURtOVFFbkIw?oc=5",
+      "title": "A septiembre, reservas del BCB suman $us 932,8 MM; 8,7% más que en el segundo trimestre - La Razón Digital Bolivia",
+      "desc": "A septiembre, reservas del BCB suman $us 932,8 MM; 8,7% más que en el segundo trimestre&nbsp;&nbsp;La Razón Digital Bolivia",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNVc2TnRwOUNadVYtUGNrZEZqVzdMX2o1djdWejN6S0FTLWVpZVJQNkFQX2pSY3BGQnU1c2hKSF9JRWo2b1ZMZTFKZ2QwYnVSSS1sSDlRQ1NUckNxdmlXM09ucWxfMXpXSGh1UHFHcUZaWHo2NEU0Q0p0b2dLYXBNWE9STEt5b0dGM1RNM3VsVXU3bm5kMi1LU1JKU3ptXzVJclpSdUxWaC02NzBRdkdZdVRmanNDdTdBMlU3OTcyUGJWTEtWT1VjSnF4Yw?oc=5",
       "date": "2026-10-09T07:00:00Z"
     },
     {
@@ -283,11 +283,11 @@
     }
   ],
   "prediction": {
-    "buyTomorrow": 12.06,
-    "sellTomorrow": 12.11,
-    "changeBuy": 0.0,
-    "changeSell": 0.0,
-    "trend": "estable",
+    "buyTomorrow": 12.07,
+    "sellTomorrow": 12.13,
+    "changeBuy": -0.02,
+    "changeSell": -0.02,
+    "trend": "baja",
     "confidence": "alta",
     "basedOnDays": 7
   },
@@ -4429,8 +4429,8 @@
     },
     {
       "date": "2026-12-04",
-      "buy": 12.06,
-      "sell": 12.11
+      "buy": 12.09,
+      "sell": 12.15
     }
   ]
 }
