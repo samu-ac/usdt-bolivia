@@ -1,33 +1,33 @@
 {
-  "lastUpdated": "2026-12-05T03:12:47Z",
-  "displayDate": "viernes 4 de diciembre, 2026",
+  "lastUpdated": "2026-12-05T06:20:59Z",
+  "displayDate": "sabado 5 de diciembre, 2026",
   "binance": {
-    "buy": 12.09,
+    "buy": 12.07,
     "sell": 12.15,
     "available": true,
     "source": "binance_p2p"
   },
   "eldorado": {
-    "buy": 12.13,
-    "sell": 12.05,
+    "buy": 12.18,
+    "sell": 12.02,
     "available": true,
     "source": "api_dbb_eldorado"
   },
   "takenos": {
     "buy": 12.38,
-    "sell": 11.98,
+    "sell": 11.95,
     "available": true,
     "source": "api_dbb_takenos"
   },
   "wallbit": {
-    "buy": 12.31,
-    "sell": 11.94,
+    "buy": 12.28,
+    "sell": 11.91,
     "available": true,
     "source": "api_dbb_wallbit"
   },
   "airtm": {
-    "buy": 12.39,
-    "sell": 11.84,
+    "buy": 12.37,
+    "sell": 11.82,
     "available": true,
     "source": "api_dbb_airtm"
   },
@@ -38,20 +38,20 @@
     "source": "api_dbb_bybit"
   },
   "saldoar": {
-    "buy": 12.19,
-    "sell": 11.84,
+    "buy": 12.18,
+    "sell": 11.85,
     "available": true,
     "source": "api_dbb_saldoar"
   },
   "bcb": {
-    "officialBuy": 12.07,
-    "officialSell": 12.07,
-    "referentialBuy": 12.09,
+    "officialBuy": 12.09,
+    "officialSell": 12.09,
+    "referentialBuy": 12.07,
     "referentialSell": 12.15,
     "vrdBuy": 9.79,
     "vrdSell": 10.0,
     "source": "api_dbb_officialRate",
-    "fetchedAt": "2026-12-05T03:12:42Z"
+    "fetchedAt": "2026-12-05T06:20:53Z"
   },
   "banks": [
     {
@@ -61,23 +61,23 @@
     },
     {
       "name": "BCP",
-      "buy": 11.57,
-      "sell": 12.37
-    },
-    {
-      "name": "Banco Bisa",
-      "buy": 11.37,
-      "sell": 12.3
+      "buy": 11.59,
+      "sell": 12.39
     },
     {
       "name": "BNB",
-      "buy": 11.33,
-      "sell": 12.33
+      "buy": 11.39,
+      "sell": 12.39
+    },
+    {
+      "name": "Banco Bisa",
+      "buy": 11.39,
+      "sell": 12.32
     },
     {
       "name": "Banco FIE",
-      "buy": 11.07,
-      "sell": 12.42
+      "buy": 11.09,
+      "sell": 12.44
     },
     {
       "name": "Banco Unión",
@@ -91,8 +91,8 @@
     },
     {
       "name": "Mercantil Santa Cruz",
-      "buy": 10.97,
-      "sell": 12.37
+      "buy": 10.99,
+      "sell": 12.39
     },
     {
       "name": "BancoSol",
@@ -102,10 +102,24 @@
     {
       "name": "Banco Ganadero",
       "buy": null,
-      "sell": 12.37
+      "sell": 12.39
     }
   ],
   "news": [
+    {
+      "source": "La Razón",
+      "title": "APEC, América Latina y el Caribe hacia una prosperidad compartida",
+      "desc": "La Cumbre 33 de Líderes de APEC, celebrada en noviembre de 2026 en Shenzhen, China, confirmó la centralidad de este foro en la gobernanza económica global. Sus 21 economías concentran más del 60 % del…",
+      "link": "https://larazon.bo/voces/2026/12/05/apec-america-latina-y-el-caribe-hacia-una-prosperidad-compartida/",
+      "date": "2026-12-05T04:16:19Z"
+    },
+    {
+      "source": "La Razón",
+      "title": "Diputados posterga hasta el lunes el debate del Presupuesto 2027",
+      "desc": "La Comisión de Planificación instaló mesas técnicas con autoridades del Ministerio de Economía. El gasto público es uno de los aspectos observados por los legisladores.\nThe post Diputados posterga has…",
+      "link": "https://larazon.bo/economia-y-empresa/2026/12/05/diputados-posterga-hasta-el-lunes-el-debate-del-presupuesto-2027/",
+      "date": "2026-12-05T04:06:36Z"
+    },
     {
       "source": "El Deber",
       "title": "EBA reporta una deuda de Bs 64,4 millones de municipios por alimentación escolar",
@@ -140,13 +154,6 @@
       "desc": "Después de casi cinco horas de reunión, el diálogo entre el gobierno nacional y los transportistas no llegó a buen puerto. Se dieron plazo hasta el lunes",
       "link": "https://eldeber.com.bo/pais/diesel-no-puede-dar-precio-fijo-reitero-ministro-defensa-dialogo-transportistas_1796429286",
       "date": "2026-12-05T00:08:06Z"
-    },
-    {
-      "source": "La Razón",
-      "title": "La Paz: Uso obligatorio de GPS en el transporte público",
-      "desc": "El plan piloto comenzó en septiembre con la implementación de SUBEN\nThe post La Paz: Uso obligatorio de GPS en el transporte público appeared first on La Razón.",
-      "link": "https://larazon.bo/ciudades/2026/12/04/la-paz-uso-obligatorio-de-gps-en-el-transporte-publico/",
-      "date": "2026-12-04T22:45:46Z"
     },
     {
       "source": "Google — Dólar Bolivia",
@@ -189,13 +196,6 @@
       "desc": "BCB fija el tipo de cambio en Bs. 11,90 por dólar&nbsp;&nbsp;La Patria Bolivia",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcUNoRkhrQ0JfS3NuT3FQT1ZsRmZINjNub0IzdDBiQjh4cjk1ejN4RER4b29YeXlCQWN3Y0Zpa3NDVHZHaWxYM19LZTBaMXBUYzFmdnFmb2ZDZ0g1TzlsZ2VKQWlTT1VNME5ETHVyUWdOOUxmbGJGaGd1dVg2SUxhTA?oc=5",
       "date": "2026-11-28T19:06:42Z"
-    },
-    {
-      "source": "Google — FMI Bolivia",
-      "title": "Bolivia espera un segundo desembolso del FMI tras superar la primera evaluación - Bolivia.com",
-      "desc": "Bolivia espera un segundo desembolso del FMI tras superar la primera evaluación&nbsp;&nbsp;Bolivia.com",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONS1GcTc4NkdTd2FXMHNLcTNxYVdBcGVFaWJpa3NYZjFHNmhjTkJDM05ZdzZKWUVwZGhBNXNZU0tkY1VJSGJDQVBOY3h2Z1I3Tkc4NXdLUEtESU5mREN1V2RnN0lUODc1ZlRuOVY4bWVSUlhDa29WRUlYVnUwVlM4cEl5a0YtNmdRdC0zN1dHLWtVNDNpUnFpajUtZ0dzY2Q3dUx3WnJPZkl2S0gtUGtabGJYcGgxRU02WHNCUWFUX1o?oc=5",
-      "date": "2026-11-27T18:02:38Z"
     },
     {
       "source": "Google — FMI Bolivia",
@@ -283,11 +283,11 @@
     }
   ],
   "prediction": {
-    "buyTomorrow": 12.07,
-    "sellTomorrow": 12.13,
-    "changeBuy": -0.02,
-    "changeSell": -0.02,
-    "trend": "baja",
+    "buyTomorrow": 12.09,
+    "sellTomorrow": 12.17,
+    "changeBuy": 0.02,
+    "changeSell": 0.02,
+    "trend": "alza",
     "confidence": "alta",
     "basedOnDays": 7
   },
@@ -4430,6 +4430,11 @@
     {
       "date": "2026-12-04",
       "buy": 12.09,
+      "sell": 12.15
+    },
+    {
+      "date": "2026-12-05",
+      "buy": 12.07,
       "sell": 12.15
     }
   ]
