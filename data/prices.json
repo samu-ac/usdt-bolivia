@@ -1,20 +1,20 @@
 {
-  "lastUpdated": "2026-12-08T00:58:21Z",
-  "displayDate": "lunes 7 de diciembre, 2026",
+  "lastUpdated": "2026-12-08T10:00:35Z",
+  "displayDate": "martes 8 de diciembre, 2026",
   "binance": {
-    "buy": 12.02,
-    "sell": 12.06,
+    "buy": 12.01,
+    "sell": 12.07,
     "available": true,
     "source": "binance_p2p"
   },
   "eldorado": {
     "buy": 12.13,
-    "sell": 12.0,
+    "sell": 11.98,
     "available": true,
     "source": "api_dbb_eldorado"
   },
   "takenos": {
-    "buy": 12.29,
+    "buy": 12.3,
     "sell": 11.9,
     "available": true,
     "source": "api_dbb_takenos"
@@ -32,26 +32,26 @@
     "source": "api_dbb_airtm"
   },
   "bybit": {
-    "buy": 12.05,
-    "sell": 12.03,
+    "buy": 12.06,
+    "sell": 12.01,
     "available": true,
     "source": "api_dbb_bybit"
   },
   "saldoar": {
-    "buy": 12.2,
-    "sell": 11.93,
+    "buy": 12.18,
+    "sell": 11.94,
     "available": true,
     "source": "api_dbb_saldoar"
   },
   "bcb": {
-    "officialBuy": 12.09,
-    "officialSell": 12.09,
-    "referentialBuy": 12.02,
-    "referentialSell": 12.06,
+    "officialBuy": 12.1,
+    "officialSell": 12.1,
+    "referentialBuy": 12.01,
+    "referentialSell": 12.07,
     "vrdBuy": 9.79,
     "vrdSell": 10.0,
     "source": "api_dbb_officialRate",
-    "fetchedAt": "2026-12-08T00:58:15Z"
+    "fetchedAt": "2026-12-08T10:00:29Z"
   },
   "banks": [
     {
@@ -61,28 +61,28 @@
     },
     {
       "name": "BCP",
-      "buy": 11.59,
-      "sell": 12.39
+      "buy": 11.6,
+      "sell": 12.4
     },
     {
       "name": "BNB",
-      "buy": 11.39,
-      "sell": 12.39
+      "buy": 11.4,
+      "sell": 12.4
     },
     {
       "name": "Banco Bisa",
-      "buy": 11.39,
-      "sell": 12.22
+      "buy": 11.4,
+      "sell": 12.23
     },
     {
       "name": "Banco FIE",
-      "buy": 11.09,
-      "sell": 12.44
+      "buy": 11.1,
+      "sell": 12.45
     },
     {
       "name": "Banco Económico",
-      "buy": 11.09,
-      "sell": 12.39
+      "buy": 11.1,
+      "sell": 12.4
     },
     {
       "name": "Banco Unión",
@@ -91,8 +91,8 @@
     },
     {
       "name": "Mercantil Santa Cruz",
-      "buy": 10.99,
-      "sell": 12.39
+      "buy": 11.0,
+      "sell": 12.4
     },
     {
       "name": "BancoSol",
@@ -102,72 +102,86 @@
     {
       "name": "Banco Ganadero",
       "buy": null,
-      "sell": 12.39
+      "sell": 12.4
     }
   ],
   "news": [
     {
-      "source": "El Deber",
-      "title": "\"Tenemos desafíos pendientes (sobre el combustible)\", admite el presidente Paz, tras concluir el gabinete ampliado",
-      "desc": "El presidente y su gabinete se encargó de realizar un análisis del primer año de gestión, este lunes en la Casa Grande del Pueblo",
-      "link": "https://eldeber.com.bo/pais/tenemos-desafios-pendientes-combustible-admite-presidente-paz-concluir-gabinete-ampliado_1796690855",
-      "date": "2026-12-08T00:47:35Z"
-    },
-    {
-      "source": "El Deber",
-      "title": "Diésel: transporte urbano cruceño se declara en emergencia y no descarta movilizaciones",
-      "desc": "El sector pidió al Gobierno eliminar el Decreto Supremo 5716 que establece el mecanismo para calcular el precio final del carburante, y se cree una fórmula más clara y transparente para regularlo",
-      "link": "https://eldeber.com.bo/santa-cruz/diesel-transporte-urbano-cruceno-declara-emergencia-no-descarta-movilizaciones_1796689995",
-      "date": "2026-12-08T00:33:15Z"
-    },
-    {
-      "source": "El Deber",
-      "title": "Perú registra 194 muertes por dengue y los casos suben a 136.679, un 281 % respecto a 2025",
-      "desc": "Según recoge la base de datos del Ministerio de Salud, hasta el 22 de noviembre de 2026, los casos de dengue han aumentado un 281 % respecto al mismo periodo de 2025, cuando la cifra era 35.853 y se h…",
-      "link": "https://eldeber.com.bo/mundo/peru-registra-194-muertes-dengue-casos-suben-136-679-281-respecto-2025_1796689301",
-      "date": "2026-12-08T00:21:41Z"
-    },
-    {
-      "source": "El Deber",
-      "title": "Fieles caminan hacia el santuario de Cotoca pidiendo salud, trabajo y mejores días para Bolivia",
-      "desc": "Miles de feligreses iniciaron el recorrido para pedir favores, cumplir promesas y renovar la fe en la Patrona del oriente boliviano",
-      "link": "https://eldeber.com.bo/santa-cruz/fieles-caminan-santuario-cotoca-pidiendo-salud-trabajo-mejores-dias-bolivia_1796685856",
-      "date": "2026-12-07T23:24:16Z"
-    },
-    {
-      "source": "El Deber",
-      "title": "Rodrigo Panoso viste a la Mamita de Cotoca con un diseño inspirado en la historia y la fe",
-      "desc": "Con el inicio de las festividades, miles de fieles volvieron a posar su mirada sobre la imagen de la patrona del Oriente boliviano, quien este año luce un vestido que combina arte, tradición y una pro…",
-      "link": "https://eldeber.com.bo/santa-cruz/rodrigo-panoso-viste-mamita-cotoca-diseno-inspirado-historia-fe_1796685640",
-      "date": "2026-12-07T23:20:40Z"
+      "source": "La Razón",
+      "title": "De ideología",
+      "desc": "Bolivia vive una crisis multidimensional: un sistema de partidos donde pecan por su ausencia los mismos, una división de poderes interpenetrados, una justicia sin jueces justos, una chorrera de gastos…",
+      "link": "https://larazon.bo/opinion/columnistas/2026/12/08/de-ideologia/",
+      "date": "2026-12-08T04:10:12Z"
     },
     {
       "source": "La Razón",
-      "title": "Paz convoca a gabinete ampliado para recibir informes de gestión",
-      "desc": "Ministros, viceministros y otras autoridades fueron convocados a la Casa Grande del Pueblo. Yamil García afirmó que los funcionarios deben rendir cuentas sobre sus acciones y resultados.\nThe post Paz …",
-      "link": "https://larazon.bo/nacional/2026/12/07/paz-convoca-a-gabinete-ampliado-para-recibir-informes-de-gestion/",
-      "date": "2026-12-07T23:16:01Z"
+      "title": "Fiscalía activa gestiones para extraditar a Achacollo desde Brasil",
+      "desc": "El fiscal Gabriel Quiroga informó que la exministra habría sido retenida en un aeropuerto de São Paulo por una alerta roja de Interpol.\nThe post Fiscalía activa gestiones para extraditar a Achacollo d…",
+      "link": "https://larazon.bo/nacional/2026/12/07/fiscalia-activa-gestiones-para-extraditar-a-achacollo-desde-brasil/",
+      "date": "2026-12-08T03:40:12Z"
     },
     {
       "source": "La Razón",
-      "title": "Doria Medina a Paz: ‘No se enoje con la democracia. Deje de quejarse y supere los problemas’",
-      "desc": "El líder opositor replicó en X al Presidente, quien había dicho que sus críticos \"no ganaron ni una\". Le pidió cambiar de Gabinete, modificar su actitud y trabajar para sacar al país de la crisis.\nThe…",
-      "link": "https://larazon.bo/nacional/2026/12/07/doria-medina-a-paz-no-se-enoje-con-la-democracia-deje-de-quejarse-y-supere-los-problemas/",
-      "date": "2026-12-07T22:56:37Z"
+      "title": "Gobernador de Beni exige despejar bloqueos en la ruta a Santa Cruz",
+      "desc": "Jesús Egüez pidió al Gobierno garantizar la circulación en San Julián y Cuatro Cañadas ante la escasez de alimentos, combustibles y productos básicos.\nThe post Gobernador de Beni exige despejar bloque…",
+      "link": "https://larazon.bo/ciudades/2026/12/07/gobernador-de-beni-exige-despejar-bloqueos-en-la-ruta-a-santa-cruz/",
+      "date": "2026-12-08T03:33:27Z"
     },
     {
       "source": "La Razón",
-      "title": "Gobierno abre debate para cambiar reglas de las contrataciones públicas",
-      "desc": "El Ministerio de Economía organizó el conversatorio “Contrataciones Públicas en Bolivia y Buenas Prácticas Internacionales”, un espacio de análisis técnico e intercambio de experiencias\nThe post Gobie…",
-      "link": "https://larazon.bo/economia-y-empresa/2026/12/07/gobierno-abre-debate-para-cambiar-reglas-de-las-contrataciones-publicas/",
-      "date": "2026-12-07T22:48:14Z"
+      "title": "Gobierno convoca a choferes a retomar el diálogo este martes",
+      "desc": "La reunión será a las 20.00 en Cochabamba. El Ejecutivo prevé presentar una respuesta a las demandas del transporte por el precio del diésel.\nThe post Gobierno convoca a choferes a retomar el diálogo …",
+      "link": "https://larazon.bo/economia-y-empresa/2026/12/07/gobierno-convoca-a-choferes-a-retomar-el-dialogo-este-martes/",
+      "date": "2026-12-08T03:24:27Z"
     },
     {
       "source": "La Razón",
-      "title": "Senado anuncia que su directiva no tendrá quorum para sesión de la ALP",
-      "desc": "Tres integrantes viajarán a México y otros tres solicitaron habilitar a sus suplentes. La Asamblea debía conformar este martes la comisión que elegirá al nuevo Fiscal General.\nThe post Senado anuncia …",
-      "link": "https://larazon.bo/nacional/2026/12/07/senado-anuncia-que-su-directiva-no-tendra-quorum-para-sesion-de-la-alp/",
-      "date": "2026-12-07T22:42:14Z"
+      "title": "Fiscalía activa investigación por presunto cuoteo en la AISEM",
+      "desc": "El Ministerio Público designó a un investigador para el caso que involucra a los diputados Claudia Bilbao y Alejandro Medinaceli\nThe post Fiscalía activa investigación por presunto cuoteo en la AISEM …",
+      "link": "https://larazon.bo/nacional/2026/12/07/fiscalia-activa-investigacion-por-presunto-cuoteo-en-la-aisem/",
+      "date": "2026-12-08T03:18:49Z"
+    },
+    {
+      "source": "El Deber",
+      "title": "Diésel: suman las movilizaciones y sube la tensión previa a la reunión convocada por el Gobierno",
+      "desc": "Para este martes, a las 20:00, se aguarda la reunión convocada por el Gobierno a los choferes en  la ciudad de Cochabamba en medio de amenazas de nuevos puntos de bloqueos por parte de sectores campes…",
+      "link": "https://eldeber.com.bo/pais/diesel-suman-movilizaciones-acrecienta-tension-previa-reunion-convocada-gobierno_1796697710",
+      "date": "2026-12-08T02:41:50Z"
+    },
+    {
+      "source": "El Deber",
+      "title": "Branko advierte que si hasta la próxima semana no sale la convocatoria para un nuevo Fiscal General del Estado, en Senado se lo hará",
+      "desc": "El pasado 5 de octubre, José Armando Urioste asumió como fiscal General del Estado de manera interina",
+      "link": "https://eldeber.com.bo/pais/branko-advierte-si-proxima-semana-no-sale-convocatoria-nuevo-fiscal-general-estado-senado-hara_1796695954",
+      "date": "2026-12-08T02:12:34Z"
+    },
+    {
+      "source": "El Deber",
+      "title": "Más de quinientas tortugas gigantes regresan a su hábitat en dos islas de las Galápagos",
+      "desc": "Se trata de 87 tortugas de la especie 'Chelonoidis hoodensis', que estaban en el Centro de Crianza Fausto Llerena, en la isla Santa Cruz, y que regresaron a la isla Española.",
+      "link": "https://eldeber.com.bo/mundo/quinientas-tortugas-gigantes-regresan-habitat-dos-islas-galapagos_1796693792",
+      "date": "2026-12-08T01:36:32Z"
+    },
+    {
+      "source": "El Deber",
+      "title": "Vagoneta usada en el atraco a una exfiscal está vinculada a un asesinato en el Urubó, según abogada",
+      "desc": "Ruth Pantoja, abogada de la exfiscal Fátima Flor Ramírez, identificó en imágenes de seguridad una camioneta vinculada al asesinato de José Luis Bravo, señalado como informante policial",
+      "link": "https://eldeber.com.bo/santa-cruz/vagoneta-usada-atraco-exfiscal-esta-vinculada-asesinato-urubo-abogada_1796693768",
+      "date": "2026-12-08T01:36:08Z"
+    },
+    {
+      "source": "El Deber",
+      "title": "Diésel: trabajadores campesinos de Guarayos determinan bloqueo y cierre de carreteras desde las cero horas de este martes",
+      "desc": "La organización de trabajadores campesinos dio a conocer la medida por medio de una resolución determinada en un ampliado de emergencia",
+      "link": "https://eldeber.com.bo/santa-cruz/diesel-trabajadores-campesinos-guarayos-determinan-bloqueo-cierre-carreteras-cero-horas-este-martes_1796693048",
+      "date": "2026-12-08T01:24:08Z"
+    },
+    {
+      "source": "Google — Dólar Bolivia",
+      "title": "¿A cuánto está el dólar en Bolivia? Así cotizan el tipo de cambio oficial y el paralelo este lunes - Red Uno",
+      "desc": "¿A cuánto está el dólar en Bolivia? Así cotizan el tipo de cambio oficial y el paralelo este lunes&nbsp;&nbsp;Red Uno",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdXg1aWFGY0FzNFlZYVFtZ2NDUWNTUzNCWjZSejRKc25VdUpUa2w0cEdBYlhaV0NGUklUWUFvTkpTdDZxbE5UWXFiNkh0QzBCR1JtZ0dlX0k0dXkzTEtNS09sY0tUTGFIVGRZNVh4anI2OTYyUGdkZmZHcXZnclpZb212SlJwbUtUbm9ZWTcwVkdGN1AzSzR0Q0FsMHJ1TGxGSTFxbElFbUcwTEtaN0ZvVEZxWFVUc3JMcEM2YjdjUE1hM2xPTWE1TzUyeFAzaEg5RUlyVEhhRFR0OFk1Ykgw?oc=5",
+      "date": "2026-12-07T11:19:48Z"
     },
     {
       "source": "Google — Dólar Bolivia",
@@ -199,17 +213,17 @@
     },
     {
       "source": "Google — FMI Bolivia",
-      "title": "El FMI aprueba a Bolivia y analiza dar otro crédito - Correo del Sur",
-      "desc": "El FMI aprueba a Bolivia y analiza dar otro crédito&nbsp;&nbsp;Correo del Sur",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQ0Z3SUlDcDZuZlhZNk5tSlBEeW5PUHVvM3NfUUd2U0ZHTmdZMjc4RS1hMkNCemNsZ2piLVdNNVppcFFKYjNDSHA4YkFsTE9JSnBmUUFrblAyUW9OallWdms3N183Z0hJTXBudnU0TDVKZEdSdFdlRWF3SW9EaXExVEtEVWV3ckVPQmYxN0doR3BneGlRU0laUEwwWEJKUnMx?oc=5",
-      "date": "2026-11-27T08:23:00Z"
-    },
-    {
-      "source": "Google — FMI Bolivia",
       "title": "Bolivia accederá al segundo desembolso de $us 212 millones del FMI tras superar primera revisión - Opinión Bolivia",
       "desc": "Bolivia accederá al segundo desembolso de $us 212 millones del FMI tras superar primera revisión&nbsp;&nbsp;Opinión Bolivia",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcmNVdkhVT1V2c3h6SEltMjJCUVM5Tk9zeXV0Nno4YWhaLXNhc1ZvQ01nNGJ6MjBCZmZZSXVoOWhvVVBoQmRFYnNObjJmeWtHX3liU1BFcVhJNFN3bmVSajhqbU50SWdNTEdWYk91VTNQYzFiOGtBS2hzR0hwR0hMcjluaGMxY19pT2lhbml6cHY5Zy1YQ2F2dGZ6aFhVemd0OFI4VE9LNWR4QTA4M204V2k1a1lVd0kyeTZOYkxVQkpuM0pIQnpKaWNPM3JnZGd0MEhNTNIB2gFBVV95cUxQSUNsMjdrS3ozWGhZY2RDeVNveTU0UGdRTy1BWVlsMFFRdHFwYktvTUVXYzcwNUJZNEFId3lTanAzbm12Y1h4Y0lmQjZwT3k3UnVXVldfY3F4azlwYzM4a2h0Nk1WSlA4Sy1mVF9RSmVWU0o5SEQtazdycW83elFFTGYtVGdyLWdKdW9VV3d0X3owVUlXeHJvbkRZNkVKVHk4VVJJRjJFbFRRVXFsTTBpS2llMXl2MGhvTXAwMGFKX29JWDFfZDFrVlZxejZUWjlqbjNqR0U2cV9DZw?oc=5",
       "date": "2026-11-27T01:58:22Z"
+    },
+    {
+      "source": "Google — FMI Bolivia",
+      "title": "FMI aprueba aplicación de reformas en Bolivia y analiza segundo desembolso de $us 212 millones - Correo del Sur",
+      "desc": "FMI aprueba aplicación de reformas en Bolivia y analiza segundo desembolso de $us 212 millones&nbsp;&nbsp;Correo del Sur",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZUREUEJ1WTdYVzlDZ0FOb1VoekZmdWYwUFlTTVlSZTJnZnBSc1k5djlZSUlJUjd5YjNmaUQza3JmOTUxNG1NbXNtWXNnM0NtM1FaenAycWhpdjBtVTF1S3JhM1hwa1NRVVdmS25LbGRTOVI5S3FORkFNbzFhSDhFVU9McmktT0VOM1l0bVlUa192a0s5cVREX1E0TEZ3dkQxTTlGZS1jVDc3OWNjRFcxU3E1TGdULU1YU3JnakdnZ1NrZjU0Zm5vOElwd1RoT0QxUlhnNVd3VzQ?oc=5",
+      "date": "2026-11-26T16:28:00Z"
     },
     {
       "source": "Google — FMI Bolivia",
@@ -233,10 +247,24 @@
       "date": "2026-11-24T19:03:21Z"
     },
     {
+      "source": "Google — Dólar Bolivia",
+      "title": "Moneda boliviana es la más depreciada del mundo frente al dólar en 2026 y estas son las razones - Bloomberg Línea",
+      "desc": "Moneda boliviana es la más depreciada del mundo frente al dólar en 2026 y estas son las razones&nbsp;&nbsp;Bloomberg Línea",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWVRqd09tRl9mMUhQemhtSHoybkNzbGRUYm85SHRHamZqNlJmZWYzbFdGTVJjeXVtYXhEU1ZzNmdGRWZOWlRIUi10aVhCUG10Y3ZRQUo5a0Y2UVRRTTd5WTZkcDY3VmFqdUhmM01seDdDLVV3bU9Qa2ZzeXZERm01Tl9jMXJidzRmMjdJYV9fSV9BVjY2cTJtcGVlMGhKdzMxc3hqX19sQ0RaNXFIMTVyMzlKSmxYTTREVUpPMDhDNlBGVHg5Y0tqN3NQZk5vMGR3UXfSAeYBQVVfeXFMTzdyR2JMSWN5UGN3QmgzdEotcDRCMDdMV1hMd2R0UTV2bmZmVDQ0QTJfNVhfMlhvV3IyQUx1ek5lSi16WDVldXNHWlBBWl93cnE3RUNXb2ViMkQ0QURuc01WZXJwZjNWamFMUndjdGE4d2NDZzk1UkpSbVNueGs1MDBDR3BNU29WMkQtWmV2cWdiSF9rdExxZkVpWDFuZTBSZ00zT3BSU1lXckVwWHB2bTZIRnF0ZW9fYlZLLUdMcHQwV2Z1TXRvOXNkYVlWYjJZTW5zQkt4SExMM1Vqd2xnYlB0V2l3OEE?oc=5",
+      "date": "2026-11-24T08:00:00Z"
+    },
+    {
       "source": "Google — BCB reservas",
       "title": "Banco Central de Bolivia proyecta triplicar en 2027 reservas internacionales en divisas - El Potosí",
       "desc": "Banco Central de Bolivia proyecta triplicar en 2027 reservas internacionales en divisas&nbsp;&nbsp;El Potosí",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOekNoWUFjejBLMjYtMl9KREpEell0RXBpOVFtLVVUTHZnQWhZTDRFdjZ3bkpZamQ5ZWVSZ3BtZ3A4dmczN1VfTnFzVlUwSVJHejR6cDVrSUYxY1VwVFA2TE9CUkdPSE14RVVsQnlIMXU0amVwcGI4bWtGNGhJSnU0Nkc0OUJjd0ZjYlVwSmRWMTZRM3ZINnV5MEh3U09GOFRkeEZ4NEpNLTdJS0diWkl4NDl2T250ZU1NaEdqSURzcjRwYUJqS3owakRRUQ?oc=5",
+      "date": "2026-11-24T08:00:00Z"
+    },
+    {
+      "source": "Google — USDT Bolivia",
+      "title": "Comunidad Andina llevará capacitación sobre delitos con criptomonedas a Bolivia - CriptoNoticias",
+      "desc": "Comunidad Andina llevará capacitación sobre delitos con criptomonedas a Bolivia&nbsp;&nbsp;CriptoNoticias",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ1M2WUJCRlBTM1N2R2JzcEtoUy0yNlVXNkhaWUNwdGhrZkJBVENXekFYS1VCbm1BWjhzUzdxZlNmVkZ6V1Y3NlFSTHRhWnV5YmcxRjVDXy1NalV6RFZrMlJWam5vY3hHbGRZOXNzMXFITkdCSjM5cEhsQzNfTkU0cW0wXzJnRGNJdzZRaGdLcDRNWjZjRHVZUEh0cWMtMHIzaW9ZaQ?oc=5",
       "date": "2026-11-24T08:00:00Z"
     },
     {
@@ -252,41 +280,13 @@
       "desc": "Informe revela avances en la economía boliviana en 2026&nbsp;&nbsp;La Patria Bolivia",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZW1uWFVQakRFUmk3OEVaWmItYnE4ODBuSTdYVmFOTWgwUzE1TzJqT3p3cjl0VzJ6SUNmTy1Gc0l4UXMyZkpsRnY1SUV1UW16SHNiWjBPRUJCMXVRQmxUeHA0TDdGblFuWTFxelFaR1QtVlFJSC1lS2JHcGFkYS0wMkRMMUNYaXN3VlNXY2tBX3E?oc=5",
       "date": "2026-11-20T08:00:00Z"
-    },
-    {
-      "source": "Google — Dólar Bolivia",
-      "title": "Dólar : tipo de cambio oficial sube a Bs 11,69 este sábado - La Patria Bolivia",
-      "desc": "Dólar : tipo de cambio oficial sube a Bs 11,69 este sábado&nbsp;&nbsp;La Patria Bolivia",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQm5ZSGdwQjJUVnd0Y3ctbXJFbGpDRmIyZkw1UFFEMEdGMVhjaWt5X1RESkdOM3M5T1RIcExBd1NacUg3bldNclQ1UkM5NEtzNDE5eTlIcUVPaEZYQUVjYVdYNG1yU3dPdTRzWEZYXzdwZVNqOFBKTEM0Wlh4Y2ZvQkJ5aHluLUJfckFXTVJ0SjNQVjdVZ1E?oc=5",
-      "date": "2026-10-17T07:00:00Z"
-    },
-    {
-      "source": "Google — BCB reservas",
-      "title": "A septiembre, reservas del BCB suman $us 932,8 MM; 8,7% más que en el segundo trimestre - La Razón Digital Bolivia",
-      "desc": "A septiembre, reservas del BCB suman $us 932,8 MM; 8,7% más que en el segundo trimestre&nbsp;&nbsp;La Razón Digital Bolivia",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNVc2TnRwOUNadVYtUGNrZEZqVzdMX2o1djdWejN6S0FTLWVpZVJQNkFQX2pSY3BGQnU1c2hKSF9JRWo2b1ZMZTFKZ2QwYnVSSS1sSDlRQ1NUckNxdmlXM09ucWxfMXpXSGh1UHFHcUZaWHo2NEU0Q0p0b2dLYXBNWE9STEt5b0dGM1RNM3VsVXU3bm5kMi1LU1JKU3ptXzVJclpSdUxWaC02NzBRdkdZdVRmanNDdTdBMlU3OTcyUGJWTEtWT1VjSnF4Yw?oc=5",
-      "date": "2026-10-09T07:00:00Z"
-    },
-    {
-      "source": "Google — INE inflación",
-      "title": "EL ÍNDICE DE PRECIOS AL CONSUMIDOR EN BOLIVIA PRESENTÓ UNA VARIACIÓN POSITIVA DE 0,85% EN SEPTIEMBRE DE 2026 - Ine.gob.bo",
-      "desc": "EL ÍNDICE DE PRECIOS AL CONSUMIDOR EN BOLIVIA PRESENTÓ UNA VARIACIÓN POSITIVA DE 0,85% EN SEPTIEMBRE DE 2026&nbsp;&nbsp;Ine.gob.bo",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNeTIxSWFjLUx4NGJxREZGZFhBUG5vZjZQc1p2SUFWOEFydlQyb3lvU3lrNHZkVDNXaXVqX25Wa3daYkVzOWMwRG9UYVZEbHBVb2hJcHRObXB2WHlHWHFuVWN6ZmJ2NndRTzZ5V0lwZ0JUNndMV2oweDZQWTV0U3hPNHhJc0l4SzdEMVdJT0ZQcXBqa0IxQkUzaDB1OVJ6RDRDOHdlUjJOdDFVaXhLVHJKaUY2eVdDZFYwYkFNMWhwdjJRbkhWcm83NFBDb1EyU0pmMG9OMG4zMA?oc=5",
-      "date": "2026-10-05T07:00:00Z"
-    },
-    {
-      "source": "Google — FMI Bolivia",
-      "title": "DIRECTORIO DEL FMI APRUEBA ACUERDO POR $US 1.900 MILLONES CON BOLIVIA Y HABILITA DESEMBOLSO INMEDIATO DE $US 214 MILLONES | MEFP - MEFP",
-      "desc": "DIRECTORIO DEL FMI APRUEBA ACUERDO POR $US 1.900 MILLONES CON BOLIVIA Y HABILITA DESEMBOLSO INMEDIATO DE $US 214 MILLONES | MEFP&nbsp;&nbsp;MEFP",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91VXJIUHhobVFScGdpRDJQMG5qX2tLRE90N005WTQyRndLYmdnS3p4VWxMSW1YSl9MN0wtdlg0MzVsLUdhNnBDdXlwcnlwcmxwQ01QS2ZCY1NpY0E?oc=5",
-      "date": "2026-10-02T07:00:00Z"
     }
   ],
   "prediction": {
-    "buyTomorrow": 12.07,
-    "sellTomorrow": 12.14,
-    "changeBuy": 0.05,
-    "changeSell": 0.08,
+    "buyTomorrow": 12.05,
+    "sellTomorrow": 12.11,
+    "changeBuy": 0.04,
+    "changeSell": 0.04,
     "trend": "alza",
     "confidence": "alta",
     "basedOnDays": 7
@@ -4441,6 +4441,11 @@
       "date": "2026-12-07",
       "buy": 12.02,
       "sell": 12.06
+    },
+    {
+      "date": "2026-12-08",
+      "buy": 12.01,
+      "sell": 12.07
     }
   ]
 }
