@@ -1,63 +1,63 @@
 {
-  "lastUpdated": "2026-12-05T06:20:59Z",
-  "displayDate": "sabado 5 de diciembre, 2026",
+  "lastUpdated": "2026-12-08T00:58:21Z",
+  "displayDate": "lunes 7 de diciembre, 2026",
   "binance": {
-    "buy": 12.07,
-    "sell": 12.15,
+    "buy": 12.02,
+    "sell": 12.06,
     "available": true,
     "source": "binance_p2p"
   },
   "eldorado": {
-    "buy": 12.18,
-    "sell": 12.02,
+    "buy": 12.13,
+    "sell": 12.0,
     "available": true,
     "source": "api_dbb_eldorado"
   },
   "takenos": {
-    "buy": 12.38,
-    "sell": 11.95,
+    "buy": 12.29,
+    "sell": 11.9,
     "available": true,
     "source": "api_dbb_takenos"
   },
   "wallbit": {
-    "buy": 12.28,
-    "sell": 11.91,
+    "buy": 12.22,
+    "sell": 11.87,
     "available": true,
     "source": "api_dbb_wallbit"
   },
   "airtm": {
-    "buy": 12.37,
-    "sell": 11.82,
+    "buy": 12.3,
+    "sell": 11.73,
     "available": true,
     "source": "api_dbb_airtm"
   },
   "bybit": {
-    "buy": 12.11,
-    "sell": 12.1,
+    "buy": 12.05,
+    "sell": 12.03,
     "available": true,
     "source": "api_dbb_bybit"
   },
   "saldoar": {
-    "buy": 12.18,
-    "sell": 11.85,
+    "buy": 12.2,
+    "sell": 11.93,
     "available": true,
     "source": "api_dbb_saldoar"
   },
   "bcb": {
     "officialBuy": 12.09,
     "officialSell": 12.09,
-    "referentialBuy": 12.07,
-    "referentialSell": 12.15,
+    "referentialBuy": 12.02,
+    "referentialSell": 12.06,
     "vrdBuy": 9.79,
     "vrdSell": 10.0,
     "source": "api_dbb_officialRate",
-    "fetchedAt": "2026-12-05T06:20:53Z"
+    "fetchedAt": "2026-12-08T00:58:15Z"
   },
   "banks": [
     {
       "name": "Banco Fortaleza",
-      "buy": 11.77,
-      "sell": 12.37
+      "buy": 11.79,
+      "sell": 12.39
     },
     {
       "name": "BCP",
@@ -72,7 +72,7 @@
     {
       "name": "Banco Bisa",
       "buy": 11.39,
-      "sell": 12.32
+      "sell": 12.22
     },
     {
       "name": "Banco FIE",
@@ -80,14 +80,14 @@
       "sell": 12.44
     },
     {
-      "name": "Banco Unión",
-      "buy": 11.07,
-      "sell": 12.37
+      "name": "Banco Económico",
+      "buy": 11.09,
+      "sell": 12.39
     },
     {
-      "name": "Banco Económico",
-      "buy": 11.03,
-      "sell": 12.33
+      "name": "Banco Unión",
+      "buy": 11.09,
+      "sell": 12.38
     },
     {
       "name": "Mercantil Santa Cruz",
@@ -96,8 +96,8 @@
     },
     {
       "name": "BancoSol",
-      "buy": 10.86,
-      "sell": 12.32
+      "buy": 10.88,
+      "sell": 12.34
     },
     {
       "name": "Banco Ganadero",
@@ -107,67 +107,74 @@
   ],
   "news": [
     {
+      "source": "El Deber",
+      "title": "\"Tenemos desafíos pendientes (sobre el combustible)\", admite el presidente Paz, tras concluir el gabinete ampliado",
+      "desc": "El presidente y su gabinete se encargó de realizar un análisis del primer año de gestión, este lunes en la Casa Grande del Pueblo",
+      "link": "https://eldeber.com.bo/pais/tenemos-desafios-pendientes-combustible-admite-presidente-paz-concluir-gabinete-ampliado_1796690855",
+      "date": "2026-12-08T00:47:35Z"
+    },
+    {
+      "source": "El Deber",
+      "title": "Diésel: transporte urbano cruceño se declara en emergencia y no descarta movilizaciones",
+      "desc": "El sector pidió al Gobierno eliminar el Decreto Supremo 5716 que establece el mecanismo para calcular el precio final del carburante, y se cree una fórmula más clara y transparente para regularlo",
+      "link": "https://eldeber.com.bo/santa-cruz/diesel-transporte-urbano-cruceno-declara-emergencia-no-descarta-movilizaciones_1796689995",
+      "date": "2026-12-08T00:33:15Z"
+    },
+    {
+      "source": "El Deber",
+      "title": "Perú registra 194 muertes por dengue y los casos suben a 136.679, un 281 % respecto a 2025",
+      "desc": "Según recoge la base de datos del Ministerio de Salud, hasta el 22 de noviembre de 2026, los casos de dengue han aumentado un 281 % respecto al mismo periodo de 2025, cuando la cifra era 35.853 y se h…",
+      "link": "https://eldeber.com.bo/mundo/peru-registra-194-muertes-dengue-casos-suben-136-679-281-respecto-2025_1796689301",
+      "date": "2026-12-08T00:21:41Z"
+    },
+    {
+      "source": "El Deber",
+      "title": "Fieles caminan hacia el santuario de Cotoca pidiendo salud, trabajo y mejores días para Bolivia",
+      "desc": "Miles de feligreses iniciaron el recorrido para pedir favores, cumplir promesas y renovar la fe en la Patrona del oriente boliviano",
+      "link": "https://eldeber.com.bo/santa-cruz/fieles-caminan-santuario-cotoca-pidiendo-salud-trabajo-mejores-dias-bolivia_1796685856",
+      "date": "2026-12-07T23:24:16Z"
+    },
+    {
+      "source": "El Deber",
+      "title": "Rodrigo Panoso viste a la Mamita de Cotoca con un diseño inspirado en la historia y la fe",
+      "desc": "Con el inicio de las festividades, miles de fieles volvieron a posar su mirada sobre la imagen de la patrona del Oriente boliviano, quien este año luce un vestido que combina arte, tradición y una pro…",
+      "link": "https://eldeber.com.bo/santa-cruz/rodrigo-panoso-viste-mamita-cotoca-diseno-inspirado-historia-fe_1796685640",
+      "date": "2026-12-07T23:20:40Z"
+    },
+    {
       "source": "La Razón",
-      "title": "APEC, América Latina y el Caribe hacia una prosperidad compartida",
-      "desc": "La Cumbre 33 de Líderes de APEC, celebrada en noviembre de 2026 en Shenzhen, China, confirmó la centralidad de este foro en la gobernanza económica global. Sus 21 economías concentran más del 60 % del…",
-      "link": "https://larazon.bo/voces/2026/12/05/apec-america-latina-y-el-caribe-hacia-una-prosperidad-compartida/",
-      "date": "2026-12-05T04:16:19Z"
+      "title": "Paz convoca a gabinete ampliado para recibir informes de gestión",
+      "desc": "Ministros, viceministros y otras autoridades fueron convocados a la Casa Grande del Pueblo. Yamil García afirmó que los funcionarios deben rendir cuentas sobre sus acciones y resultados.\nThe post Paz …",
+      "link": "https://larazon.bo/nacional/2026/12/07/paz-convoca-a-gabinete-ampliado-para-recibir-informes-de-gestion/",
+      "date": "2026-12-07T23:16:01Z"
     },
     {
       "source": "La Razón",
-      "title": "Diputados posterga hasta el lunes el debate del Presupuesto 2027",
-      "desc": "La Comisión de Planificación instaló mesas técnicas con autoridades del Ministerio de Economía. El gasto público es uno de los aspectos observados por los legisladores.\nThe post Diputados posterga has…",
-      "link": "https://larazon.bo/economia-y-empresa/2026/12/05/diputados-posterga-hasta-el-lunes-el-debate-del-presupuesto-2027/",
-      "date": "2026-12-05T04:06:36Z"
+      "title": "Doria Medina a Paz: ‘No se enoje con la democracia. Deje de quejarse y supere los problemas’",
+      "desc": "El líder opositor replicó en X al Presidente, quien había dicho que sus críticos \"no ganaron ni una\". Le pidió cambiar de Gabinete, modificar su actitud y trabajar para sacar al país de la crisis.\nThe…",
+      "link": "https://larazon.bo/nacional/2026/12/07/doria-medina-a-paz-no-se-enoje-con-la-democracia-deje-de-quejarse-y-supere-los-problemas/",
+      "date": "2026-12-07T22:56:37Z"
     },
     {
-      "source": "El Deber",
-      "title": "EBA reporta una deuda de Bs 64,4 millones de municipios por alimentación escolar",
-      "desc": "De acuerdo con un comunicado de la empresa, las cuentas por cobrar ascienden a Bs 64.490.378,29 y corresponden a obligaciones económicas pendientes de diferentes municipios por la provisión de aliment…",
-      "link": "https://eldeber.com.bo/economia/eba-reporta-deuda-bs-64-4-millones-municipios-alimentacion-escolar_1796437573",
-      "date": "2026-12-05T02:26:13Z"
+      "source": "La Razón",
+      "title": "Gobierno abre debate para cambiar reglas de las contrataciones públicas",
+      "desc": "El Ministerio de Economía organizó el conversatorio “Contrataciones Públicas en Bolivia y Buenas Prácticas Internacionales”, un espacio de análisis técnico e intercambio de experiencias\nThe post Gobie…",
+      "link": "https://larazon.bo/economia-y-empresa/2026/12/07/gobierno-abre-debate-para-cambiar-reglas-de-las-contrataciones-publicas/",
+      "date": "2026-12-07T22:48:14Z"
     },
     {
-      "source": "El Deber",
-      "title": "Bolivia acumula una inflación de 7,20 % entre enero y noviembre de este año",
-      "desc": "La variación positiva del 1,10 % registrada en noviembre se explica por el aumento de precios sobre todo en las divisiones de alimentos y bebidas no alcohólicas, muebles, bienes y servicios domésticos…",
-      "link": "https://eldeber.com.bo/economia/bolivia-acumula-inflacion-7-20-enero-noviembre-este-ano_1796436832",
-      "date": "2026-12-05T02:13:52Z"
-    },
-    {
-      "source": "El Deber",
-      "title": "La senadora Quiroga descarta la ampliación del estado de excepción",
-      "desc": "Por otro lado, la misma senadora afirma que el Presupuesto General del Estado 2027 será al menos tratado antes de concluir el 2026, puesto que ingresan a receso el 23 de diciembre y retornan en enero",
-      "link": "https://eldeber.com.bo/pais/senadora-quiroga-descarta-ampliacion-estado-excepcion_1796435342",
-      "date": "2026-12-05T01:49:02Z"
-    },
-    {
-      "source": "El Deber",
-      "title": "Justicia rechaza liberar a Fernando Cerimedo, seguirá en Chonchocoro",
-      "desc": "El exasesor presidencial deberá continuar con detención preventiva en Chonchocoro, mientras se resuelve la apelación presentada por su abogada. La defensa cuestiona que el juez haya rechazado la cesac…",
-      "link": "https://eldeber.com.bo/la-paz/justicia-rechaza-liberar-fernando-cerimedo-seguira-chonchocoro_1796429535",
-      "date": "2026-12-05T00:12:15Z"
-    },
-    {
-      "source": "El Deber",
-      "title": "Diésel: \"no es una ruptura del diálogo\", aclaró el ministro Zamora, tras reunirse con los transportistas",
-      "desc": "Después de casi cinco horas de reunión, el diálogo entre el gobierno nacional y los transportistas no llegó a buen puerto. Se dieron plazo hasta el lunes",
-      "link": "https://eldeber.com.bo/pais/diesel-no-puede-dar-precio-fijo-reitero-ministro-defensa-dialogo-transportistas_1796429286",
-      "date": "2026-12-05T00:08:06Z"
+      "source": "La Razón",
+      "title": "Senado anuncia que su directiva no tendrá quorum para sesión de la ALP",
+      "desc": "Tres integrantes viajarán a México y otros tres solicitaron habilitar a sus suplentes. La Asamblea debía conformar este martes la comisión que elegirá al nuevo Fiscal General.\nThe post Senado anuncia …",
+      "link": "https://larazon.bo/nacional/2026/12/07/senado-anuncia-que-su-directiva-no-tendra-quorum-para-sesion-de-la-alp/",
+      "date": "2026-12-07T22:42:14Z"
     },
     {
       "source": "Google — Dólar Bolivia",
       "title": "Banco Central de Bolivia vende $us 35 millones a bancos a un tipo de cambio inferior al de la cotización diaria - ANF Agencia de Noticias Fides Bolivia",
       "desc": "Banco Central de Bolivia vende $us 35 millones a bancos a un tipo de cambio inferior al de la cotización diaria&nbsp;&nbsp;ANF Agencia de Noticias Fides Bolivia",
       "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQ2JTRVUzMjh5MDQ5UEpCakdyX2QzYTZseTREQUZCRW1kdEM0LUFENUtjRGZJTmo2YjVWOGt4eGFha19Hekc5dWc3RHdHZWQ3TmZoMUtMbGI2VmFTQUN2MkZZTFJleEtyWkNFWmtwM2ttZVJVaG9GR2JkeENkdGxGbXFnWHl6Y2d2Z1Y2TkNqTUJnMDdGSGhHNzBOR0hfejh4d2NNb21GUjB5c2lHNC1XaTJ0NGctVTJwYUxrUktad0FUUUV5eUxCRDhvRVZDdURnY3hHTS1VOXZ6X1ZiT2RrcjFQRQ?oc=5",
-      "date": "2026-12-03T23:31:27Z"
-    },
-    {
-      "source": "Google — BCB reservas",
-      "title": "BCB: Proyecto de ley sobre compra de oro fortalecerá las Reservas Internacionales Netas - Economy Bolivia",
-      "desc": "BCB: Proyecto de ley sobre compra de oro fortalecerá las Reservas Internacionales Netas&nbsp;&nbsp;Economy Bolivia",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOa3RnMnlCWXVjaThoTW5BbVd3dVFOQlBJU3BsTnZ3ZmRRMmRFZHA3U0VZOGlBQVFWRWRxQk10V2IwUlY5dnRMd0VDNXBjdjNINXcwMXJjZ1RVaUkyT096STd4OXBaenE5ei03VFZ3SzFmYzhJdjFfdTEwOUtnOWZzY0R0akl5REJaTVNJSGhBQ1pzYTBPYlg1VVp4cjJ5T0o4UUFGUjFWbXJER3M?oc=5",
-      "date": "2026-12-03T21:21:25Z"
+      "date": "2026-12-06T02:42:59Z"
     },
     {
       "source": "Google — BCB reservas",
@@ -177,25 +184,18 @@
       "date": "2026-12-03T20:55:46Z"
     },
     {
+      "source": "Google — Dólar Bolivia",
+      "title": "Dólar hoy en Bolivia: cotización de cierre del 3 de diciembre - Infobae",
+      "desc": "Dólar hoy en Bolivia: cotización de cierre del 3 de diciembre&nbsp;&nbsp;Infobae",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNLWpFTldMQmx1NzhpY1FLS3J2SGFWSnRIQ0VmaG5Nd1d6dkEydUM4SGxlcTl6ZXNmTkgtTU5EUE1rWWtUREs4YlI2cVRraEZBWGN2TEo3QVlYd2xaS3o1clp4MUUyMzBUa2g4cmpibmNsNHN2ckItVHBQNDR5WmpjeUQ2Q0c5OUFZVm1ncnk3dERITXF1dlZVVDc4TGVWR1ZaSG5NMGk0Mm7SAcMBQVVfeXFMUGlXX3ZxSVFmamtTZVNXN0RNTDdLcG0tTlNYaUxMQ2hNV1NfTDJxREc3QWVBYUdsOHlfM3RTanNzdzB4NEpKaFFJZkU3Vk56WEZjZXFtQlVFYTNYMkpWWmlkQXRzdl9BaWpGcVoxbzZ3bEhNd3Zxd2hEY1ZEREtRdFZHWjZqeDBaLUlZWTcwZ2dHcldIMnpxQmhDWUZta0pTdXBMdUo1MnFxRHk3Q2JDcTZhcWhweVNGRkNBTzF4R05KcVhF?oc=5",
+      "date": "2026-12-03T19:16:00Z"
+    },
+    {
       "source": "Google — INE inflación",
       "title": "BOLIVIA REGISTRÓ UNA VARIACIÓN POSITIVA DE 1,10% EN EL IPC DE NOVIEMBRE DE 2026 - Ine.gob.bo",
       "desc": "BOLIVIA REGISTRÓ UNA VARIACIÓN POSITIVA DE 1,10% EN EL IPC DE NOVIEMBRE DE 2026&nbsp;&nbsp;Ine.gob.bo",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcjhERWNzM25ETzJ0UWItYno1T0M2cnVKSjJuZVhlWVptbzVybUk1WmZNS0tleHZiSEg4X3V3TGJub2wwWWRzRHhvcjEzYUZSdmR4aWt3NzM2Qlh2WmhJclNwTHZzazlFUWZKMkoxVGxoSzV5QnZhUUZ0MzQ5cnpFQnNWVjVZRXFXYkprcWVHTFRXdmdxY3RoTUhpQ1dKWUxqY0cwd0xaTmltdWtBWkxWdg?oc=5",
       "date": "2026-12-03T19:03:04Z"
-    },
-    {
-      "source": "Google — Dólar Bolivia",
-      "title": "Dólar hoy en Bolivia: cotización de apertura del 3 de diciembre - Infobae",
-      "desc": "Dólar hoy en Bolivia: cotización de apertura del 3 de diciembre&nbsp;&nbsp;Infobae",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMzlxb1lxN2pzS2xoeEJoMERNTDd1OVlDWFlSUW9RTFE1SFpDYjVDUTRmdGdSUlEyTy02c2l4VVJxWVYzLVF0UXZfMFI2ZGpMbDJWWWl3UnU2RmxhX2cySnBqTkxsNHMzZzdublNjcUFvblJfSEt6bGh3X1VuQTBTNHcwTjFkdUQ2NnpSakI2WUZHcUZPNlhqSFFzSlBuSy1xcnVLUkdUeGtLOW_SAcYBQVVfeXFMTXJzNy1ScmRiZTVtT2pkMW1ZMVF1Q0RKaTNuTUh6N2d2aU5PeE5sQUU3UGp0LWtQUlc5TlhIN0R2R1RhaFZqYVhUM0tEZlVSOEplNFVLRDc4ZWhYcDZVTWxVN0VJWW51SWlJd0VOQkxUQ0NtYmlxTEc5eVJjZG50WHRHbG1SRDJfMGl6NDBncHA4MU9DUXZhRUd3Qi1meVU5TlE2eEZNQ1pEYU81TlFPZFBEMjE3VVJGQkNOTzNKeWx0U3Q3LUV3?oc=5",
-      "date": "2026-12-03T12:17:00Z"
-    },
-    {
-      "source": "Google — Dólar Bolivia",
-      "title": "BCB fija el tipo de cambio en Bs. 11,90 por dólar - La Patria Bolivia",
-      "desc": "BCB fija el tipo de cambio en Bs. 11,90 por dólar&nbsp;&nbsp;La Patria Bolivia",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcUNoRkhrQ0JfS3NuT3FQT1ZsRmZINjNub0IzdDBiQjh4cjk1ejN4RER4b29YeXlCQWN3Y0Zpa3NDVHZHaWxYM19LZTBaMXBUYzFmdnFmb2ZDZ0g1TzlsZ2VKQWlTT1VNME5ETHVyUWdOOUxmbGJGaGd1dVg2SUxhTA?oc=5",
-      "date": "2026-11-28T19:06:42Z"
     },
     {
       "source": "Google — FMI Bolivia",
@@ -219,11 +219,11 @@
       "date": "2026-11-26T08:00:00Z"
     },
     {
-      "source": "Google — BCB reservas",
-      "title": "Banco Central de Bolivia proyecta triplicar en 2027 reservas internacionales en divisas - El Potosí",
-      "desc": "Banco Central de Bolivia proyecta triplicar en 2027 reservas internacionales en divisas&nbsp;&nbsp;El Potosí",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOekNoWUFjejBLMjYtMl9KREpEell0RXBpOVFtLVVUTHZnQWhZTDRFdjZ3bkpZamQ5ZWVSZ3BtZ3A4dmczN1VfTnFzVlUwSVJHejR6cDVrSUYxY1VwVFA2TE9CUkdPSE14RVVsQnlIMXU0amVwcGI4bWtGNGhJSnU0Nkc0OUJjd0ZjYlVwSmRWMTZRM3ZINnV5MEh3U09GOFRkeEZ4NEpNLTdJS0diWkl4NDl2T250ZU1NaEdqSURzcjRwYUJqS3owakRRUQ?oc=5",
-      "date": "2026-11-25T00:33:08Z"
+      "source": "Google — FMI Bolivia",
+      "title": "Bolivia recibirá segundo desembolso del FMI de $us 211 millones - La Patria Bolivia",
+      "desc": "Bolivia recibirá segundo desembolso del FMI de $us 211 millones&nbsp;&nbsp;La Patria Bolivia",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOamZhVTJodC04RVhCMW5wRjNiNTBheEJuV3NZbWMtQVdaZFZXSWw3b3dSd0loN3F2TlV0aUVvMUZMdDl6TUdfaHNpLUhJS2lDT1RuU2owSHVweEM3SHRCRmswLVE3dG4yOHowZnNpMGNpVi1xd0Zva05HR3ZNX3htTUxpSU9kTUlWbzV2ZWxlak1KelU2NDZVTWJMMA?oc=5",
+      "date": "2026-11-25T08:00:00Z"
     },
     {
       "source": "Google — BCB reservas",
@@ -233,16 +233,16 @@
       "date": "2026-11-24T19:03:21Z"
     },
     {
-      "source": "Google — USDT Bolivia",
-      "title": "Comunidad Andina llevará capacitación sobre delitos con criptomonedas a Bolivia - CriptoNoticias",
-      "desc": "Comunidad Andina llevará capacitación sobre delitos con criptomonedas a Bolivia&nbsp;&nbsp;CriptoNoticias",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ1M2WUJCRlBTM1N2R2JzcEtoUy0yNlVXNkhaWUNwdGhrZkJBVENXekFYS1VCbm1BWjhzUzdxZlNmVkZ6V1Y3NlFSTHRhWnV5YmcxRjVDXy1NalV6RFZrMlJWam5vY3hHbGRZOXNzMXFITkdCSjM5cEhsQzNfTkU0cW0wXzJnRGNJdzZRaGdLcDRNWjZjRHVZUEh0cWMtMHIzaW9ZaQ?oc=5",
+      "source": "Google — BCB reservas",
+      "title": "Banco Central de Bolivia proyecta triplicar en 2027 reservas internacionales en divisas - El Potosí",
+      "desc": "Banco Central de Bolivia proyecta triplicar en 2027 reservas internacionales en divisas&nbsp;&nbsp;El Potosí",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOekNoWUFjejBLMjYtMl9KREpEell0RXBpOVFtLVVUTHZnQWhZTDRFdjZ3bkpZamQ5ZWVSZ3BtZ3A4dmczN1VfTnFzVlUwSVJHejR6cDVrSUYxY1VwVFA2TE9CUkdPSE14RVVsQnlIMXU0amVwcGI4bWtGNGhJSnU0Nkc0OUJjd0ZjYlVwSmRWMTZRM3ZINnV5MEh3U09GOFRkeEZ4NEpNLTdJS0diWkl4NDl2T250ZU1NaEdqSURzcjRwYUJqS3owakRRUQ?oc=5",
       "date": "2026-11-24T08:00:00Z"
     },
     {
       "source": "Google — Economía Bolivia",
-      "title": "BOLIVIA REDUCE LA INFLACIÓN, MULTIPLICA SUS RESERVAS Y RECUPERA CONFIANZA INTERNACIONAL EN EL PRIMER AÑO DEL GOBIERNO DE RODRIGO PAZ - MEFP",
-      "desc": "BOLIVIA REDUCE LA INFLACIÓN, MULTIPLICA SUS RESERVAS Y RECUPERA CONFIANZA INTERNACIONAL EN EL PRIMER AÑO DEL GOBIERNO DE RODRIGO PAZ&nbsp;&nbsp;MEFP",
+      "title": "BOLIVIA REDUCE LA INFLACIÓN, MULTIPLICA SUS RESERVAS Y RECUPERA CONFIANZA INTERNACIONAL EN EL PRIMER AÑO DEL GOBIERNO DE RODRIGO PAZ | MEFP - MEFP",
+      "desc": "BOLIVIA REDUCE LA INFLACIÓN, MULTIPLICA SUS RESERVAS Y RECUPERA CONFIANZA INTERNACIONAL EN EL PRIMER AÑO DEL GOBIERNO DE RODRIGO PAZ | MEFP&nbsp;&nbsp;MEFP",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwZEVWZmRzVERvUzZKTzFGZUlIS0swOU5URHVUV3dLOHNPOVhDWWlfQ3lYZjM0c1dmUHNVcjNHQURUSjVpZ2E2d1V4R1N5ZWFNOUZsRDBfdmVsc3M?oc=5",
       "date": "2026-11-20T08:00:00Z"
     },
@@ -252,6 +252,13 @@
       "desc": "Informe revela avances en la economía boliviana en 2026&nbsp;&nbsp;La Patria Bolivia",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZW1uWFVQakRFUmk3OEVaWmItYnE4ODBuSTdYVmFOTWgwUzE1TzJqT3p3cjl0VzJ6SUNmTy1Gc0l4UXMyZkpsRnY1SUV1UW16SHNiWjBPRUJCMXVRQmxUeHA0TDdGblFuWTFxelFaR1QtVlFJSC1lS2JHcGFkYS0wMkRMMUNYaXN3VlNXY2tBX3E?oc=5",
       "date": "2026-11-20T08:00:00Z"
+    },
+    {
+      "source": "Google — Dólar Bolivia",
+      "title": "Dólar : tipo de cambio oficial sube a Bs 11,69 este sábado - La Patria Bolivia",
+      "desc": "Dólar : tipo de cambio oficial sube a Bs 11,69 este sábado&nbsp;&nbsp;La Patria Bolivia",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQm5ZSGdwQjJUVnd0Y3ctbXJFbGpDRmIyZkw1UFFEMEdGMVhjaWt5X1RESkdOM3M5T1RIcExBd1NacUg3bldNclQ1UkM5NEtzNDE5eTlIcUVPaEZYQUVjYVdYNG1yU3dPdTRzWEZYXzdwZVNqOFBKTEM0Wlh4Y2ZvQkJ5aHluLUJfckFXTVJ0SjNQVjdVZ1E?oc=5",
+      "date": "2026-10-17T07:00:00Z"
     },
     {
       "source": "Google — BCB reservas",
@@ -273,20 +280,13 @@
       "desc": "DIRECTORIO DEL FMI APRUEBA ACUERDO POR $US 1.900 MILLONES CON BOLIVIA Y HABILITA DESEMBOLSO INMEDIATO DE $US 214 MILLONES | MEFP&nbsp;&nbsp;MEFP",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91VXJIUHhobVFScGdpRDJQMG5qX2tLRE90N005WTQyRndLYmdnS3p4VWxMSW1YSl9MN0wtdlg0MzVsLUdhNnBDdXlwcnlwcmxwQ01QS2ZCY1NpY0E?oc=5",
       "date": "2026-10-02T07:00:00Z"
-    },
-    {
-      "source": "Google — USDT Bolivia",
-      "title": "Bolivia promete al FMI una regulación cripto tras una grave advertencia - iProUP",
-      "desc": "Bolivia promete al FMI una regulación cripto tras una grave advertencia&nbsp;&nbsp;iProUP",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPU2dpSTFnWmVXZjV1Q0NqRnNORzlxNjd0bVFIVGF2RHh4UEhLTDlWSG9IVmkzMlhTY2NITWttTW83TmdERzFzcmlueXp3cDljY09zbk9OMGhfZDlzMHc5SUNGQkVrWGxKem82VlBLcFd3OGdqTDNuN0xQYTZDUkJYY05LODFRc3pGZUFNbmFZZnp3a3U3UEx4c1VidGFBRVhzbkE0YlJtVWQ4QdIBrwFBVV95cUxOZGg2Zk5Ga0xqNjR3VzVEMm9NbnhjbWJZQjlNXzJDUkJGQmI4cE4xRVdnSXFMLUs3WWx3TTdHR2dvLThRWHp0NHl5WDhfRXl4Z2owWHU1aXEtdGZ2WWpmUnpYUlkwVV92ZkJzU1hmYTdWVVp0VzRfRGVKeVFrTmVZTm9SRFJ4TDlXa1RTd0MzR01HNG41Y19vb25tLUFiUTdvLV9ieEx1TnNKWHljd2R3?oc=5",
-      "date": "2026-09-21T07:00:00Z"
     }
   ],
   "prediction": {
-    "buyTomorrow": 12.09,
-    "sellTomorrow": 12.17,
-    "changeBuy": 0.02,
-    "changeSell": 0.02,
+    "buyTomorrow": 12.07,
+    "sellTomorrow": 12.14,
+    "changeBuy": 0.05,
+    "changeSell": 0.08,
     "trend": "alza",
     "confidence": "alta",
     "basedOnDays": 7
@@ -4436,6 +4436,11 @@
       "date": "2026-12-05",
       "buy": 12.07,
       "sell": 12.15
+    },
+    {
+      "date": "2026-12-07",
+      "buy": 12.02,
+      "sell": 12.06
     }
   ]
 }
