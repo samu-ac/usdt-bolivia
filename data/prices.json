@@ -1,57 +1,57 @@
 {
-  "lastUpdated": "2026-12-10T13:17:59Z",
-  "displayDate": "jueves 10 de diciembre, 2026",
+  "lastUpdated": "2026-12-11T04:59:03Z",
+  "displayDate": "viernes 11 de diciembre, 2026",
   "binance": {
-    "buy": 11.93,
+    "buy": 11.92,
     "sell": 11.97,
     "available": true,
     "source": "binance_p2p"
   },
   "eldorado": {
-    "buy": 12.05,
-    "sell": 11.94,
+    "buy": 11.9,
+    "sell": 11.9,
     "available": true,
     "source": "api_dbb_eldorado"
   },
   "takenos": {
     "buy": 12.21,
-    "sell": 11.81,
+    "sell": 11.8,
     "available": true,
     "source": "api_dbb_takenos"
   },
   "wallbit": {
-    "buy": 12.13,
-    "sell": 11.78,
+    "buy": 12.12,
+    "sell": 11.77,
     "available": true,
     "source": "api_dbb_wallbit"
   },
   "airtm": {
-    "buy": 12.21,
-    "sell": 11.63,
+    "buy": 12.2,
+    "sell": 11.62,
     "available": true,
     "source": "api_dbb_airtm"
   },
   "bybit": {
-    "buy": 11.97,
-    "sell": 11.95,
+    "buy": 11.96,
+    "sell": 11.92,
     "available": true,
     "source": "api_dbb_bybit"
   },
   "saldoar": {
-    "buy": 12.1,
-    "sell": 11.83,
+    "buy": 12.06,
+    "sell": 11.8,
     "available": true,
     "source": "api_dbb_saldoar"
   },
   "bcb": {
-    "officialBuy": 12.05,
-    "officialSell": 12.05,
-    "referentialBuy": 11.93,
+    "officialBuy": 12.0,
+    "officialSell": 12.0,
+    "referentialBuy": 11.92,
     "referentialSell": 11.97,
     "vrdBuy": 9.79,
     "vrdSell": 10.0,
     "source": "api_dbb_officialRate",
-    "fetchedAt": "2026-12-10T13:17:54Z"
+    "fetchedAt": "2026-12-11T04:58:57Z"
   },
   "banks": [
     {
@@ -61,28 +61,18 @@
     },
     {
       "name": "BCP",
-      "buy": 11.55,
-      "sell": 12.35
-    },
-    {
-      "name": "BNB",
-      "buy": 11.35,
-      "sell": 12.35
+      "buy": 11.5,
+      "sell": 12.3
     },
     {
       "name": "Banco Bisa",
-      "buy": 11.35,
-      "sell": 12.18
+      "buy": 11.3,
+      "sell": 12.13
     },
     {
-      "name": "Banco Unión",
-      "buy": 11.08,
-      "sell": 12.38
-    },
-    {
-      "name": "Banco FIE",
-      "buy": 11.05,
-      "sell": 12.4
+      "name": "BNB",
+      "buy": 11.2,
+      "sell": 12.3
     },
     {
       "name": "Banco Económico",
@@ -90,84 +80,101 @@
       "sell": 12.35
     },
     {
-      "name": "Mercantil Santa Cruz",
-      "buy": 10.95,
+      "name": "Banco Unión",
+      "buy": 11.05,
       "sell": 12.35
     },
     {
+      "name": "Banco FIE",
+      "buy": 11.0,
+      "sell": 12.35
+    },
+    {
+      "name": "Mercantil Santa Cruz",
+      "buy": 10.9,
+      "sell": 12.3
+    },
+    {
       "name": "BancoSol",
-      "buy": 10.87,
-      "sell": 12.33
+      "buy": 10.85,
+      "sell": 12.3
     },
     {
       "name": "Banco Ganadero",
       "buy": null,
-      "sell": 12.35
+      "sell": 12.3
     }
   ],
   "news": [
     {
       "source": "La Razón",
-      "title": "Transporte y Gobierno acuerdan fijar el diésel en Bs 17,90",
-      "desc": "El Gobierno y los representantes del transporte alcanzaron un acuerdo para modificar el Decreto Supremo 5716 y establecer temporalmente el precio del diésel en Bs 17,90. El entendimiento se logró desp…",
-      "link": "https://larazon.bo/premium/2026/12/10/transporte-y-gobierno-acuerdan-fijar-el-diesel-en-bs-1790/",
-      "date": "2026-12-10T12:33:12Z"
+      "title": "Afinar después del concierto",
+      "desc": "Hay una tentación frecuente entre quienes dejan un cargo: Escribir la historia de su gestión con la partitura ya corregida. La reforma cambiaria boliviana empieza a tener ese tipo de cronistas, y conv…",
+      "link": "https://larazon.bo/opinion/columnistas/2026/12/11/afinar-despues-del-concierto/",
+      "date": "2026-12-11T04:31:22Z"
     },
     {
       "source": "El Deber",
-      "title": "Diputados aprueba ley para atraer inversiones con bonos de carbono y financiamiento climático",
-      "desc": "Esa iniciativa busca movilizar capital nacional y extranjero para proyectos de conservación de bosques, biodiversidad y acción climática. El proyecto de ley ahora pasa al Senado para su revisión.",
-      "link": "https://eldeber.com.bo/pais/diputados-aprueba-ley-atraer-inversiones-bonos-carbono-financiamiento-climatico_1796905531",
-      "date": "2026-12-10T12:25:31Z"
+      "title": "Agencia Boliviana de Inversiones: ¿Cómo funcionará y qué beneficios ofrecerá a las empresas?",
+      "desc": "La entidad, denominada Pro Inversión Bolivia, asesorará y acompañará proyectos de inversión. El viceministro Fernando Tapia detalló a EL DEBER los incentivos tributarios que contempla la nueva ley de …",
+      "link": "https://eldeber.com.bo/pais/agencia-boliviana-inversiones-funcionara-beneficios-ofrecera-empresas_1796954815",
+      "date": "2026-12-11T02:08:57Z"
+    },
+    {
+      "source": "La Razón",
+      "title": "Fiscalía convoca a Daniela Quiroga por el caso de presunto cuoteo en la AISEM",
+      "desc": "La exdirectora de la entidad deberá declarar el 15 de diciembre como testigo en la investigación contra los diputados Claudia Bilbao y Alejandro Medinaceli.\nThe post Fiscalía convoca a Daniela Quiroga…",
+      "link": "https://larazon.bo/nacional/2026/12/10/fiscalia-convoca-a-daniela-quiroga-por-el-caso-de-presunto-cuoteo-en-la-aisem/",
+      "date": "2026-12-11T02:07:17Z"
     },
     {
       "source": "El Deber",
-      "title": "Corre el Pacto de los salares, un proyecto de desarrollo integral para Oruro y Potosí",
-      "desc": "El plan contempla ejecutar proyectos conjuntos entre el Gobierno central y comunidades para impulsar el turismo, ganadería, agricultura, cuidar el medioambiente y agua. Perfilan reestructurar el proye…",
-      "link": "https://eldeber.com.bo/pais/corre-pacto-salares-proyecto-desarrollo-integral-oruro-potosi_1796904338",
-      "date": "2026-12-10T12:06:25Z"
-    },
-    {
-      "source": "La Razón",
-      "title": "Privados ven contradictorio aprobar ley de inversiones sin eliminar el impuesto a fortunas",
-      "desc": "La CNI, los empresarios cruceños y la Cámara Automotor de Bolivia piden que se evalúe técnicamente ese impuesto para ver si beneficia o perjudica al país\nThe post Privados ven contradictorio aprobar l…",
-      "link": "https://larazon.bo/economia-y-empresa/2026/12/10/privados-ven-contradictorio-aprobar-ley-de-inversiones-sin-eliminar-el-impuesto-a-fortunas/",
-      "date": "2026-12-10T12:01:32Z"
+      "title": "Bloqueos: \"El diésel bajó. La gasolina no se ha tocado. Hay que encarar el año (nuevo) con voluntad\", pide el presidente Paz",
+      "desc": "El presidente de Bolivia aseguró que el diésel ya bajó a Bs 17,83 y consideró que las movilizaciones responden a “otros motivos”. Santa Cruz registra cinco puntos de bloqueo.",
+      "link": "https://eldeber.com.bo/pais/bloqueos-diesel-gasolina-no-ha-tocado-hay-encarar-ano-nuevo-voluntad-pide-presidente-paz_1796953396",
+      "date": "2026-12-11T01:43:16Z"
     },
     {
       "source": "El Deber",
-      "title": "BCB ratifica tipo de cambio  flexible del dólar “para evitar sobresaltos”",
-      "desc": "Los importadores, la industria manufacturera, el transporte y la construcción están entre los sectores más expuestos a las variaciones del dólar. El esquema cambiario flexible cumple más de cinco mese…",
-      "link": "https://eldeber.com.bo/economia/bcb-ratifica-tipo-cambio-flexible-dolar-evitar-sobresaltos_1796903400",
-      "date": "2026-12-10T11:50:06Z"
+      "title": "Ni el acuerdo ni la nueva rebaja del diésel levantan los bloqueos en Santa Cruz",
+      "desc": "Desde la Administradora Boliviana de Carreteras reportan cinco puntos de bloqueos en las carreteras de Santa Cruz",
+      "link": "https://eldeber.com.bo/santa-cruz/acuerdo-nueva-rebaja-diesel-levantan-bloqueos-santa-cruz_1796952000",
+      "date": "2026-12-11T01:20:00Z"
     },
     {
       "source": "El Deber",
-      "title": "El Legislativo debatirá la elección del fiscal general sobre tres propuestas",
-      "desc": "En la Asamblea Legislativa nadie se hace responsable de que la tarea para designar al fiscal general del Estado esté paralizada. Surgen acusaciones y apuestan por sesiones maratónicas en la  semana pr…",
-      "link": "https://eldeber.com.bo/pais/legislativo-debatira-eleccion-fiscal-general-tres-propuestas_1796902138",
-      "date": "2026-12-10T11:28:58Z"
+      "title": "El presidente Paz se conmueve y agradece la aprobación del proyecto de ley de inversiones",
+      "desc": "El presidente del Estado calificó el 2026 como un año muy difícil para el país y que la aprobación de esta y otras normativas representan una esperanza para el próximo año",
+      "link": "https://eldeber.com.bo/pais/presidente-paz-conmueve-agradece-aprobacion-proyecto-ley-inversiones_1796951733",
+      "date": "2026-12-11T01:15:33Z"
     },
     {
       "source": "La Razón",
-      "title": "Las concesiones que aún nadie analizó",
-      "desc": "Ferroviaria Oriental mueve dos de cada tres toneladas de carga ferroviaria del país. La Hoja de Ruta le dedica una tabla titulada “Resultados e inversiones” que no consigna cuánto se invirtió. La memo…",
-      "link": "https://larazon.bo/voces/2026/12/10/las-concesiones-que-aun-nadie-analizo/",
-      "date": "2026-12-10T04:28:02Z"
+      "title": "‘El próximo año comienza la cosecha’: Paz agradece la aprobación de la Ley de Inversiones",
+      "desc": "El Presidente destacó el respaldo del Legislativo a la norma y afirmó que el país ingresará en una etapa de recuperación, crecimiento y generación de empleo.\nThe post ‘El próximo año comienza la cosec…",
+      "link": "https://larazon.bo/nacional/2026/12/10/el-proximo-ano-comienza-la-cosecha-paz-agradece-la-aprobacion-de-la-ley-de-inversiones/",
+      "date": "2026-12-11T01:11:32Z"
     },
     {
       "source": "La Razón",
-      "title": "La impunidad corrompe",
-      "desc": "Entre 2006 y 2025, el gasto público en Bolivia superó los dos billones de bolivianos, equivalentes a unos 300 mil millones de dólares al tipo de cambio oficial de Bs 6,96. Sólo por concepto de exporta…",
-      "link": "https://larazon.bo/opinion/columnistas/2026/12/10/la-impunidad-corrompe/",
-      "date": "2026-12-10T04:24:36Z"
+      "title": "Marinkovic propondrá en Senado eliminar el impuesto a las fortunas",
+      "desc": "El senador anunció que planteará cambios a la Ley de Inversiones y cuestionó que se mantenga el tributo, al considerar que desincentiva la llegada de capitales.\nThe post Marinkovic propondrá en Senado…",
+      "link": "https://larazon.bo/economia-y-empresa/2026/12/10/marinkovic-propondra-en-senado-eliminar-el-impuesto-a-las-fortunas/",
+      "date": "2026-12-11T01:04:04Z"
+    },
+    {
+      "source": "El Deber",
+      "title": "Suben a 20 los muertos en un bombardeo del Ejército a disidentes de las FARC en Colombia",
+      "desc": "El presidente colombiano, Abelardo de la Espriella, aseguró que la operación contra el grupo Julio César Vargas Torres del Estado Mayor de Bloques y Frentes (EMBF), la disidencia de las FARC liderada …",
+      "link": "https://eldeber.com.bo/mundo/suben-20-muertos-bombardeo-ejercito-disidentes-farc-colombia_1796950906",
+      "date": "2026-12-11T01:01:46Z"
     },
     {
       "source": "La Razón",
-      "title": "¿Educar o instruir?",
-      "desc": "En un mensaje gubernamental difundido en medios de comunicación se puede escuchar a 2 mamás mencionar lo mal que está la educación en nuestro país aludiendo los resultados de la investigación de la UN…",
-      "link": "https://larazon.bo/opinion/columnistas/2026/12/10/educar-o-instruir/",
-      "date": "2026-12-10T04:11:08Z"
+      "title": "La Ley de Inversiones avanza al Senado tras el aval de Diputados",
+      "desc": "Durante la sesión, el ministro de Economía, Christian Morales, expuso ante el pleno los alcances de la propuesta.\nThe post La Ley de Inversiones avanza al Senado tras el aval de Diputados appeared fir…",
+      "link": "https://larazon.bo/economia-y-empresa/2026/12/10/diputados-aprueba-ley-de-inversiones-en-sus-dos-votaciones-y-la-envia-al-senado/",
+      "date": "2026-12-11T00:18:42Z"
     },
     {
       "source": "Google — BCB reservas",
@@ -175,6 +182,13 @@
       "desc": "El BCB reporta más de $us 1000 millones en reservas y espera el segundo desembolso del FMI&nbsp;&nbsp;Los Tiempos",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVldCdXRXNWFJNHk2X0N5M0hETzJBcjVkanFKNjlvWXlobUdZTFo2akRkaFlVMmFELTUxTElSRHFsV0FLMU9FTVlORGJaXzZHVFZsUi1pWmVkYkgzdW5FVDZid3ZqNnRlS19BMVA1S08zUlNFUDRVQ2dLT2RzV1RuTEkzSUViQTZ2cE8zbXhYMFByNFJqN0VxeUhOdHlwWElQUkZJWDhCUV9QRmdoaklfOFAzNmE2LW5yUHBWZ3JWd1N4VElRYnc?oc=5",
       "date": "2026-12-10T00:03:47Z"
+    },
+    {
+      "source": "Google — Dólar Bolivia",
+      "title": "Banco Central de Bolivia vende $us 35 millones a bancos a un tipo de cambio inferior al de la cotización diaria - ANF Agencia de Noticias Fides Bolivia",
+      "desc": "Banco Central de Bolivia vende $us 35 millones a bancos a un tipo de cambio inferior al de la cotización diaria&nbsp;&nbsp;ANF Agencia de Noticias Fides Bolivia",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQ2JTRVUzMjh5MDQ5UEpCakdyX2QzYTZseTREQUZCRW1kdEM0LUFENUtjRGZJTmo2YjVWOGt4eGFha19Hekc5dWc3RHdHZWQ3TmZoMUtMbGI2VmFTQUN2MkZZTFJleEtyWkNFWmtwM2ttZVJVaG9GR2JkeENkdGxGbXFnWHl6Y2d2Z1Y2TkNqTUJnMDdGSGhHNzBOR0hfejh4d2NNb21GUjB5c2lHNC1XaTJ0NGctVTJwYUxrUktad0FUUUV5eUxCRDhvRVZDdURnY3hHTS1VOXZ6X1ZiT2RrcjFQRQ?oc=5",
+      "date": "2026-12-09T20:04:00Z"
     },
     {
       "source": "Google — BCB reservas",
@@ -189,20 +203,6 @@
       "desc": "El BCB reporta que las reservas tienen más $us 1.000 millones en divisas y ratifica el dólar flexible&nbsp;&nbsp;El Deber",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPb0VBZjBqVEJWQjRFOWhhSDdhNEc2OUdnS3JCZ2Zpc2paOGVxOXlsbDVtM3d4Q3hZSjFVMTRhRk9SdTdoelVrR2xJeTAtZERHcHg0YUxHZGktVHBQX3lEdkhpWHNHcDlXcHNBYmpPZGl3ZTFZTE9saHBvNW10V1ZodHFXLVM3VlVaUlZoLUVSZ2tKWGFZeTUwS0xOLVVkMlJZSVlvY0w0anVSS1hUclI3UlNaZmJnY3pHM2xjdg?oc=5",
       "date": "2026-12-09T15:56:15Z"
-    },
-    {
-      "source": "El Deber",
-      "title": "TC Brokers celebra 10 años y proyecta una nueva etapa de crecimiento y transformación en el mercado asegurador",
-      "desc": "La empresa, integrante del Grupo Saavedra, conmemora una década de trayectoria fortaleciendo su propuesta de valor, ampliando sus soluciones de seguros y apostando por una atención cada vez más especi…",
-      "link": "https://eldeber.com.bo/te-puede-interesar/tc-brokers-celebra-10-anos-proyecta-nueva-etapa-crecimiento-transformacion-mercado-asegurador_1796831543",
-      "date": "2026-12-09T15:52:23Z"
-    },
-    {
-      "source": "Google — Dólar Bolivia",
-      "title": "Banco Central de Bolivia vende $us 35 millones a bancos a un tipo de cambio inferior al de la cotización diaria - ANF Agencia de Noticias Fides Bolivia",
-      "desc": "Banco Central de Bolivia vende $us 35 millones a bancos a un tipo de cambio inferior al de la cotización diaria&nbsp;&nbsp;ANF Agencia de Noticias Fides Bolivia",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQ2JTRVUzMjh5MDQ5UEpCakdyX2QzYTZseTREQUZCRW1kdEM0LUFENUtjRGZJTmo2YjVWOGt4eGFha19Hekc5dWc3RHdHZWQ3TmZoMUtMbGI2VmFTQUN2MkZZTFJleEtyWkNFWmtwM2ttZVJVaG9GR2JkeENkdGxGbXFnWHl6Y2d2Z1Y2TkNqTUJnMDdGSGhHNzBOR0hfejh4d2NNb21GUjB5c2lHNC1XaTJ0NGctVTJwYUxrUktad0FUUUV5eUxCRDhvRVZDdURnY3hHTS1VOXZ6X1ZiT2RrcjFQRQ?oc=5",
-      "date": "2026-12-07T21:03:09Z"
     },
     {
       "source": "Google — Dólar Bolivia",
@@ -227,10 +227,24 @@
     },
     {
       "source": "Google — FMI Bolivia",
+      "title": "Bolivia espera un segundo desembolso del FMI tras superar la primera evaluación - Bolivia.com",
+      "desc": "Bolivia espera un segundo desembolso del FMI tras superar la primera evaluación&nbsp;&nbsp;Bolivia.com",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONS1GcTc4NkdTd2FXMHNLcTNxYVdBcGVFaWJpa3NYZjFHNmhjTkJDM05ZdzZKWUVwZGhBNXNZU0tkY1VJSGJDQVBOY3h2Z1I3Tkc4NXdLUEtESU5mREN1V2RnN0lUODc1ZlRuOVY4bWVSUlhDa29WRUlYVnUwVlM4cEl5a0YtNmdRdC0zN1dHLWtVNDNpUnFpajUtZ0dzY2Q3dUx3WnJPZkl2S0gtUGtabGJYcGgxRU02WHNCUWFUX1o?oc=5",
+      "date": "2026-11-27T18:02:38Z"
+    },
+    {
+      "source": "Google — FMI Bolivia",
       "title": "Bolivia accedió a un segundo desembolso del FMI por USD 212 millones y buscará impulsar la reactivación productiva - Infobae",
       "desc": "Bolivia accedió a un segundo desembolso del FMI por USD 212 millones y buscará impulsar la reactivación productiva&nbsp;&nbsp;Infobae",
       "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPUS1BdExqb3Y1QlZuZE8yejdZTEJUMFUyazg3RFA5ZTNHZGtGdmg1QTBJcWotWG9rNlpScDZTSHE3c2hRYU5BakphMnBsRGo4d1pTaGs4djhLNEowdmJtWmRLaUZaTFc4NXdTcllxTWF4cXAyMTZNcUE2M2lTTTRUQ2JRN05iemV5UjZubWhvSkljR2tYcmZsUnVEYkROUGxJaG1hZEtTVmIxWC1JbnBQQ2I1WUdFbWZTYUxjY2RRYm41YUszNzVnemZlYWtXdm11Uzh1TENmWjVOZWxkNGtPMndINVpIRmQtUVVtSlJ6T1lUNi13VE14eF9jaEN5Ylk1MVl30gGeAkFVX3lxTE1WRkt1RnktTzBlRWNCT2IydUU5UWNOZHd5eC1qZDhZYUtkSVA0cGdncGRLeFF0Mzg1NlVyMGhRdnlNSXpSODJiQ0RaaHNCbzZ0aVZ3bHUzY2tWc2ZscldDQWJMU1dWMkNyZ3UyWVZqNEdSNHQ5bmxYczR1VzFISUE0RFpiZE5abHJBOFpwbUhjcUN0NjB5UHRtdDd0M1h3WUFfRmN5Tl9jZmNReHkxbzJQZkotUFh3bWt6MHBnbnlyS2hPd1FhOWFDYWV3bWtYTC0zYUJ1aHZaV19KYnFuRGtYM1ZvejZFTlpZZmRYa256Nmp2aHBxVlpSZkVhYUhaSXJlOXRnNGlYNm1idVJFV2pqMVhPWFF4YWItUDgyMUE?oc=5",
       "date": "2026-11-26T08:00:00Z"
+    },
+    {
+      "source": "Google — FMI Bolivia",
+      "title": "Bolivia recibirá segundo desembolso del FMI de $us 211 millones - La Patria Bolivia",
+      "desc": "Bolivia recibirá segundo desembolso del FMI de $us 211 millones&nbsp;&nbsp;La Patria Bolivia",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOamZhVTJodC04RVhCMW5wRjNiNTBheEJuV3NZbWMtQVdaZFZXSWw3b3dSd0loN3F2TlV0aUVvMUZMdDl6TUdfaHNpLUhJS2lDT1RuU2owSHVweEM3SHRCRmswLVE3dG4yOHowZnNpMGNpVi1xd0Zva05HR3ZNX3htTUxpSU9kTUlWbzV2ZWxlak1KelU2NDZVTWJMMA?oc=5",
+      "date": "2026-11-25T08:00:00Z"
     },
     {
       "source": "Google — FMI Bolivia",
@@ -240,17 +254,10 @@
       "date": "2026-11-24T16:52:10Z"
     },
     {
-      "source": "Google — Dólar Bolivia",
-      "title": "Moneda boliviana es la más depreciada del mundo frente al dólar en 2026 y estas son las razones - Bloomberg Línea",
-      "desc": "Moneda boliviana es la más depreciada del mundo frente al dólar en 2026 y estas son las razones&nbsp;&nbsp;Bloomberg Línea",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWVRqd09tRl9mMUhQemhtSHoybkNzbGRUYm85SHRHamZqNlJmZWYzbFdGTVJjeXVtYXhEU1ZzNmdGRWZOWlRIUi10aVhCUG10Y3ZRQUo5a0Y2UVRRTTd5WTZkcDY3VmFqdUhmM01seDdDLVV3bU9Qa2ZzeXZERm01Tl9jMXJidzRmMjdJYV9fSV9BVjY2cTJtcGVlMGhKdzMxc3hqX19sQ0RaNXFIMTVyMzlKSmxYTTREVUpPMDhDNlBGVHg5Y0tqN3NQZk5vMGR3UXfSAeYBQVVfeXFMTzdyR2JMSWN5UGN3QmgzdEotcDRCMDdMV1hMd2R0UTV2bmZmVDQ0QTJfNVhfMlhvV3IyQUx1ek5lSi16WDVldXNHWlBBWl93cnE3RUNXb2ViMkQ0QURuc01WZXJwZjNWamFMUndjdGE4d2NDZzk1UkpSbVNueGs1MDBDR3BNU29WMkQtWmV2cWdiSF9rdExxZkVpWDFuZTBSZ00zT3BSU1lXckVwWHB2bTZIRnF0ZW9fYlZLLUdMcHQwV2Z1TXRvOXNkYVlWYjJZTW5zQkt4SExMM1Vqd2xnYlB0V2l3OEE?oc=5",
-      "date": "2026-11-24T08:00:00Z"
-    },
-    {
       "source": "Google — BCB reservas",
-      "title": "Banco Central de Bolivia proyecta triplicar en 2027 reservas internacionales en divisas - El Potosí",
-      "desc": "Banco Central de Bolivia proyecta triplicar en 2027 reservas internacionales en divisas&nbsp;&nbsp;El Potosí",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOekNoWUFjejBLMjYtMl9KREpEell0RXBpOVFtLVVUTHZnQWhZTDRFdjZ3bkpZamQ5ZWVSZ3BtZ3A4dmczN1VfTnFzVlUwSVJHejR6cDVrSUYxY1VwVFA2TE9CUkdPSE14RVVsQnlIMXU0amVwcGI4bWtGNGhJSnU0Nkc0OUJjd0ZjYlVwSmRWMTZRM3ZINnV5MEh3U09GOFRkeEZ4NEpNLTdJS0diWkl4NDl2T250ZU1NaEdqSURzcjRwYUJqS3owakRRUQ?oc=5",
+      "title": "Banco Central de Bolivia proyecta triplicar en 2027 reservas internacionales en divisas - Correo del Sur",
+      "desc": "Banco Central de Bolivia proyecta triplicar en 2027 reservas internacionales en divisas&nbsp;&nbsp;Correo del Sur",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSkNFMmI3VGxWdE9BTHYxbV9BcTQ0SDktWDdmUi03QllhVlMxWm5xdVowQm44WjF3S1JNWnh2X3ktWGFGQTBtZGdvRzdpaW4wTGI3NDJ0LVM0dDdHWnNNM1JTTGVUY3VzR0pubXdkRzVWS3h1Y1dERC0wOUxsQU00RGRUWlZCNnppY0Fqc3c2a2hHeDZDOUFLM19iSi1oM1pRa1FyeHpmeWhEUW1aaWJvU1poSVRiakQwaW5XM1VsaW5SbDgxVnZNbUpOdWJ5U21k?oc=5",
       "date": "2026-11-24T08:00:00Z"
     },
     {
@@ -268,25 +275,18 @@
       "date": "2026-11-20T08:00:00Z"
     },
     {
-      "source": "Google — USDT Bolivia",
-      "title": "Tether respalda a Peso para impulsar pagos minoristas con USDT en Bolivia - Bitcoin News",
-      "desc": "Tether respalda a Peso para impulsar pagos minoristas con USDT en Bolivia&nbsp;&nbsp;Bitcoin News",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPU2tKd3VmTXVHNHdtcFRjaFh6Tk9IT0ktM3dtckh0VDBxSkl0ZVNWRFNLS1MzR3F4WWdCWXFaVlJ0cnVFZU1rREFZMzBGR2lsYVpOQmI3OFRINnNjNllVMUo3MHdJclFPSzRSNWQ4dVZmZXlpWTViNWVEUTBqZDhCZWdXMkFDRm5qbURhOWlHTXlIUm1udGF0ODBuVlFSQUttWUNmOVI3ZTg4Ujd4N1NqeUtGY2E?oc=5",
-      "date": "2026-10-22T07:00:00Z"
-    },
-    {
-      "source": "Google — INE inflación",
-      "title": "EL ÍNDICE DE PRECIOS AL CONSUMIDOR EN BOLIVIA PRESENTÓ UNA VARIACIÓN POSITIVA DE 0,85% EN SEPTIEMBRE DE 2026 - Ine.gob.bo",
-      "desc": "EL ÍNDICE DE PRECIOS AL CONSUMIDOR EN BOLIVIA PRESENTÓ UNA VARIACIÓN POSITIVA DE 0,85% EN SEPTIEMBRE DE 2026&nbsp;&nbsp;Ine.gob.bo",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNeTIxSWFjLUx4NGJxREZGZFhBUG5vZjZQc1p2SUFWOEFydlQyb3lvU3lrNHZkVDNXaXVqX25Wa3daYkVzOWMwRG9UYVZEbHBVb2hJcHRObXB2WHlHWHFuVWN6ZmJ2NndRTzZ5V0lwZ0JUNndMV2oweDZQWTV0U3hPNHhJc0l4SzdEMVdJT0ZQcXBqa0IxQkUzaDB1OVJ6RDRDOHdlUjJOdDFVaXhLVHJKaUY2eVdDZFYwYkFNMWhwdjJRbkhWcm83NFBDb1EyU0pmMG9OMG4zMA?oc=5",
-      "date": "2026-10-05T07:00:00Z"
+      "source": "Google — Economía Bolivia",
+      "title": "TeCNIa 2026 “Economía Circular” impulsó nuevas oportunidades para la transformación industrial en Bolivia - Economy Bolivia",
+      "desc": "TeCNIa 2026 “Economía Circular” impulsó nuevas oportunidades para la transformación industrial en Bolivia&nbsp;&nbsp;Economy Bolivia",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNDF6bE5BcUM5N21ZMUFkVlBIVGo5LWFiSkJ6NlZLLU5wdE1yWHhWcXk2a1ZGX0dEbzJkN25XTmdUZWdVak4ydURHRmdTbmFtUXRYV3RUODVnNzE1cU1uZFBVM3NMb3B6N29MMldQaVN5TzE5cnJMNWFPc3VXSlBYRmhzbXU3aUppUHNVNXoyNWpSdUhMaWZiNjVYS254THlWdXlITDFiNHRtZ2hXWnhOWjZJallFSF8yOXJRci05eDRJdjM4Wk1SdUNDSmswbnoy?oc=5",
+      "date": "2026-10-29T07:00:00Z"
     }
   ],
   "prediction": {
-    "buyTomorrow": 11.91,
-    "sellTomorrow": 11.95,
-    "changeBuy": -0.02,
-    "changeSell": -0.02,
+    "buyTomorrow": 11.87,
+    "sellTomorrow": 11.91,
+    "changeBuy": -0.05,
+    "changeSell": -0.06,
     "trend": "baja",
     "confidence": "alta",
     "basedOnDays": 7
@@ -4455,6 +4455,11 @@
     {
       "date": "2026-12-10",
       "buy": 11.93,
+      "sell": 11.97
+    },
+    {
+      "date": "2026-12-11",
+      "buy": 11.92,
       "sell": 11.97
     }
   ]
