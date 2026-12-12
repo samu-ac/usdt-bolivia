@@ -1,57 +1,57 @@
 {
-  "lastUpdated": "2026-12-11T13:54:41Z",
-  "displayDate": "viernes 11 de diciembre, 2026",
+  "lastUpdated": "2026-12-12T04:47:17Z",
+  "displayDate": "sabado 12 de diciembre, 2026",
   "binance": {
-    "buy": 11.93,
-    "sell": 11.98,
+    "buy": 11.94,
+    "sell": 12.0,
     "available": true,
     "source": "binance_p2p"
   },
   "eldorado": {
     "buy": 12.01,
-    "sell": 11.9,
+    "sell": 11.92,
     "available": true,
     "source": "api_dbb_eldorado"
   },
   "takenos": {
-    "buy": 12.22,
-    "sell": 11.81,
+    "buy": 12.23,
+    "sell": 11.83,
     "available": true,
     "source": "api_dbb_takenos"
   },
   "wallbit": {
-    "buy": 12.13,
-    "sell": 11.78,
+    "buy": 12.15,
+    "sell": 11.8,
     "available": true,
     "source": "api_dbb_wallbit"
   },
   "airtm": {
-    "buy": 12.21,
+    "buy": 12.22,
     "sell": 11.64,
     "available": true,
     "source": "api_dbb_airtm"
   },
   "bybit": {
-    "buy": 11.98,
+    "buy": 11.97,
     "sell": 11.94,
     "available": true,
     "source": "api_dbb_bybit"
   },
   "saldoar": {
-    "buy": 12.09,
-    "sell": 11.86,
+    "buy": 12.08,
+    "sell": 11.8,
     "available": true,
     "source": "api_dbb_saldoar"
   },
   "bcb": {
-    "officialBuy": 12.0,
-    "officialSell": 12.0,
-    "referentialBuy": 11.93,
-    "referentialSell": 11.98,
+    "officialBuy": 11.91,
+    "officialSell": 11.91,
+    "referentialBuy": 11.94,
+    "referentialSell": 12.0,
     "vrdBuy": 9.79,
     "vrdSell": 10.0,
     "source": "api_dbb_officialRate",
-    "fetchedAt": "2026-12-11T13:54:35Z"
+    "fetchedAt": "2026-12-12T04:47:12Z"
   },
   "banks": [
     {
@@ -61,13 +61,13 @@
     },
     {
       "name": "BCP",
-      "buy": 11.5,
-      "sell": 12.3
+      "buy": 11.41,
+      "sell": 12.21
     },
     {
       "name": "Banco Bisa",
-      "buy": 11.3,
-      "sell": 12.13
+      "buy": 11.21,
+      "sell": 12.04
     },
     {
       "name": "BNB",
@@ -76,18 +76,18 @@
     },
     {
       "name": "Banco Unión",
-      "buy": 11.05,
-      "sell": 12.35
+      "buy": 11.0,
+      "sell": 12.3
     },
     {
       "name": "Banco FIE",
-      "buy": 11.0,
-      "sell": 12.35
+      "buy": 10.91,
+      "sell": 12.26
     },
     {
       "name": "Banco Económico",
-      "buy": 11.0,
-      "sell": 12.3
+      "buy": 10.91,
+      "sell": 12.21
     },
     {
       "name": "Mercantil Santa Cruz",
@@ -96,57 +96,78 @@
     },
     {
       "name": "BancoSol",
-      "buy": 10.85,
-      "sell": 12.3
+      "buy": 10.8,
+      "sell": 12.25
     },
     {
       "name": "Banco Ganadero",
       "buy": null,
-      "sell": 12.3
+      "sell": 12.21
     }
   ],
   "news": [
     {
+      "source": "El Deber",
+      "title": "Oriente baja el telón de la temporada con victoria y boleto a la Sudamericana",
+      "desc": "El refinero derrotó por 2-1 a Real Oruro en la última jornada del torneo Todos contra Todos y finalizó en el quinto lugar con 46 puntos, cerrando un año positivo en lo deportivo, pero marcado por los …",
+      "link": "https://eldeber.com.bo/deportes/oriente-baja-telon-temporada-victoria-boleto-sudamericana_1797042758",
+      "date": "2026-12-12T02:52:40Z"
+    },
+    {
+      "source": "El Deber",
+      "title": "Consejo de Fiscalización pide a la FBF resguardar los recursos de Oriente",
+      "desc": "Eduardo Moreno, integrante del Consejo de Fiscalización de Oriente Petrolero, explicó los motivos por los que solicitaron a la FBF retener los recursos económicos del club y anunció que buscarán revoc…",
+      "link": "https://eldeber.com.bo/deportes/consejo-fiscalizacion-pide-fbf-resguardar-recursos-oriente_1797041248",
+      "date": "2026-12-12T02:07:28Z"
+    },
+    {
       "source": "La Razón",
-      "title": "Asamblea instala sesión para conformar comisión mixta que elegirá al fiscal general",
-      "desc": "El pleno legislativo inició el tratamiento de la conformación de la Comisión Mixta de Justicia, encargada de llevar adelante la preselección de postulantes.\nThe post Asamblea instala sesión para confo…",
-      "link": "https://larazon.bo/nacional/2026/12/11/asamblea-instala-sesion-para-conformar-comision-mixta-que-elegira-al-fiscal-general/",
-      "date": "2026-12-11T13:42:52Z"
+      "title": "Senado aprueba ley corta del Fiscal General y la remite a Diputados",
+      "desc": "La iniciativa legislativa apunta a encaminar la elección de una autoridad titular y poner fin al interinato en la Fiscalía General del Estado.\nThe post Senado aprueba ley corta del Fiscal General y la…",
+      "link": "https://larazon.bo/nacional/2026/12/11/senado-aprueba-ley-corta-del-fiscal-general-del-estado-y-ahora-pasa-a-diputados/",
+      "date": "2026-12-12T01:48:35Z"
+    },
+    {
+      "source": "La Razón",
+      "title": "Mallón plantea elegir al Fiscal General en 30 días y cuestiona demora",
+      "desc": "El vocero presidencial, José Luis Gálvez, afirmó que no está prevista una nueva declaratoria inmediata.\nThe post Mallón plantea elegir al Fiscal General en 30 días y cuestiona demora appeared first on…",
+      "link": "https://larazon.bo/nacional/2026/12/11/mallon-plantea-elegir-al-fiscal-general-en-30-dias-y-cuestiona-demora/",
+      "date": "2026-12-12T01:24:09Z"
+    },
+    {
+      "source": "La Razón",
+      "title": "“Caminando por la Vida” alcanzó un nuevo récord histórico de recaudación, más de dos millones cuatrocientos mil bolivianos para la atención de niñas y niños con cáncer",
+      "desc": "En 2026, la campaña logró superar la meta de recaudación de los últimos años alcanzando un monto de Bs. 2,416,156 que será destinado en su totalidad a coadyuvar el tratamiento médico de niñas y niños …",
+      "link": "https://larazon.bo/espacio-empresarial/2026/12/11/caminando-por-la-vida-alcanzo-un-nuevo-record-historico-de-recaudacion-mas-de-dos-millones-cuatrocientos-mil-bolivianos-para-la-atencion-de-ninas-y-ninos-con-cancer/",
+      "date": "2026-12-12T01:22:17Z"
     },
     {
       "source": "El Deber",
-      "title": "Florentín eliminó su posteo de despedida y abre interrogantes en Oriente",
-      "desc": "El entrenador paraguayo había anunciado el jueves su salida del conjunto refinero, pero este viernes por la mañana borró el mensaje de sus redes sociales. El movimiento genera incertidumbre sobre su f…",
-      "link": "https://eldeber.com.bo/deportes/florentin-elimino-posteo-despedida-abre-interrogantes-oriente_1796996516",
-      "date": "2026-12-11T13:41:56Z"
+      "title": "Detectan explotación ilegal y avasallamiento en dos áreas mineras de Tupiza",
+      "desc": "La actividad, presuntamente dedicada a la extracción de zinc, se desarrollaba en dos áreas mineras con derechos otorgados y titulares registrados, de acuerdo con un reporte de la AJAM",
+      "link": "https://eldeber.com.bo/economia/detectan-explotacion-ilegal-avasallamiento-dos-areas-mineras-tupiza_1797038356",
+      "date": "2026-12-12T01:19:16Z"
     },
     {
       "source": "El Deber",
-      "title": "Guabirá, que agarró “premio consuelo”, cierra el año ante el Tigre en La Paz",
-      "desc": "El equipo azucarero aseguró su clasificación a la Copa Sudamericana 2027, aunque el presidente Rafael Paz considera que el objetivo quedó corto en relación con la inversión realizada. Los dirigidos po…",
-      "link": "https://eldeber.com.bo/deportes/guabira-agarro-premio-consuelo-cierra-ano-tigre-paz_1796994548",
-      "date": "2026-12-11T13:09:08Z"
+      "title": "Senado aprueba en grande y en detalle el proceso de selección del nuevo Fiscal General del Estado",
+      "desc": "Cerca de las 22:00 la Cámara de Senadores aprobó en detalle la normativa que viabilizará la selección del nuevo Fiscal General del Estado. Se debe aclarar que el documento será remitido a los diputado…",
+      "link": "https://eldeber.com.bo/pais/senado-aprueba-grande-detalle-proceso-seleccion-nuevo-fiscal-general-estado_1797038133",
+      "date": "2026-12-12T01:15:33Z"
     },
     {
       "source": "El Deber",
-      "title": "Blooming le dice adiós a una temporada para el olvido visitando a Aurora",
-      "desc": "La academia cruceña afrontará este viernes su último partido del torneo todos contra todos en Cochabamba. Sin clasificación internacional, con deudas ante la FIFA y una renovación que alcanzaría al 80…",
-      "link": "https://eldeber.com.bo/deportes/blooming-le-dice-adios-temporada-olvido-visitando-aurora_1796994227",
-      "date": "2026-12-11T13:03:47Z"
+      "title": "Bloqueos: ANH instruye a YPFB tomar medidas urgentes para evitar el desabastecimiento de combustible en Beni y Santa Cruz",
+      "desc": "La instructiva fue derivada a la estatal petrolera ante la amenaza de un posible desabastecimiento en ambos departamentos a causa de los bloqueos",
+      "link": "https://eldeber.com.bo/economia/bloqueos-anh-instruye-ypfb-tomar-medidas-urgentes-evitar-desabastecimiento-combustible-beni-santa-cruz_1797036820",
+      "date": "2026-12-12T00:53:40Z"
     },
     {
-      "source": "El Deber",
-      "title": "Crece la presión por el diésel: Santa Cruz concentra seis puntos de bloqueo en sus carreteras",
-      "desc": "El nuevo punto de protesta en El Puente complica la circulación hacia Beni, mientras Yapacaní mantiene interrumpido el tránsito hacia Cochabamba. El Gobierno no descarta solicitar otro periodo de esta…",
-      "link": "https://eldeber.com.bo/santa-cruz/crece-presion-diesel-santa-cruz-concentra-seis-puntos-bloqueo-carreteras_1796992322",
-      "date": "2026-12-11T12:32:02Z"
-    },
-    {
-      "source": "El Deber",
-      "title": "Caso AISEM: Fiscalía cita a Daniela Quiroga y la exdirectora decide guardar silencio",
-      "desc": "La exdirectora afirmó que dejará de pronunciarse públicamente sobre el tema para proteger su integridad y recuperar su tranquilidad.",
-      "link": "https://eldeber.com.bo/pais/caso-aisem-fiscalia-cita-daniela-quiroga-exdirectora-decide-guardar-silencio_1796991701",
-      "date": "2026-12-11T12:21:41Z"
+      "source": "La Razón",
+      "title": "Revilla insta a la Asamblea a elegir al Fiscal General y cerrar el interinato",
+      "desc": "El gobernador de La Paz considera urgente designar a una autoridad titular del Ministerio Público y espera que el Legislativo avance con el proceso en las próximas semanas.\nThe post Revilla insta a la…",
+      "link": "https://larazon.bo/nacional/2026/12/11/revilla-insta-a-la-asamblea-a-elegir-al-fiscal-general-y-cerrar-el-interinato/",
+      "date": "2026-12-11T23:29:26Z"
     },
     {
       "source": "Google — BCB reservas",
@@ -192,6 +213,13 @@
     },
     {
       "source": "Google — FMI Bolivia",
+      "title": "Bolivia y FMI analizan políticas para segundo desembolso - La Patria Bolivia",
+      "desc": "Bolivia y FMI analizan políticas para segundo desembolso&nbsp;&nbsp;La Patria Bolivia",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMlRxZHhzbVBLdEZ0V1dwZE85M0t2MEtQQnhibXZsZkVwNGU2VXVLeUlKdHZ4WHNrNGFQTkFwSXBvVTFPdGhGZ1NmSE9BYjJRUXNRQVVWOUlFY1JuSzZhRl9aMjhNRkJZV0FtQTlHM09MREFJdUI1d2EwOUJ6RkJiakU5b1pnV2ItSlFGYThrUnBhSl81cGtpOWxTbw?oc=5",
+      "date": "2026-11-26T16:26:29Z"
+    },
+    {
+      "source": "Google — FMI Bolivia",
       "title": "Bolivia accedió a un segundo desembolso del FMI por USD 212 millones y buscará impulsar la reactivación productiva - Infobae",
       "desc": "Bolivia accedió a un segundo desembolso del FMI por USD 212 millones y buscará impulsar la reactivación productiva&nbsp;&nbsp;Infobae",
       "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPUS1BdExqb3Y1QlZuZE8yejdZTEJUMFUyazg3RFA5ZTNHZGtGdmg1QTBJcWotWG9rNlpScDZTSHE3c2hRYU5BakphMnBsRGo4d1pTaGs4djhLNEowdmJtWmRLaUZaTFc4NXdTcllxTWF4cXAyMTZNcUE2M2lTTTRUQ2JRN05iemV5UjZubWhvSkljR2tYcmZsUnVEYkROUGxJaG1hZEtTVmIxWC1JbnBQQ2I1WUdFbWZTYUxjY2RRYm41YUszNzVnemZlYWtXdm11Uzh1TENmWjVOZWxkNGtPMndINVpIRmQtUVVtSlJ6T1lUNi13VE14eF9jaEN5Ylk1MVl30gGeAkFVX3lxTE1WRkt1RnktTzBlRWNCT2IydUU5UWNOZHd5eC1qZDhZYUtkSVA0cGdncGRLeFF0Mzg1NlVyMGhRdnlNSXpSODJiQ0RaaHNCbzZ0aVZ3bHUzY2tWc2ZscldDQWJMU1dWMkNyZ3UyWVZqNEdSNHQ5bmxYczR1VzFISUE0RFpiZE5abHJBOFpwbUhjcUN0NjB5UHRtdDd0M1h3WUFfRmN5Tl9jZmNReHkxbzJQZkotUFh3bWt6MHBnbnlyS2hPd1FhOWFDYWV3bWtYTC0zYUJ1aHZaV19KYnFuRGtYM1ZvejZFTlpZZmRYa256Nmp2aHBxVlpSZkVhYUhaSXJlOXRnNGlYNm1idVJFV2pqMVhPWFF4YWItUDgyMUE?oc=5",
@@ -203,13 +231,6 @@
       "desc": "Bolivia accederá al segundo desembolso de $us 212 millones del FMI tras superar primera revisión&nbsp;&nbsp;Opinión Bolivia",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcmNVdkhVT1V2c3h6SEltMjJCUVM5Tk9zeXV0Nno4YWhaLXNhc1ZvQ01nNGJ6MjBCZmZZSXVoOWhvVVBoQmRFYnNObjJmeWtHX3liU1BFcVhJNFN3bmVSajhqbU50SWdNTEdWYk91VTNQYzFiOGtBS2hzR0hwR0hMcjluaGMxY19pT2lhbml6cHY5Zy1YQ2F2dGZ6aFhVemd0OFI4VE9LNWR4QTA4M204V2k1a1lVd0kyeTZOYkxVQkpuM0pIQnpKaWNPM3JnZGd0MEhNTNIB2gFBVV95cUxQSUNsMjdrS3ozWGhZY2RDeVNveTU0UGdRTy1BWVlsMFFRdHFwYktvTUVXYzcwNUJZNEFId3lTanAzbm12Y1h4Y0lmQjZwT3k3UnVXVldfY3F4azlwYzM4a2h0Nk1WSlA4Sy1mVF9RSmVWU0o5SEQtazdycW83elFFTGYtVGdyLWdKdW9VV3d0X3owVUlXeHJvbkRZNkVKVHk4VVJJRjJFbFRRVXFsTTBpS2llMXl2MGhvTXAwMGFKX29JWDFfZDFrVlZxejZUWjlqbjNqR0U2cV9DZw?oc=5",
       "date": "2026-11-26T08:00:00Z"
-    },
-    {
-      "source": "Google — FMI Bolivia",
-      "title": "Bolivia recibirá segundo desembolso del FMI de $us 211 millones - La Patria Bolivia",
-      "desc": "Bolivia recibirá segundo desembolso del FMI de $us 211 millones&nbsp;&nbsp;La Patria Bolivia",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOamZhVTJodC04RVhCMW5wRjNiNTBheEJuV3NZbWMtQVdaZFZXSWw3b3dSd0loN3F2TlV0aUVvMUZMdDl6TUdfaHNpLUhJS2lDT1RuU2owSHVweEM3SHRCRmswLVE3dG4yOHowZnNpMGNpVi1xd0Zva05HR3ZNX3htTUxpSU9kTUlWbzV2ZWxlak1KelU2NDZVTWJMMA?oc=5",
-      "date": "2026-11-25T08:00:00Z"
     },
     {
       "source": "Google — BCB reservas",
@@ -247,13 +268,6 @@
       "date": "2026-11-20T08:00:00Z"
     },
     {
-      "source": "Google — Economía Bolivia",
-      "title": "TeCNIa 2026 “Economía Circular” impulsó nuevas oportunidades para la transformación industrial en Bolivia - Economy Bolivia",
-      "desc": "TeCNIa 2026 “Economía Circular” impulsó nuevas oportunidades para la transformación industrial en Bolivia&nbsp;&nbsp;Economy Bolivia",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNDF6bE5BcUM5N21ZMUFkVlBIVGo5LWFiSkJ6NlZLLU5wdE1yWHhWcXk2a1ZGX0dEbzJkN25XTmdUZWdVak4ydURHRmdTbmFtUXRYV3RUODVnNzE1cU1uZFBVM3NMb3B6N29MMldQaVN5TzE5cnJMNWFPc3VXSlBYRmhzbXU3aUppUHNVNXoyNWpSdUhMaWZiNjVYS254THlWdXlITDFiNHRtZ2hXWnhOWjZJallFSF8yOXJRci05eDRJdjM4Wk1SdUNDSmswbnoy?oc=5",
-      "date": "2026-10-29T07:00:00Z"
-    },
-    {
       "source": "Google — INE inflación",
       "title": "EL ÍNDICE DE PRECIOS AL CONSUMIDOR EN BOLIVIA PRESENTÓ UNA VARIACIÓN POSITIVA DE 0,85% EN SEPTIEMBRE DE 2026 - Ine.gob.bo",
       "desc": "EL ÍNDICE DE PRECIOS AL CONSUMIDOR EN BOLIVIA PRESENTÓ UNA VARIACIÓN POSITIVA DE 0,85% EN SEPTIEMBRE DE 2026&nbsp;&nbsp;Ine.gob.bo",
@@ -261,32 +275,18 @@
       "date": "2026-10-05T07:00:00Z"
     },
     {
-      "source": "Google — USDT Bolivia",
-      "title": "¿Por qué el FMI prefiere USDT en Bolivia pero rechaza bitcoin en El Salvador? - CriptoNoticias",
-      "desc": "¿Por qué el FMI prefiere USDT en Bolivia pero rechaza bitcoin en El Salvador?&nbsp;&nbsp;CriptoNoticias",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSjR1WGJXb2tLRGpQTjRDY0J5YjlMLV93T3FzOGFZczhvdFJYSVY2T3E4Q0tXQXNTSkFzU2xsQVFtcmdKVzl6VnB3amRISDM3RTg1VmxzeVlOdmRTS0VXZzNja3hvTHd3dkNpeWFOckw2Rlp2dHRVVTlteTIzY184UzItQ2hObzNOVkViaFlCemV4Tkd6QkplQ0lXUQ?oc=5",
-      "date": "2026-09-21T07:00:00Z"
-    },
-    {
-      "source": "Google — USDT Bolivia",
-      "title": "Bolivia promete al FMI una regulación cripto tras una grave advertencia - iProUP",
-      "desc": "Bolivia promete al FMI una regulación cripto tras una grave advertencia&nbsp;&nbsp;iProUP",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPU2dpSTFnWmVXZjV1Q0NqRnNORzlxNjd0bVFIVGF2RHh4UEhLTDlWSG9IVmkzMlhTY2NITWttTW83TmdERzFzcmlueXp3cDljY09zbk9OMGhfZDlzMHc5SUNGQkVrWGxKem82VlBLcFd3OGdqTDNuN0xQYTZDUkJYY05LODFRc3pGZUFNbmFZZnp3a3U3UEx4c1VidGFBRVhzbkE0YlJtVWQ4QdIBrwFBVV95cUxOZGg2Zk5Ga0xqNjR3VzVEMm9NbnhjbWJZQjlNXzJDUkJGQmI4cE4xRVdnSXFMLUs3WWx3TTdHR2dvLThRWHp0NHl5WDhfRXl4Z2owWHU1aXEtdGZ2WWpmUnpYUlkwVV92ZkJzU1hmYTdWVVp0VzRfRGVKeVFrTmVZTm9SRFJ4TDlXa1RTd0MzR01HNG41Y19vb25tLUFiUTdvLV9ieEx1TnNKWHljd2R3?oc=5",
-      "date": "2026-09-21T07:00:00Z"
-    },
-    {
       "source": "Google — FMI Bolivia",
-      "title": "GOBIERNO TRANSPARENTA LOS ALCANCES DEL ACUERDO CON EL FMI Y EXPLICA CÓMO CONTRIBUIRÁ A LA RECUPERACIÓN ECONÓMICA DEL PAÍS | MEFP - MEFP",
-      "desc": "GOBIERNO TRANSPARENTA LOS ALCANCES DEL ACUERDO CON EL FMI Y EXPLICA CÓMO CONTRIBUIRÁ A LA RECUPERACIÓN ECONÓMICA DEL PAÍS | MEFP&nbsp;&nbsp;MEFP",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80eFRQOEprd3V6bXJOQ0w4X0xGeDhJaWx5VHdCeldrdzVjbjNJQURtM3FLU29hLWdYcEdrUmFMZHJGSVBOTzZwbG04R2tMX0ZIRE5tSnhNZ19uRzg?oc=5",
-      "date": "2026-09-10T07:00:00Z"
+      "title": "DIRECTORIO DEL FMI APRUEBA ACUERDO POR $US 1.900 MILLONES CON BOLIVIA Y HABILITA DESEMBOLSO INMEDIATO DE $US 214 MILLONES | MEFP - MEFP",
+      "desc": "DIRECTORIO DEL FMI APRUEBA ACUERDO POR $US 1.900 MILLONES CON BOLIVIA Y HABILITA DESEMBOLSO INMEDIATO DE $US 214 MILLONES | MEFP&nbsp;&nbsp;MEFP",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91VXJIUHhobVFScGdpRDJQMG5qX2tLRE90N005WTQyRndLYmdnS3p4VWxMSW1YSl9MN0wtdlg0MzVsLUdhNnBDdXlwcnlwcmxwQ01QS2ZCY1NpY0E?oc=5",
+      "date": "2026-10-02T07:00:00Z"
     }
   ],
   "prediction": {
-    "buyTomorrow": 11.87,
-    "sellTomorrow": 11.92,
+    "buyTomorrow": 11.88,
+    "sellTomorrow": 11.93,
     "changeBuy": -0.06,
-    "changeSell": -0.06,
+    "changeSell": -0.07,
     "trend": "baja",
     "confidence": "alta",
     "basedOnDays": 7
@@ -4461,6 +4461,11 @@
       "date": "2026-12-11",
       "buy": 11.93,
       "sell": 11.98
+    },
+    {
+      "date": "2026-12-12",
+      "buy": 11.94,
+      "sell": 12.0
     }
   ]
 }
