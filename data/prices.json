@@ -1,20 +1,20 @@
 {
-  "lastUpdated": "2026-12-17T01:58:41Z",
-  "displayDate": "miercoles 16 de diciembre, 2026",
+  "lastUpdated": "2026-12-17T04:51:57Z",
+  "displayDate": "jueves 17 de diciembre, 2026",
   "binance": {
-    "buy": 11.84,
-    "sell": 11.89,
+    "buy": 11.85,
+    "sell": 11.91,
     "available": true,
     "source": "binance_p2p"
   },
   "eldorado": {
     "buy": 11.91,
-    "sell": 11.83,
+    "sell": 11.8,
     "available": true,
     "source": "api_dbb_eldorado"
   },
   "takenos": {
-    "buy": 12.13,
+    "buy": 12.14,
     "sell": 11.73,
     "available": true,
     "source": "api_dbb_takenos"
@@ -32,7 +32,7 @@
     "source": "api_dbb_airtm"
   },
   "bybit": {
-    "buy": 11.87,
+    "buy": 11.88,
     "sell": 11.84,
     "available": true,
     "source": "api_dbb_bybit"
@@ -44,14 +44,14 @@
     "source": "api_dbb_saldoar"
   },
   "bcb": {
-    "officialBuy": 11.83,
-    "officialSell": 11.83,
-    "referentialBuy": 11.84,
-    "referentialSell": 11.89,
+    "officialBuy": 11.81,
+    "officialSell": 11.81,
+    "referentialBuy": 11.85,
+    "referentialSell": 11.91,
     "vrdBuy": 9.79,
     "vrdSell": 10.0,
     "source": "api_dbb_officialRate",
-    "fetchedAt": "2026-12-17T01:58:35Z"
+    "fetchedAt": "2026-12-17T04:51:50Z"
   },
   "banks": [
     {
@@ -61,13 +61,13 @@
     },
     {
       "name": "BCP",
-      "buy": 11.33,
-      "sell": 12.13
+      "buy": 11.31,
+      "sell": 12.11
     },
     {
       "name": "Banco Bisa",
-      "buy": 11.13,
-      "sell": 11.96
+      "buy": 11.11,
+      "sell": 11.94
     },
     {
       "name": "BNB",
@@ -80,11 +80,6 @@
       "sell": 12.18
     },
     {
-      "name": "Banco Económico",
-      "buy": 10.83,
-      "sell": 12.13
-    },
-    {
       "name": "Banco Unión",
       "buy": 10.83,
       "sell": 12.13
@@ -95,6 +90,11 @@
       "sell": 12.13
     },
     {
+      "name": "Banco Económico",
+      "buy": 10.81,
+      "sell": 12.11
+    },
+    {
       "name": "BancoSol",
       "buy": 10.65,
       "sell": 12.08
@@ -102,23 +102,58 @@
     {
       "name": "Banco Ganadero",
       "buy": null,
-      "sell": 12.13
+      "sell": 12.11
     }
   ],
   "news": [
     {
       "source": "La Razón",
-      "title": "El PSG repite como campeón intercontinental en año memorable",
-      "desc": "El poderoso cuadro francés derrotó 2-0 al Mamelodi Sundowns sudafricano este miércoles en Al Rayyan, Catar\nThe post El PSG repite como campeón intercontinental en año memorable appeared first on La Ra…",
-      "link": "https://larazon.bo/marcas/2026/12/16/el-psg-repite-como-campeon-intercontinental-en-ano-memorable/",
-      "date": "2026-12-17T01:55:04Z"
+      "title": "La semana en que Bolivia discutió su futuro",
+      "desc": "El jueves 10 de diciembre en la Cámara de Diputados se votó el proyecto de Ley de Inversiones. Afuera, a pocas cuadras, una vendedora acomoda bolsas de pan sobre un mantel azul y calcula, sin calculad…",
+      "link": "https://larazon.bo/opinion/columnistas/2026/12/17/la-semana-en-que-bolivia-discutio-su-futuro/",
+      "date": "2026-12-17T04:24:34Z"
     },
     {
       "source": "La Razón",
-      "title": "Senado aprueba en grande la Ley de Inversiones",
-      "desc": "El proyecto busca atraer capitales nacionales y extranjeros mediante garantías jurídicas e incentivos. El tratamiento en detalle debe revisar sus 33 artículos.\nThe post Senado aprueba en grande la Ley…",
-      "link": "https://larazon.bo/economia-y-empresa/2026/12/16/senado-aprueba-en-grande-la-ley-de-inversiones/",
-      "date": "2026-12-17T01:42:32Z"
+      "title": "Fiscalía se incauta de $us 300.000 y casi Bs 1 millón en casa de hermana de Morales",
+      "desc": "El inmueble pertenece a un familiar del exdirector de la Felcn, recluido en Palmasola por el caso ROMA. \nThe post Fiscalía se incauta de $us 300.000 y casi Bs 1 millón en casa de hermana de Morales ap…",
+      "link": "https://larazon.bo/nacional/2026/12/17/fiscalia-se-incauta-de-us-300-000-y-casi-bs-1-millon-en-casa-de-hermana-de-morales/",
+      "date": "2026-12-17T04:00:02Z"
+    },
+    {
+      "source": "La Razón",
+      "title": "Gobierno anuncia unidades especializadas contra los avasallamientos",
+      "desc": "Óscar Mario Justiniano informó que la estructura coordinará acciones con la Policía, la Fiscalía y el Órgano Judicial. El trabajo comenzará en Santa Cruz.\nThe post Gobierno anuncia unidades especializ…",
+      "link": "https://larazon.bo/nacional/2026/12/16/gobierno-anuncia-unidades-especializadas-contra-los-avasallamientos/",
+      "date": "2026-12-17T03:49:54Z"
+    },
+    {
+      "source": "La Razón",
+      "title": "Antelo ve nuevos desafíos tras la sanción de la Ley de Inversiones",
+      "desc": "El presidente de Cainco afirmó que la norma abre oportunidades, pero pidió trabajar en su reglamentación, una Proinversión ágil y un nuevo marco fiscal.\nThe post Antelo ve nuevos desafíos tras la sanc…",
+      "link": "https://larazon.bo/economia-y-empresa/2026/12/16/antelo-ve-nuevos-desafios-tras-la-sancion-de-la-ley-de-inversiones/",
+      "date": "2026-12-17T03:32:47Z"
+    },
+    {
+      "source": "El Deber",
+      "title": "Diputados debaten el PGE 2027 entre críticas al gasto y diferencias con el Gobierno",
+      "desc": "El ministro de Economía defendió los objetivos del presupuesto ante el pleno; mientras que legisladores de distintas fuerzas políticas cuestionaron las prioridades de asignación de recursos y reclamar…",
+      "link": "https://eldeber.com.bo/pais/diputados-debate-pge-2027-criticas-gasto-diferencias-gobierno_1797476403",
+      "date": "2026-12-17T03:00:03Z"
+    },
+    {
+      "source": "El Deber",
+      "title": "La Ley de Inversiones supera su último trámite legislativo y pasa al Ejecutivo para su promulgación",
+      "desc": "La Cámara Alta concluyó el tratamiento del proyecto luego de aprobarlo en grande con 21 votos, más de dos tercios. A diferencia del tratamiento en grande, que ocupó toda la tarde, la revisión en detal…",
+      "link": "https://eldeber.com.bo/pais/ley-inversiones-supera-ultimo-tramite-legislativo-pasa-ejecutivo-promulgacion_1797473825",
+      "date": "2026-12-17T02:17:05Z"
+    },
+    {
+      "source": "El Deber",
+      "title": "Con más de dos tercios, Senado aprueba en grande la Ley de Inversiones",
+      "desc": "La propuesta del Gobierno superó los dos tercios en la Cámara Alta y ahora debe pasar a la revisión artículo por artículo. El proyecto busca atraer capital nacional y extranjero; mientras la eliminaci…",
+      "link": "https://eldeber.com.bo/pais/dos-tercios-senado-aprueba-grande-ley-inversiones_1797472654",
+      "date": "2026-12-17T01:57:34Z"
     },
     {
       "source": "El Deber",
@@ -133,48 +168,6 @@
       "desc": "Durante la operación se logró la incautación de 9.725 aletas secas de tiburón, equivalentes a 900 kilogramos, y 35 kilogramos de pepino de mar. \"En conjunto, ambos cargamentos tienen un valor estimado…",
       "link": "https://eldeber.com.bo/mundo/panama-detiene-cuatro-personas-traficar-aletas-tiburon-mercado-asiatico_1797471427",
       "date": "2026-12-17T01:37:07Z"
-    },
-    {
-      "source": "La Razón",
-      "title": "ABB gana 1-4 a Mineros en el Ugarte y gana terreno",
-      "desc": "Doblete de Espinoza y otro de Figueroa y Valda dieron el triunfo.\nThe post ABB gana 1-4 a Mineros en el Ugarte y gana terreno appeared first on La Razón.",
-      "link": "https://larazon.bo/marcas/2026/12/16/abb-gana-1-4-a-mineros-en-el-ugarte-y-gana-terreno/",
-      "date": "2026-12-17T01:20:34Z"
-    },
-    {
-      "source": "El Deber",
-      "title": "ABB golea a Mineros en Potosí y da un gran paso hacia la permanencia",
-      "desc": "El conjunto paceño se impuso por 4-1 en el partido de ida del descenso indirecto y definirá la serie este domingo en Villa Ingenio.",
-      "link": "https://eldeber.com.bo/deportes/abb-golea-mineros-potosi-da-gran-paso-permanencia_1797469366",
-      "date": "2026-12-17T01:02:46Z"
-    },
-    {
-      "source": "El Deber",
-      "title": "Cae alias ‘Cachupín’, vinculado a la fuga masiva de Palmasola en 2005",
-      "desc": "La Policía indicó que el aprehendido es líder de la banda Los Cachupines y registra antecedentes por secuestro, robo agravado, robo de vehículos, favorecimiento a la evasión y narcotráfico",
-      "link": "https://eldeber.com.bo/santa-cruz/cae-alias-cachupin-vinculado-fuga-masiva-palmasola-2005_1797467966",
-      "date": "2026-12-17T00:39:26Z"
-    },
-    {
-      "source": "El Deber",
-      "title": "Morales defiende el proyecto de Ley de Inversiones y promete agilizar trámites para atraer capitales",
-      "desc": "El ministro de Economía expuso ante el Senado los mecanismos para promover la inversión nacional y extranjera, entre ellos, una ventanilla única digital y la creación de Proinversión Bolivia. Legislad…",
-      "link": "https://eldeber.com.bo/pais/morales-defiende-proyecto-ley-inversiones-promete-agilizar-tramites-atraer-capitales_1797465313",
-      "date": "2026-12-16T23:55:13Z"
-    },
-    {
-      "source": "La Razón",
-      "title": "Romero pide a Cancillería informe sobre embajadas y consulados",
-      "desc": "La diputada del PDC busca fiscalizar el funcionamiento de las representaciones diplomáticas y conocer si brindan atención regular a los bolivianos en el exterior.\nThe post Romero pide a Cancillería in…",
-      "link": "https://larazon.bo/nacional/2026/12/16/romero-pide-a-cancilleria-informe-sobre-embajadas-y-consulados/",
-      "date": "2026-12-16T23:48:34Z"
-    },
-    {
-      "source": "La Razón",
-      "title": "Marset rechaza un acuerdo con la Fiscalía de EEUU y va a juicio",
-      "desc": "El juez federal Rossie Alston advirtió al uruguayo sobre posibles consecuencias económicas por su decisión. El proceso comenzará el 11 de enero de 2027.\nThe post Marset rechaza un acuerdo con la Fisca…",
-      "link": "https://larazon.bo/nacional/2026/12/16/marset-rechaza-un-acuerdo-con-la-fiscalia-de-eeuu-y-va-a-juicio/",
-      "date": "2026-12-16T23:29:34Z"
     },
     {
       "source": "Google — Dólar Bolivia",
@@ -220,10 +213,10 @@
     },
     {
       "source": "Google — FMI Bolivia",
-      "title": "Bolivia y FMI analizan políticas para segundo desembolso - La Patria Bolivia",
-      "desc": "Bolivia y FMI analizan políticas para segundo desembolso&nbsp;&nbsp;La Patria Bolivia",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMlRxZHhzbVBLdEZ0V1dwZE85M0t2MEtQQnhibXZsZkVwNGU2VXVLeUlKdHZ4WHNrNGFQTkFwSXBvVTFPdGhGZ1NmSE9BYjJRUXNRQVVWOUlFY1JuSzZhRl9aMjhNRkJZV0FtQTlHM09MREFJdUI1d2EwOUJ6RkJiakU5b1pnV2ItSlFGYThrUnBhSl81cGtpOWxTbw?oc=5",
-      "date": "2026-11-26T16:26:29Z"
+      "title": "Bolivia espera un segundo desembolso del FMI tras superar la primera evaluación - Bolivia.com",
+      "desc": "Bolivia espera un segundo desembolso del FMI tras superar la primera evaluación&nbsp;&nbsp;Bolivia.com",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONS1GcTc4NkdTd2FXMHNLcTNxYVdBcGVFaWJpa3NYZjFHNmhjTkJDM05ZdzZKWUVwZGhBNXNZU0tkY1VJSGJDQVBOY3h2Z1I3Tkc4NXdLUEtESU5mREN1V2RnN0lUODc1ZlRuOVY4bWVSUlhDa29WRUlYVnUwVlM4cEl5a0YtNmdRdC0zN1dHLWtVNDNpUnFpajUtZ0dzY2Q3dUx3WnJPZkl2S0gtUGtabGJYcGgxRU02WHNCUWFUX1o?oc=5",
+      "date": "2026-11-27T08:00:00Z"
     },
     {
       "source": "Google — FMI Bolivia",
@@ -280,14 +273,21 @@
       "desc": "Moneda boliviana es la más depreciada del mundo en 2026 frente al dólar, según Bloomberg&nbsp;&nbsp;Economy Bolivia",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRjlUbktVaWJxNHl0R0V5MXdOSms3WllVQmg2bUk5My00dU5nRjh2dlBHd3ZVUThJNXN6MzVSanA0VHFyYWxuLTBRdjZoRXpTNVQ0YUxxTnhJMXMwVTRWSmVENW5XUmp5MHZuU1d4Y0JTNFYybHpQRHFjYVNLNGJYc0FGRzYwWEpBeUdKV3phV3pCUFhxUVhVbnRPX3hRQklSRzZKUVpvdWtVeFRYb2xRMjE1bjFKclU?oc=5",
       "date": "2026-11-24T08:00:00Z"
+    },
+    {
+      "source": "Google — Economía Bolivia",
+      "title": "BOLIVIA REDUCE LA INFLACIÓN, MULTIPLICA SUS RESERVAS Y RECUPERA CONFIANZA INTERNACIONAL EN EL PRIMER AÑO DEL GOBIERNO DE RODRIGO PAZ - MEFP",
+      "desc": "BOLIVIA REDUCE LA INFLACIÓN, MULTIPLICA SUS RESERVAS Y RECUPERA CONFIANZA INTERNACIONAL EN EL PRIMER AÑO DEL GOBIERNO DE RODRIGO PAZ&nbsp;&nbsp;MEFP",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwZEVWZmRzVERvUzZKTzFGZUlIS0swOU5URHVUV3dLOHNPOVhDWWlfQ3lYZjM0c1dmUHNVcjNHQURUSjVpZ2E2d1V4R1N5ZWFNOUZsRDBfdmVsc3M?oc=5",
+      "date": "2026-11-20T08:00:00Z"
     }
   ],
   "prediction": {
-    "buyTomorrow": 11.84,
+    "buyTomorrow": 11.83,
     "sellTomorrow": 11.88,
-    "changeBuy": 0.0,
-    "changeSell": -0.01,
-    "trend": "estable",
+    "changeBuy": -0.02,
+    "changeSell": -0.03,
+    "trend": "baja",
     "confidence": "alta",
     "basedOnDays": 7
   },
@@ -4476,6 +4476,11 @@
       "date": "2026-12-16",
       "buy": 11.84,
       "sell": 11.89
+    },
+    {
+      "date": "2026-12-17",
+      "buy": 11.85,
+      "sell": 11.91
     }
   ]
 }
