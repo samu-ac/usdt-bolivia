@@ -1,27 +1,27 @@
 {
-  "lastUpdated": "2026-12-17T17:26:50Z",
+  "lastUpdated": "2026-12-17T21:37:45Z",
   "displayDate": "jueves 17 de diciembre, 2026",
   "binance": {
-    "buy": 11.86,
-    "sell": 11.91,
+    "buy": 11.84,
+    "sell": 11.88,
     "available": true,
     "source": "binance_p2p"
   },
   "eldorado": {
-    "buy": 11.89,
+    "buy": 11.8,
     "sell": 11.81,
     "available": true,
     "source": "api_dbb_eldorado"
   },
   "takenos": {
-    "buy": 12.14,
-    "sell": 11.75,
+    "buy": 12.12,
+    "sell": 11.74,
     "available": true,
     "source": "api_dbb_takenos"
   },
   "wallbit": {
-    "buy": 12.07,
-    "sell": 11.72,
+    "buy": 12.06,
+    "sell": 11.71,
     "available": true,
     "source": "api_dbb_wallbit"
   },
@@ -32,13 +32,13 @@
     "source": "api_dbb_airtm"
   },
   "bybit": {
-    "buy": 11.88,
-    "sell": 11.82,
+    "buy": 11.87,
+    "sell": 11.86,
     "available": true,
     "source": "api_dbb_bybit"
   },
   "saldoar": {
-    "buy": 12.02,
+    "buy": 12.01,
     "sell": 11.69,
     "available": true,
     "source": "api_dbb_saldoar"
@@ -46,12 +46,12 @@
   "bcb": {
     "officialBuy": 11.81,
     "officialSell": 11.81,
-    "referentialBuy": 11.86,
-    "referentialSell": 11.91,
+    "referentialBuy": 11.84,
+    "referentialSell": 11.88,
     "vrdBuy": 9.79,
     "vrdSell": 10.0,
     "source": "api_dbb_officialRate",
-    "fetchedAt": "2026-12-17T17:26:44Z"
+    "fetchedAt": "2026-12-17T21:37:39Z"
   },
   "banks": [
     {
@@ -107,60 +107,53 @@
   ],
   "news": [
     {
-      "source": "La Razón",
-      "title": "La Alcaldía de El Alto aclara que inhumación fue por orden de la Fiscalía",
-      "desc": "El secretario municipal Willy Tancara aclaró la actividad no es inédita. En enero de este año se inhumaron 112 cuerpos sin repercusiones.\nThe post La Alcaldía de El Alto aclara que inhumación fue por …",
-      "link": "https://larazon.bo/ciudades/2026/12/17/la-alcaldia-de-el-alto-aclara-que-inhumacion-fue-por-orden-de-la-fiscalia/",
-      "date": "2026-12-17T17:22:16Z"
-    },
-    {
-      "source": "La Razón",
-      "title": "Paz: Aquí no hay colores políticos, hay bolivianos que se quieren sumar al esfuerzo",
-      "desc": "En su visita a Coroico, el mandatario convocó a trabajar por la recuperación del país y afirmó que los recursos públicos deben destinarse a atender las necesidades de la población.\nThe post Paz: Aquí …",
-      "link": "https://larazon.bo/nacional/2026/12/17/paz-aqui-no-hay-colores-politicos-hay-bolivianos-que-se-quieren-sumar-al-esfuerzo/",
-      "date": "2026-12-17T17:11:57Z"
+      "source": "El Deber",
+      "title": "Santa Cruz es el departamento con más siniestralidad, las motos representan el 40% de los casos",
+      "desc": "Hasta fines de noviembre se desembolsaron Bs 123 millones para pagos en la cobertura de seguros donde 25 mil personas resultaron afectadas en un total de 20 mil eventos",
+      "link": "https://eldeber.com.bo/santa-cruz/santa-cruz-departamento-siniestralidad-motos-representan-40-casos_1797541245",
+      "date": "2026-12-17T21:00:45Z"
     },
     {
       "source": "El Deber",
-      "title": "El recuerdo de 2023: Oriente ya eliminó a Guabirá en la Sudamericana",
-      "desc": "Oriente Petrolero volverá a disputar la Copa Sudamericana en 2027 después de cuatro años y tendrá nuevamente a Guabirá como rival en la fase preliminar. En 2023, ambos equipos se enfrentaron por un bo…",
-      "link": "https://eldeber.com.bo/deportes/recuerdo-2023-oriente-elimino-guabira-sudamericana_1797526121",
-      "date": "2026-12-17T16:48:50Z"
-    },
-    {
-      "source": "El Deber",
-      "title": "Realizan peritaje balístico al vehículo del empresario atacado por pistoleros en el Urubó",
-      "desc": "La fiscal departamental, Rose María Barrientos, dirige la diligencia en el domicilio de Rafael Aguilera. La Policía y la Fiscalía investigan el caso por tentativa de asesinato.",
-      "link": "https://eldeber.com.bo/pais/realizan-peritaje-balistico-vehiculo-empresario-atacado-pistoleros-urubo_1797526010",
-      "date": "2026-12-17T16:46:50Z"
+      "title": "Blooming salda sus deudas y espera que la FIFA levante las sanciones",
+      "desc": "La Academia cruceña desembolsó 114.730,05 dólares para cancelar las deudas con los cinco futbolistas extranjeros que habían demandado al club.",
+      "link": "https://eldeber.com.bo/deportes/blooming-salda-deudas-espera-fifa-levante-sanciones_1797540800",
+      "date": "2026-12-17T20:53:20Z"
     },
     {
       "source": "La Razón",
-      "title": "Bolivia revierte tres años de déficit y logra superávit de más de $us 2.300 MM",
-      "desc": "El resultado responde al crecimiento de las exportaciones, que alcanzaron los $us 11.733 millones y superaron las importaciones, que sumaron $us 9.414 millones, según IBCE e INE\nThe post Bolivia revie…",
-      "link": "https://larazon.bo/economia-y-empresa/2026/12/17/bolivia-revierte-tres-anos-de-deficit-y-logra-superavit-de-mas-de-us-2-300-mm/",
-      "date": "2026-12-17T16:30:09Z"
+      "title": "El petróleo sube impulsado por ataques a buques en Medio Oriente",
+      "desc": "El precio del barril de Brent del mar del Norte ganó un 4,04% hasta los 89,66 dólares.\nThe post El petróleo sube impulsado por ataques a buques en Medio Oriente appeared first on La Razón.",
+      "link": "https://larazon.bo/mundo/2026/12/17/el-petroleo-sube-impulsado-por-ataques-a-buques-en-medio-oriente/",
+      "date": "2026-12-17T20:39:21Z"
     },
     {
       "source": "El Deber",
-      "title": "Antelo plantea trabajar la reglamentación de la Ley de Inversiones con el sector privado",
-      "desc": "El presidente de la Cainco afirmó que la ley en cuestión abre las puertas, aunque será necesario avanzar hacia un marco fiscal que haga que invertir en Bolivia valga la pena",
-      "link": "https://eldeber.com.bo/economia/antelo-plantea-trabajar-reglamentacion-ley-inversiones-sector-privado_1797523385",
-      "date": "2026-12-17T16:03:05Z"
+      "title": "Aprueban en grande el proyecto de ley para la elección del Fiscal General",
+      "desc": "El diputado Manolo Rojas, miembro de la Comisión de Justicia Plural que analizó previamente la norma, explicó que la propuesta busca consolidar una ley permanente para cada designación y establecer et…",
+      "link": "https://eldeber.com.bo/pais/aprueban-grande-proyecto-ley-eleccion-fiscal-general_1797537579",
+      "date": "2026-12-17T19:59:39Z"
     },
     {
       "source": "El Deber",
-      "title": "Defensa de jueza presenta un memorial en la Fiscalía solicitando dejar sin efecto la orden de aprehensión",
-      "desc": "Piden revocar el memorándum de aprehensión para que la magistrada declare de forma voluntaria. La jueza es investigada por presunto prevaricato",
-      "link": "https://eldeber.com.bo/santa-cruz/defensa-jueza-presenta-memorial-fiscalia-solicitando-dejar-efecto-orden-aprehension_1797522013",
-      "date": "2026-12-17T15:40:13Z"
+      "title": "Leo Egüez fue sincero: \"Yo quería que nos toque Oriente\"",
+      "desc": "El entrenador de Guabirá se mostró contento por el enfrentamiento ante el equipo refinero en la Sudamericana 2027 y anticipó dos partidos de alta intensidad, con estadios llenos en Montero y Santa Cru…",
+      "link": "https://eldeber.com.bo/deportes/leo-eguez-fue-sincero-yo-queria-nos-toque-oriente_1797536561",
+      "date": "2026-12-17T19:42:41Z"
     },
     {
       "source": "El Deber",
-      "title": "Cuatro días de música y 26 agrupaciones: los detalles de la boda que prepara un empresario minero",
-      "desc": "Como dato adicional, se estima que la asistencia podría alcanzar alrededor de 8.000 personas en la primera jornada, 4.000 en la segunda, otras 4.000 en la tercera y hasta 20.000 durante el cierre. Est…",
-      "link": "https://eldeber.com.bo/pais/cuatro-dias-musica-26-agrupaciones-detalles-boda-prepara-empresario-minero_1797517368",
-      "date": "2026-12-17T14:23:15Z"
+      "title": "Seis \"testigos\" del atentado armado contra un empresario cruceño brindan su declaración en la Fiscalía",
+      "desc": "Familiares y testigos circunstanciales brindaron su declaración ante la comisión fiscal que investiga el atentado armado que sufrió un empresario el pasado lunes, 14 de diciembre, en el ingreso de un …",
+      "link": "https://eldeber.com.bo/santa-cruz/seis-testigos-atentado-armado-empresario-cruceno-brindan-declaracion-fiscalia_1797535040",
+      "date": "2026-12-17T19:17:20Z"
+    },
+    {
+      "source": "Google — Dólar Bolivia",
+      "title": "Dólar en Bolivia: así amanecieron las cotizaciones oficial y paralela este jueves 17 de diciembre - Red Uno",
+      "desc": "Dólar en Bolivia: así amanecieron las cotizaciones oficial y paralela este jueves 17 de diciembre&nbsp;&nbsp;Red Uno",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbDE3ZzlKWjhWOWJOQmt4ODhTWHlEVmNmNWQ1TWV4RGtFQ3pybUtzcGtfeEJoVTk3LWNaOHkzdTlSWVFlQjRTYnlkTEVOS2hOdjhYWS01aVFSamc3Z21QNERsNmpXbnBZcVJjMEtoeTYtam9YSEpZNzZHbHVaZFNsc1owSm42Xzdtcjlra0hyeUVaNkFQYzYyRUdEaEJVRzZsRzlqSXB6WGRxNDFSZjdBWXViS3RCekl4aG1TTEpXR0lQRGVkWnlzRzdaaVhndkUycGdPTURDaW9OMEM5NzVj?oc=5",
+      "date": "2026-12-17T11:13:04Z"
     },
     {
       "source": "Google — Dólar Bolivia",
@@ -198,25 +191,11 @@
       "date": "2026-12-13T12:17:34Z"
     },
     {
-      "source": "Google — BCB reservas",
-      "title": "Reservas en divisas del BCB superan los $us 1.000 millones y se prevé segundo desembolso del FMI para la próxima semana - eju.tv",
-      "desc": "Reservas en divisas del BCB superan los $us 1.000 millones y se prevé segundo desembolso del FMI para la próxima semana&nbsp;&nbsp;eju.tv",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTjVHNkE4WWlPNHVZeFNZOWlzVkYxLXFBeHpJcFMzSWZ6Wm9oS0I4VklUWmhBaUJlTEdUT0l5bUdnSmtFWGw3R1V4YUhkSERSVGZRMFdRTC1WSkNLdGY3cUpnTFZTY1FMbnlhNnNyRmtBdjBOakRUaE1mOUZWYm5UbUpmckRGbTEwU3l2ZEt2cFV6N2taWnQxdUhrdU12UmMwckotYTlnU0R5bDRCRWdxZXcyX2tMZjlraDJtMkoyOVFXODA4YkpWRDJiczNRa202QWlrSlhHWE1YUQ?oc=5",
-      "date": "2026-12-09T15:56:25Z"
-    },
-    {
       "source": "Google — INE inflación",
       "title": "BOLIVIA REGISTRÓ UNA VARIACIÓN POSITIVA DE 1,10% EN EL IPC DE NOVIEMBRE DE 2026 - Ine.gob.bo",
       "desc": "BOLIVIA REGISTRÓ UNA VARIACIÓN POSITIVA DE 1,10% EN EL IPC DE NOVIEMBRE DE 2026&nbsp;&nbsp;Ine.gob.bo",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcjhERWNzM25ETzJ0UWItYno1T0M2cnVKSjJuZVhlWVptbzVybUk1WmZNS0tleHZiSEg4X3V3TGJub2wwWWRzRHhvcjEzYUZSdmR4aWt3NzM2Qlh2WmhJclNwTHZzazlFUWZKMkoxVGxoSzV5QnZhUUZ0MzQ5cnpFQnNWVjVZRXFXYkprcWVHTFRXdmdxY3RoTUhpQ1dKWUxqY0cwd0xaTmltdWtBWkxWdg?oc=5",
       "date": "2026-12-03T08:00:00Z"
-    },
-    {
-      "source": "Google — Dólar Bolivia",
-      "title": "BCB fija el tipo de cambio en Bs. 11,90 por dólar - La Patria Bolivia",
-      "desc": "BCB fija el tipo de cambio en Bs. 11,90 por dólar&nbsp;&nbsp;La Patria Bolivia",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcUNoRkhrQ0JfS3NuT3FQT1ZsRmZINjNub0IzdDBiQjh4cjk1ejN4RER4b29YeXlCQWN3Y0Zpa3NDVHZHaWxYM19LZTBaMXBUYzFmdnFmb2ZDZ0g1TzlsZ2VKQWlTT1VNME5ETHVyUWdOOUxmbGJGaGd1dVg2SUxhTA?oc=5",
-      "date": "2026-11-28T08:00:00Z"
     },
     {
       "source": "Google — FMI Bolivia",
@@ -275,18 +254,39 @@
       "date": "2026-11-24T08:00:00Z"
     },
     {
+      "source": "Google — BCB reservas",
+      "title": "Banco Central quiere triplicar las reservas en divisas para el próximo año - Erbol |",
+      "desc": "Banco Central quiere triplicar las reservas en divisas para el próximo año&nbsp;&nbsp;Erbol |",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRl9ia0pTd2JmTThGRW9nTmtwVjN1dUtxY0NxQmNXQmVaOUVnN1hxV0RtQUtCMG42TGdQdXZYMThqcWpRS1h2XzJZcWNwZ05qVnZFOUljVTl4MDFwR3lPdmsxZENXRXdIRTl1dm9zSHFsWWwwblNTcWRtX0h4RERqd3d1S1ptM2pWZEFDZ25wYWZlVGJodDgzbGhGa21qUzJydmxhaWtlOHJ2dTJBTkNOb3dMRnF2NGExSW9Z?oc=5",
+      "date": "2026-11-24T08:00:00Z"
+    },
+    {
       "source": "Google — Economía Bolivia",
       "title": "Moneda boliviana es la más depreciada del mundo en 2026 frente al dólar, según Bloomberg - Economy Bolivia",
       "desc": "Moneda boliviana es la más depreciada del mundo en 2026 frente al dólar, según Bloomberg&nbsp;&nbsp;Economy Bolivia",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRjlUbktVaWJxNHl0R0V5MXdOSms3WllVQmg2bUk5My00dU5nRjh2dlBHd3ZVUThJNXN6MzVSanA0VHFyYWxuLTBRdjZoRXpTNVQ0YUxxTnhJMXMwVTRWSmVENW5XUmp5MHZuU1d4Y0JTNFYybHpQRHFjYVNLNGJYc0FGRzYwWEpBeUdKV3phV3pCUFhxUVhVbnRPX3hRQklSRzZKUVpvdWtVeFRYb2xRMjE1bjFKclU?oc=5",
       "date": "2026-11-24T08:00:00Z"
+    },
+    {
+      "source": "Google — Economía Bolivia",
+      "title": "BOLIVIA REDUCE LA INFLACIÓN, MULTIPLICA SUS RESERVAS Y RECUPERA CONFIANZA INTERNACIONAL EN EL PRIMER AÑO DEL GOBIERNO DE RODRIGO PAZ - MEFP",
+      "desc": "BOLIVIA REDUCE LA INFLACIÓN, MULTIPLICA SUS RESERVAS Y RECUPERA CONFIANZA INTERNACIONAL EN EL PRIMER AÑO DEL GOBIERNO DE RODRIGO PAZ&nbsp;&nbsp;MEFP",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwZEVWZmRzVERvUzZKTzFGZUlIS0swOU5URHVUV3dLOHNPOVhDWWlfQ3lYZjM0c1dmUHNVcjNHQURUSjVpZ2E2d1V4R1N5ZWFNOUZsRDBfdmVsc3M?oc=5",
+      "date": "2026-11-20T08:00:00Z"
+    },
+    {
+      "source": "Google — Economía Bolivia",
+      "title": "Informe revela avances en la economía boliviana en 2026 - La Patria Bolivia",
+      "desc": "Informe revela avances en la economía boliviana en 2026&nbsp;&nbsp;La Patria Bolivia",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZW1uWFVQakRFUmk3OEVaWmItYnE4ODBuSTdYVmFOTWgwUzE1TzJqT3p3cjl0VzJ6SUNmTy1Gc0l4UXMyZkpsRnY1SUV1UW16SHNiWjBPRUJCMXVRQmxUeHA0TDdGblFuWTFxelFaR1QtVlFJSC1lS2JHcGFkYS0wMkRMMUNYaXN3VlNXY2tBX3E?oc=5",
+      "date": "2026-11-20T08:00:00Z"
     }
   ],
   "prediction": {
-    "buyTomorrow": 11.84,
-    "sellTomorrow": 11.88,
-    "changeBuy": -0.02,
-    "changeSell": -0.03,
+    "buyTomorrow": 11.83,
+    "sellTomorrow": 11.87,
+    "changeBuy": -0.01,
+    "changeSell": -0.01,
     "trend": "baja",
     "confidence": "alta",
     "basedOnDays": 7
@@ -4479,8 +4479,8 @@
     },
     {
       "date": "2026-12-17",
-      "buy": 11.86,
-      "sell": 11.91
+      "buy": 11.84,
+      "sell": 11.88
     }
   ]
 }
