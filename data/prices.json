@@ -1,27 +1,27 @@
 {
-  "lastUpdated": "2026-12-16T20:35:41Z",
+  "lastUpdated": "2026-12-17T01:58:41Z",
   "displayDate": "miercoles 16 de diciembre, 2026",
   "binance": {
-    "buy": 11.86,
-    "sell": 11.9,
+    "buy": 11.84,
+    "sell": 11.89,
     "available": true,
     "source": "binance_p2p"
   },
   "eldorado": {
     "buy": 11.91,
-    "sell": 11.84,
+    "sell": 11.83,
     "available": true,
     "source": "api_dbb_eldorado"
   },
   "takenos": {
-    "buy": 12.14,
-    "sell": 11.75,
+    "buy": 12.13,
+    "sell": 11.73,
     "available": true,
     "source": "api_dbb_takenos"
   },
   "wallbit": {
-    "buy": 12.07,
-    "sell": 11.72,
+    "buy": 12.05,
+    "sell": 11.7,
     "available": true,
     "source": "api_dbb_wallbit"
   },
@@ -32,26 +32,26 @@
     "source": "api_dbb_airtm"
   },
   "bybit": {
-    "buy": 11.88,
-    "sell": 11.87,
+    "buy": 11.87,
+    "sell": 11.84,
     "available": true,
     "source": "api_dbb_bybit"
   },
   "saldoar": {
-    "buy": 12.02,
-    "sell": 11.7,
+    "buy": 12.01,
+    "sell": 11.69,
     "available": true,
     "source": "api_dbb_saldoar"
   },
   "bcb": {
     "officialBuy": 11.83,
     "officialSell": 11.83,
-    "referentialBuy": 11.86,
-    "referentialSell": 11.9,
+    "referentialBuy": 11.84,
+    "referentialSell": 11.89,
     "vrdBuy": 9.79,
     "vrdSell": 10.0,
     "source": "api_dbb_officialRate",
-    "fetchedAt": "2026-12-16T20:35:34Z"
+    "fetchedAt": "2026-12-17T01:58:35Z"
   },
   "banks": [
     {
@@ -108,66 +108,73 @@
   "news": [
     {
       "source": "La Razón",
-      "title": "Patzi dice que el Gobierno podría terminar su gestión ‘administrando a la fuerza’",
-      "desc": "Félix Patzi anticipó que el Ejecutivo podría recurrir a nuevos estados de excepción en 2027 y atribuyó esa posibilidad al desgaste de su legitimidad.\nThe post Patzi dice que el Gobierno podría termina…",
-      "link": "https://larazon.bo/nacional/2026/12/16/patzi-dice-que-el-gobierno-podria-terminar-su-gestion-administrando-a-la-fuerza/",
-      "date": "2026-12-16T20:33:05Z"
+      "title": "El PSG repite como campeón intercontinental en año memorable",
+      "desc": "El poderoso cuadro francés derrotó 2-0 al Mamelodi Sundowns sudafricano este miércoles en Al Rayyan, Catar\nThe post El PSG repite como campeón intercontinental en año memorable appeared first on La Ra…",
+      "link": "https://larazon.bo/marcas/2026/12/16/el-psg-repite-como-campeon-intercontinental-en-ano-memorable/",
+      "date": "2026-12-17T01:55:04Z"
     },
     {
       "source": "La Razón",
-      "title": "Gobierno anuncia inversión de Bs 33,6 MM para electrificar comunidades de Charaña",
-      "desc": "El proyecto contempla la construcción de casi 380 kilómetros de redes eléctricas y la instalación de 110 transformadores para beneficiar a 1.298 nuevos usuarios\nThe post Gobierno anuncia inversión de …",
-      "link": "https://larazon.bo/economia-y-empresa/2026/12/16/gobierno-anuncia-inversion-de-bs-336-mm-para-electrificar-comunidades-de-charana/",
-      "date": "2026-12-16T20:08:38Z"
+      "title": "Senado aprueba en grande la Ley de Inversiones",
+      "desc": "El proyecto busca atraer capitales nacionales y extranjeros mediante garantías jurídicas e incentivos. El tratamiento en detalle debe revisar sus 33 artículos.\nThe post Senado aprueba en grande la Ley…",
+      "link": "https://larazon.bo/economia-y-empresa/2026/12/16/senado-aprueba-en-grande-la-ley-de-inversiones/",
+      "date": "2026-12-17T01:42:32Z"
     },
     {
       "source": "El Deber",
-      "title": "Incertidumbre en Oriente: el plantel sigue sin respuestas sobre sus salarios",
-      "desc": "El plantel refinero asegura que no recibió ninguna comunicación de la dirigencia sobre el pago de sus sueldos pendientes. Mientras tanto, el futuro de José ‘Pollo’ Flores está lejos de estar asegurado…",
-      "link": "https://eldeber.com.bo/deportes/incertidumbre-oriente-plantel-sigue-respuestas-salarios_1797451417",
-      "date": "2026-12-16T20:03:39Z"
+      "title": "La producción de oro de Perú sufre una “desconcentración” en manos de pequeños mineros",
+      "desc": "El exviceministro del Ambiente y representante de CooperAcción, José de Echave, señaló cómo hace cuatro décadas eran cuatro grandes empresas quienes controlaban el 80 % de la producción de oro de Perú…",
+      "link": "https://eldeber.com.bo/mundo/produccion-oro-peru-sufre-desconcentracion-manos-pequenos-mineros_1797471727",
+      "date": "2026-12-17T01:42:07Z"
     },
     {
       "source": "El Deber",
-      "title": "Emprendimientos con sabor y espíritu navideño",
-      "desc": "Es tiempo de Navidad que inspira a las emprendedoras cruceñas a compartir sus talentos y tradiciones a través de sus nuevas propuestas gastronómicas elaboradas con amor y dedicación.",
-      "link": "https://eldeber.com.bo/para-ellas/emprendimientos-sabor-espiritu-navideno_1797451379",
-      "date": "2026-12-16T20:02:59Z"
+      "title": "Panamá detiene a cuatro personas por traficar aletas de tiburón hacia el mercado asiático",
+      "desc": "Durante la operación se logró la incautación de 9.725 aletas secas de tiburón, equivalentes a 900 kilogramos, y 35 kilogramos de pepino de mar. \"En conjunto, ambos cargamentos tienen un valor estimado…",
+      "link": "https://eldeber.com.bo/mundo/panama-detiene-cuatro-personas-traficar-aletas-tiburon-mercado-asiatico_1797471427",
+      "date": "2026-12-17T01:37:07Z"
     },
     {
       "source": "La Razón",
-      "title": "ASFI recibirá denuncias por estafas, pero advierte que no garantiza devolución de dinero",
-      "desc": "La entidad analizará cada caso para establecer posibles soluciones. Asoban, por su parte, pidió a los usuarios extremar precauciones\nThe post ASFI recibirá denuncias por estafas, pero advierte que no …",
-      "link": "https://larazon.bo/economia-y-empresa/2026/12/16/asfi-recibira-denuncias-por-estafas-pero-advierte-que-no-garantiza-devolucion-de-dinero/",
-      "date": "2026-12-16T20:01:20Z"
+      "title": "ABB gana 1-4 a Mineros en el Ugarte y gana terreno",
+      "desc": "Doblete de Espinoza y otro de Figueroa y Valda dieron el triunfo.\nThe post ABB gana 1-4 a Mineros en el Ugarte y gana terreno appeared first on La Razón.",
+      "link": "https://larazon.bo/marcas/2026/12/16/abb-gana-1-4-a-mineros-en-el-ugarte-y-gana-terreno/",
+      "date": "2026-12-17T01:20:34Z"
     },
     {
       "source": "El Deber",
-      "title": "Dircabi pone en subasta cuatro avionetas incautadas al narcotráfico",
-      "desc": "Dircabi destacó que por primera vez, desde 1977, se subastará avionetas. Además, próximamente se venderán los vehículos de Sebastián Marset y del exfiscal Róger Mariaca",
-      "link": "https://eldeber.com.bo/pais/dircabi-pone-subasta-cuatro-avionetas-incautadas-narcotrafico_1797450727",
-      "date": "2026-12-16T19:52:07Z"
+      "title": "ABB golea a Mineros en Potosí y da un gran paso hacia la permanencia",
+      "desc": "El conjunto paceño se impuso por 4-1 en el partido de ida del descenso indirecto y definirá la serie este domingo en Villa Ingenio.",
+      "link": "https://eldeber.com.bo/deportes/abb-golea-mineros-potosi-da-gran-paso-permanencia_1797469366",
+      "date": "2026-12-17T01:02:46Z"
+    },
+    {
+      "source": "El Deber",
+      "title": "Cae alias ‘Cachupín’, vinculado a la fuga masiva de Palmasola en 2005",
+      "desc": "La Policía indicó que el aprehendido es líder de la banda Los Cachupines y registra antecedentes por secuestro, robo agravado, robo de vehículos, favorecimiento a la evasión y narcotráfico",
+      "link": "https://eldeber.com.bo/santa-cruz/cae-alias-cachupin-vinculado-fuga-masiva-palmasola-2005_1797467966",
+      "date": "2026-12-17T00:39:26Z"
+    },
+    {
+      "source": "El Deber",
+      "title": "Morales defiende el proyecto de Ley de Inversiones y promete agilizar trámites para atraer capitales",
+      "desc": "El ministro de Economía expuso ante el Senado los mecanismos para promover la inversión nacional y extranjera, entre ellos, una ventanilla única digital y la creación de Proinversión Bolivia. Legislad…",
+      "link": "https://eldeber.com.bo/pais/morales-defiende-proyecto-ley-inversiones-promete-agilizar-tramites-atraer-capitales_1797465313",
+      "date": "2026-12-16T23:55:13Z"
     },
     {
       "source": "La Razón",
-      "title": "El Senado prevé tratar leyes de inversiones, minería y justicia hasta el viernes",
-      "desc": "Diego Ávila informó que la Cámara Alta trabajará hasta el último día de actividad legislativa antes del receso de fin de año.\nThe post El Senado prevé tratar leyes de inversiones, minería y justicia h…",
-      "link": "https://larazon.bo/nacional/2026/12/16/el-senado-preve-tratar-leyes-de-inversiones-mineria-y-justicia-hasta-el-viernes/",
-      "date": "2026-12-16T19:48:22Z"
+      "title": "Romero pide a Cancillería informe sobre embajadas y consulados",
+      "desc": "La diputada del PDC busca fiscalizar el funcionamiento de las representaciones diplomáticas y conocer si brindan atención regular a los bolivianos en el exterior.\nThe post Romero pide a Cancillería in…",
+      "link": "https://larazon.bo/nacional/2026/12/16/romero-pide-a-cancilleria-informe-sobre-embajadas-y-consulados/",
+      "date": "2026-12-16T23:48:34Z"
     },
     {
-      "source": "El Deber",
-      "title": "La Cancillería lanza una plataforma digital para trámites de bolivianos en el exterior",
-      "desc": "La herramienta, denominada Apolo, permitirá gestionar solicitudes de asistencia consular, emergencias y repatriaciones. Cancillería también amplía los servicios notariales digitales y coordina accione…",
-      "link": "https://eldeber.com.bo/pais/cancilleria-lanza-plataforma-digital-tramites-bolivianos-exterior_1797446628",
-      "date": "2026-12-16T18:43:48Z"
-    },
-    {
-      "source": "El Deber",
-      "title": "PSG derrota al Mamelodi y revalida la Copa Intercontinental",
-      "desc": "El equipo dirigido por Luis Enrique venció por 2-0 al Mamelodi Sundowns de Sudáfrica, con goles de Ferran Torres y Quentin Ndjantou. Los franceses sumaron su segundo título consecutivo y se unieron al…",
-      "link": "https://eldeber.com.bo/deportes/psg-derrota-mamelodi-revalida-copa-intercontinental_1797445337",
-      "date": "2026-12-16T18:22:17Z"
+      "source": "La Razón",
+      "title": "Marset rechaza un acuerdo con la Fiscalía de EEUU y va a juicio",
+      "desc": "El juez federal Rossie Alston advirtió al uruguayo sobre posibles consecuencias económicas por su decisión. El proceso comenzará el 11 de enero de 2027.\nThe post Marset rechaza un acuerdo con la Fisca…",
+      "link": "https://larazon.bo/nacional/2026/12/16/marset-rechaza-un-acuerdo-con-la-fiscalia-de-eeuu-y-va-a-juicio/",
+      "date": "2026-12-16T23:29:34Z"
     },
     {
       "source": "Google — Dólar Bolivia",
@@ -189,13 +196,6 @@
       "desc": "Tras haber roto la barrera de los Bs 12, el dólar baja y empieza la semana en Bs 11,91&nbsp;&nbsp;Visión 360",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbk9JMGhFM2JteVZhd2ZOcUhwclhVaGdONGJjSnFOdExDY24xNm9fUGg0Z1JVYUtvWGoxcllTWVhHd0VVaVF6UE91cl93UkJsVG5seXdJWFUwVGxFdzFyUGZTX3VIckYtLWdpcTgzWm5SVDdWM0V3NXBmLTVfR2ktdDg3QzhZWm9RSzh4cVBQVkZHMjBxZVdMbE1wdXZaT3lzcDJ0VjAwT1VLay1JMGJveTFhNjVHY2NzN2VqSnp4d1lmQmRaem9YUkJNOHZENmdGS0HSAdcBQVVfeXFMT3NIVktjdDFwY0h0ODA5NF9aZ3kwclJQWGhJeXR6LTF4WGFvRWk3MXM3dDhGWGg4NGpjWnJ2VHBTVTE3VWtjODZRdUtBMktrSkJVWnRIVU1EZ21tNzR1clA4VFdrdVJqZm8yS2pUajBBTEpOblpTQmtNNmQybDA0MC1hd3VsVkM4VTlveHRSOEhLRDZWSldPZ3FncVpRdUhZVGxKbzc2dkNJczZYZ2U0dGdNb1JXQkUzcmQzZjVJYm1LbVp0R1dWSVBvSWJlSGxBMDVqVmZ6VjQ?oc=5",
       "date": "2026-12-14T13:17:34Z"
-    },
-    {
-      "source": "Google — BCB reservas",
-      "title": "Paz dice que el país cerrará 2026 con más de $us 2.000 millones “líquidos” en reservas internacionales - El Deber",
-      "desc": "Paz dice que el país cerrará 2026 con más de $us 2.000 millones “líquidos” en reservas internacionales&nbsp;&nbsp;El Deber",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMHlLRzM0ay0tZDV2X0dxRFRMUUZxbGR4Q2ZyUW5QX0NjM1AwbjhYTDVFaThaVlcwMHZaSUVqYlgwRGJTWW1NaHpCRDlBbVRrQkVaRkVURFFkRE9Cd09LVFI1US1Mb0t5bU9pckt1aHdpSlliVWlhaE02cHprX2hXTVloUS0zOGRaR3IwRkdLQVJJLXBRUloyUzNEdE00OWhQeUFKcUVJZ0ZEUUw5a2dCTGdjSzNMNF9hNkxtc193?oc=5",
-      "date": "2026-12-13T16:55:16Z"
     },
     {
       "source": "Google — Dólar Bolivia",
@@ -247,6 +247,13 @@
       "date": "2026-11-26T08:00:00Z"
     },
     {
+      "source": "Google — BCB reservas",
+      "title": "Bolivia busca triplicar sus reservas internacionales en 2027: ¿Cómo lo logrará? - Bolivia.com",
+      "desc": "Bolivia busca triplicar sus reservas internacionales en 2027: ¿Cómo lo logrará?&nbsp;&nbsp;Bolivia.com",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSF9aaE51SFloZjN0MkloUGhIX2ZoME0yN3VlNTNPVHhBbW93VjBiWnBNYmxMT0VKN29oZVFZMnJheXB6S3VwM2dDNFZGMzZyYl9Za0lPWkJCUXdISHdQNXFDZlZPZkU0NXZ0b2FxVWtWR3BrSkNuSVJGR25CMUk0cXlRMmxOUkg5eW05U3Fvd0thbFFLa1Y4dUpuTEVUWE1ydjVxMERybHFodzZ5VTVkdWZQS0dqT3paTkJNUUZn?oc=5",
+      "date": "2026-11-25T08:00:00Z"
+    },
+    {
       "source": "Google — FMI Bolivia",
       "title": "Bolivia está cumpliendo indicadores acordados con FMI, espera desembolso en diciembre: banco central - El Nuevo Herald",
       "desc": "Bolivia está cumpliendo indicadores acordados con FMI, espera desembolso en diciembre: banco central&nbsp;&nbsp;El Nuevo Herald",
@@ -268,26 +275,19 @@
       "date": "2026-11-24T08:00:00Z"
     },
     {
-      "source": "Google — BCB reservas",
-      "title": "Banco Central de Bolivia proyecta triplicar en 2027 reservas internacionales en divisas - Correo del Sur",
-      "desc": "Banco Central de Bolivia proyecta triplicar en 2027 reservas internacionales en divisas&nbsp;&nbsp;Correo del Sur",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSkNFMmI3VGxWdE9BTHYxbV9BcTQ0SDktWDdmUi03QllhVlMxWm5xdVowQm44WjF3S1JNWnh2X3ktWGFGQTBtZGdvRzdpaW4wTGI3NDJ0LVM0dDdHWnNNM1JTTGVUY3VzR0pubXdkRzVWS3h1Y1dERC0wOUxsQU00RGRUWlZCNnppY0Fqc3c2a2hHeDZDOUFLM19iSi1oM1pRa1FyeHpmeWhEUW1aaWJvU1poSVRiakQwaW5XM1VsaW5SbDgxVnZNbUpOdWJ5U21k?oc=5",
-      "date": "2026-11-24T08:00:00Z"
-    },
-    {
       "source": "Google — Economía Bolivia",
-      "title": "BOLIVIA REDUCE LA INFLACIÓN, MULTIPLICA SUS RESERVAS Y RECUPERA CONFIANZA INTERNACIONAL EN EL PRIMER AÑO DEL GOBIERNO DE RODRIGO PAZ - MEFP",
-      "desc": "BOLIVIA REDUCE LA INFLACIÓN, MULTIPLICA SUS RESERVAS Y RECUPERA CONFIANZA INTERNACIONAL EN EL PRIMER AÑO DEL GOBIERNO DE RODRIGO PAZ&nbsp;&nbsp;MEFP",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwZEVWZmRzVERvUzZKTzFGZUlIS0swOU5URHVUV3dLOHNPOVhDWWlfQ3lYZjM0c1dmUHNVcjNHQURUSjVpZ2E2d1V4R1N5ZWFNOUZsRDBfdmVsc3M?oc=5",
-      "date": "2026-11-20T08:00:00Z"
+      "title": "Moneda boliviana es la más depreciada del mundo en 2026 frente al dólar, según Bloomberg - Economy Bolivia",
+      "desc": "Moneda boliviana es la más depreciada del mundo en 2026 frente al dólar, según Bloomberg&nbsp;&nbsp;Economy Bolivia",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRjlUbktVaWJxNHl0R0V5MXdOSms3WllVQmg2bUk5My00dU5nRjh2dlBHd3ZVUThJNXN6MzVSanA0VHFyYWxuLTBRdjZoRXpTNVQ0YUxxTnhJMXMwVTRWSmVENW5XUmp5MHZuU1d4Y0JTNFYybHpQRHFjYVNLNGJYc0FGRzYwWEpBeUdKV3phV3pCUFhxUVhVbnRPX3hRQklSRzZKUVpvdWtVeFRYb2xRMjE1bjFKclU?oc=5",
+      "date": "2026-11-24T08:00:00Z"
     }
   ],
   "prediction": {
-    "buyTomorrow": 11.85,
-    "sellTomorrow": 11.89,
-    "changeBuy": -0.01,
+    "buyTomorrow": 11.84,
+    "sellTomorrow": 11.88,
+    "changeBuy": 0.0,
     "changeSell": -0.01,
-    "trend": "baja",
+    "trend": "estable",
     "confidence": "alta",
     "basedOnDays": 7
   },
@@ -4474,8 +4474,8 @@
     },
     {
       "date": "2026-12-16",
-      "buy": 11.86,
-      "sell": 11.9
+      "buy": 11.84,
+      "sell": 11.89
     }
   ]
 }
