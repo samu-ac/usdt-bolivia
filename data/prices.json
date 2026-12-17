@@ -1,27 +1,27 @@
 {
-  "lastUpdated": "2026-12-17T04:51:57Z",
+  "lastUpdated": "2026-12-17T17:26:50Z",
   "displayDate": "jueves 17 de diciembre, 2026",
   "binance": {
-    "buy": 11.85,
+    "buy": 11.86,
     "sell": 11.91,
     "available": true,
     "source": "binance_p2p"
   },
   "eldorado": {
-    "buy": 11.91,
-    "sell": 11.8,
+    "buy": 11.89,
+    "sell": 11.81,
     "available": true,
     "source": "api_dbb_eldorado"
   },
   "takenos": {
     "buy": 12.14,
-    "sell": 11.73,
+    "sell": 11.75,
     "available": true,
     "source": "api_dbb_takenos"
   },
   "wallbit": {
-    "buy": 12.05,
-    "sell": 11.7,
+    "buy": 12.07,
+    "sell": 11.72,
     "available": true,
     "source": "api_dbb_wallbit"
   },
@@ -33,12 +33,12 @@
   },
   "bybit": {
     "buy": 11.88,
-    "sell": 11.84,
+    "sell": 11.82,
     "available": true,
     "source": "api_dbb_bybit"
   },
   "saldoar": {
-    "buy": 12.01,
+    "buy": 12.02,
     "sell": 11.69,
     "available": true,
     "source": "api_dbb_saldoar"
@@ -46,18 +46,18 @@
   "bcb": {
     "officialBuy": 11.81,
     "officialSell": 11.81,
-    "referentialBuy": 11.85,
+    "referentialBuy": 11.86,
     "referentialSell": 11.91,
     "vrdBuy": 9.79,
     "vrdSell": 10.0,
     "source": "api_dbb_officialRate",
-    "fetchedAt": "2026-12-17T04:51:50Z"
+    "fetchedAt": "2026-12-17T17:26:44Z"
   },
   "banks": [
     {
       "name": "Banco Fortaleza",
-      "buy": 11.53,
-      "sell": 12.13
+      "buy": 11.51,
+      "sell": 12.11
     },
     {
       "name": "BCP",
@@ -71,27 +71,27 @@
     },
     {
       "name": "BNB",
-      "buy": 11.03,
-      "sell": 12.13
+      "buy": 11.01,
+      "sell": 12.11
     },
     {
       "name": "Banco FIE",
-      "buy": 10.83,
-      "sell": 12.18
-    },
-    {
-      "name": "Banco Unión",
-      "buy": 10.83,
-      "sell": 12.13
-    },
-    {
-      "name": "Mercantil Santa Cruz",
-      "buy": 10.82,
-      "sell": 12.13
+      "buy": 10.81,
+      "sell": 12.16
     },
     {
       "name": "Banco Económico",
       "buy": 10.81,
+      "sell": 12.11
+    },
+    {
+      "name": "Banco Unión",
+      "buy": 10.81,
+      "sell": 12.11
+    },
+    {
+      "name": "Mercantil Santa Cruz",
+      "buy": 10.8,
       "sell": 12.11
     },
     {
@@ -108,66 +108,59 @@
   "news": [
     {
       "source": "La Razón",
-      "title": "La semana en que Bolivia discutió su futuro",
-      "desc": "El jueves 10 de diciembre en la Cámara de Diputados se votó el proyecto de Ley de Inversiones. Afuera, a pocas cuadras, una vendedora acomoda bolsas de pan sobre un mantel azul y calcula, sin calculad…",
-      "link": "https://larazon.bo/opinion/columnistas/2026/12/17/la-semana-en-que-bolivia-discutio-su-futuro/",
-      "date": "2026-12-17T04:24:34Z"
+      "title": "La Alcaldía de El Alto aclara que inhumación fue por orden de la Fiscalía",
+      "desc": "El secretario municipal Willy Tancara aclaró la actividad no es inédita. En enero de este año se inhumaron 112 cuerpos sin repercusiones.\nThe post La Alcaldía de El Alto aclara que inhumación fue por …",
+      "link": "https://larazon.bo/ciudades/2026/12/17/la-alcaldia-de-el-alto-aclara-que-inhumacion-fue-por-orden-de-la-fiscalia/",
+      "date": "2026-12-17T17:22:16Z"
     },
     {
       "source": "La Razón",
-      "title": "Fiscalía se incauta de $us 300.000 y casi Bs 1 millón en casa de hermana de Morales",
-      "desc": "El inmueble pertenece a un familiar del exdirector de la Felcn, recluido en Palmasola por el caso ROMA. \nThe post Fiscalía se incauta de $us 300.000 y casi Bs 1 millón en casa de hermana de Morales ap…",
-      "link": "https://larazon.bo/nacional/2026/12/17/fiscalia-se-incauta-de-us-300-000-y-casi-bs-1-millon-en-casa-de-hermana-de-morales/",
-      "date": "2026-12-17T04:00:02Z"
+      "title": "Paz: Aquí no hay colores políticos, hay bolivianos que se quieren sumar al esfuerzo",
+      "desc": "En su visita a Coroico, el mandatario convocó a trabajar por la recuperación del país y afirmó que los recursos públicos deben destinarse a atender las necesidades de la población.\nThe post Paz: Aquí …",
+      "link": "https://larazon.bo/nacional/2026/12/17/paz-aqui-no-hay-colores-politicos-hay-bolivianos-que-se-quieren-sumar-al-esfuerzo/",
+      "date": "2026-12-17T17:11:57Z"
+    },
+    {
+      "source": "El Deber",
+      "title": "El recuerdo de 2023: Oriente ya eliminó a Guabirá en la Sudamericana",
+      "desc": "Oriente Petrolero volverá a disputar la Copa Sudamericana en 2027 después de cuatro años y tendrá nuevamente a Guabirá como rival en la fase preliminar. En 2023, ambos equipos se enfrentaron por un bo…",
+      "link": "https://eldeber.com.bo/deportes/recuerdo-2023-oriente-elimino-guabira-sudamericana_1797526121",
+      "date": "2026-12-17T16:48:50Z"
+    },
+    {
+      "source": "El Deber",
+      "title": "Realizan peritaje balístico al vehículo del empresario atacado por pistoleros en el Urubó",
+      "desc": "La fiscal departamental, Rose María Barrientos, dirige la diligencia en el domicilio de Rafael Aguilera. La Policía y la Fiscalía investigan el caso por tentativa de asesinato.",
+      "link": "https://eldeber.com.bo/pais/realizan-peritaje-balistico-vehiculo-empresario-atacado-pistoleros-urubo_1797526010",
+      "date": "2026-12-17T16:46:50Z"
     },
     {
       "source": "La Razón",
-      "title": "Gobierno anuncia unidades especializadas contra los avasallamientos",
-      "desc": "Óscar Mario Justiniano informó que la estructura coordinará acciones con la Policía, la Fiscalía y el Órgano Judicial. El trabajo comenzará en Santa Cruz.\nThe post Gobierno anuncia unidades especializ…",
-      "link": "https://larazon.bo/nacional/2026/12/16/gobierno-anuncia-unidades-especializadas-contra-los-avasallamientos/",
-      "date": "2026-12-17T03:49:54Z"
-    },
-    {
-      "source": "La Razón",
-      "title": "Antelo ve nuevos desafíos tras la sanción de la Ley de Inversiones",
-      "desc": "El presidente de Cainco afirmó que la norma abre oportunidades, pero pidió trabajar en su reglamentación, una Proinversión ágil y un nuevo marco fiscal.\nThe post Antelo ve nuevos desafíos tras la sanc…",
-      "link": "https://larazon.bo/economia-y-empresa/2026/12/16/antelo-ve-nuevos-desafios-tras-la-sancion-de-la-ley-de-inversiones/",
-      "date": "2026-12-17T03:32:47Z"
+      "title": "Bolivia revierte tres años de déficit y logra superávit de más de $us 2.300 MM",
+      "desc": "El resultado responde al crecimiento de las exportaciones, que alcanzaron los $us 11.733 millones y superaron las importaciones, que sumaron $us 9.414 millones, según IBCE e INE\nThe post Bolivia revie…",
+      "link": "https://larazon.bo/economia-y-empresa/2026/12/17/bolivia-revierte-tres-anos-de-deficit-y-logra-superavit-de-mas-de-us-2-300-mm/",
+      "date": "2026-12-17T16:30:09Z"
     },
     {
       "source": "El Deber",
-      "title": "Diputados debaten el PGE 2027 entre críticas al gasto y diferencias con el Gobierno",
-      "desc": "El ministro de Economía defendió los objetivos del presupuesto ante el pleno; mientras que legisladores de distintas fuerzas políticas cuestionaron las prioridades de asignación de recursos y reclamar…",
-      "link": "https://eldeber.com.bo/pais/diputados-debate-pge-2027-criticas-gasto-diferencias-gobierno_1797476403",
-      "date": "2026-12-17T03:00:03Z"
+      "title": "Antelo plantea trabajar la reglamentación de la Ley de Inversiones con el sector privado",
+      "desc": "El presidente de la Cainco afirmó que la ley en cuestión abre las puertas, aunque será necesario avanzar hacia un marco fiscal que haga que invertir en Bolivia valga la pena",
+      "link": "https://eldeber.com.bo/economia/antelo-plantea-trabajar-reglamentacion-ley-inversiones-sector-privado_1797523385",
+      "date": "2026-12-17T16:03:05Z"
     },
     {
       "source": "El Deber",
-      "title": "La Ley de Inversiones supera su último trámite legislativo y pasa al Ejecutivo para su promulgación",
-      "desc": "La Cámara Alta concluyó el tratamiento del proyecto luego de aprobarlo en grande con 21 votos, más de dos tercios. A diferencia del tratamiento en grande, que ocupó toda la tarde, la revisión en detal…",
-      "link": "https://eldeber.com.bo/pais/ley-inversiones-supera-ultimo-tramite-legislativo-pasa-ejecutivo-promulgacion_1797473825",
-      "date": "2026-12-17T02:17:05Z"
+      "title": "Defensa de jueza presenta un memorial en la Fiscalía solicitando dejar sin efecto la orden de aprehensión",
+      "desc": "Piden revocar el memorándum de aprehensión para que la magistrada declare de forma voluntaria. La jueza es investigada por presunto prevaricato",
+      "link": "https://eldeber.com.bo/santa-cruz/defensa-jueza-presenta-memorial-fiscalia-solicitando-dejar-efecto-orden-aprehension_1797522013",
+      "date": "2026-12-17T15:40:13Z"
     },
     {
       "source": "El Deber",
-      "title": "Con más de dos tercios, Senado aprueba en grande la Ley de Inversiones",
-      "desc": "La propuesta del Gobierno superó los dos tercios en la Cámara Alta y ahora debe pasar a la revisión artículo por artículo. El proyecto busca atraer capital nacional y extranjero; mientras la eliminaci…",
-      "link": "https://eldeber.com.bo/pais/dos-tercios-senado-aprueba-grande-ley-inversiones_1797472654",
-      "date": "2026-12-17T01:57:34Z"
-    },
-    {
-      "source": "El Deber",
-      "title": "La producción de oro de Perú sufre una “desconcentración” en manos de pequeños mineros",
-      "desc": "El exviceministro del Ambiente y representante de CooperAcción, José de Echave, señaló cómo hace cuatro décadas eran cuatro grandes empresas quienes controlaban el 80 % de la producción de oro de Perú…",
-      "link": "https://eldeber.com.bo/mundo/produccion-oro-peru-sufre-desconcentracion-manos-pequenos-mineros_1797471727",
-      "date": "2026-12-17T01:42:07Z"
-    },
-    {
-      "source": "El Deber",
-      "title": "Panamá detiene a cuatro personas por traficar aletas de tiburón hacia el mercado asiático",
-      "desc": "Durante la operación se logró la incautación de 9.725 aletas secas de tiburón, equivalentes a 900 kilogramos, y 35 kilogramos de pepino de mar. \"En conjunto, ambos cargamentos tienen un valor estimado…",
-      "link": "https://eldeber.com.bo/mundo/panama-detiene-cuatro-personas-traficar-aletas-tiburon-mercado-asiatico_1797471427",
-      "date": "2026-12-17T01:37:07Z"
+      "title": "Cuatro días de música y 26 agrupaciones: los detalles de la boda que prepara un empresario minero",
+      "desc": "Como dato adicional, se estima que la asistencia podría alcanzar alrededor de 8.000 personas en la primera jornada, 4.000 en la segunda, otras 4.000 en la tercera y hasta 20.000 durante el cierre. Est…",
+      "link": "https://eldeber.com.bo/pais/cuatro-dias-musica-26-agrupaciones-detalles-boda-prepara-empresario-minero_1797517368",
+      "date": "2026-12-17T14:23:15Z"
     },
     {
       "source": "Google — Dólar Bolivia",
@@ -191,11 +184,25 @@
       "date": "2026-12-14T13:17:34Z"
     },
     {
+      "source": "Google — BCB reservas",
+      "title": "Paz dice que el país cerrará 2026 con más de $us 2.000 millones “líquidos” en reservas internacionales - El Deber",
+      "desc": "Paz dice que el país cerrará 2026 con más de $us 2.000 millones “líquidos” en reservas internacionales&nbsp;&nbsp;El Deber",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMHlLRzM0ay0tZDV2X0dxRFRMUUZxbGR4Q2ZyUW5QX0NjM1AwbjhYTDVFaThaVlcwMHZaSUVqYlgwRGJTWW1NaHpCRDlBbVRrQkVaRkVURFFkRE9Cd09LVFI1US1Mb0t5bU9pckt1aHdpSlliVWlhaE02cHprX2hXTVloUS0zOGRaR3IwRkdLQVJJLXBRUloyUzNEdE00OWhQeUFKcUVJZ0ZEUUw5a2dCTGdjSzNMNF9hNkxtc193?oc=5",
+      "date": "2026-12-13T16:55:16Z"
+    },
+    {
       "source": "Google — Dólar Bolivia",
       "title": "Así amanece el dólar paralelo en Bolivia este domingo 13 de diciembre - eju.tv",
       "desc": "Así amanece el dólar paralelo en Bolivia este domingo 13 de diciembre&nbsp;&nbsp;eju.tv",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZXBlMzd3VGdjcVhOY1VxNkFPT1RkNDBySEJHUFJ5WlRSZlVXWlJyWXRpVDhieXBIMVF4dVk0R3pjTTB1TDd4SWZKalVKZS1udWFwMnlaOHh0eGFEalhZVlIyVHlkTnVyYXFVM0dzRC1kMjZiRDJRRk9VSTFKTnBvR2tTRTdjMjNwWk95OVdnbmJLa0pKUENwcA?oc=5",
       "date": "2026-12-13T12:17:34Z"
+    },
+    {
+      "source": "Google — BCB reservas",
+      "title": "Reservas en divisas del BCB superan los $us 1.000 millones y se prevé segundo desembolso del FMI para la próxima semana - eju.tv",
+      "desc": "Reservas en divisas del BCB superan los $us 1.000 millones y se prevé segundo desembolso del FMI para la próxima semana&nbsp;&nbsp;eju.tv",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTjVHNkE4WWlPNHVZeFNZOWlzVkYxLXFBeHpJcFMzSWZ6Wm9oS0I4VklUWmhBaUJlTEdUT0l5bUdnSmtFWGw3R1V4YUhkSERSVGZRMFdRTC1WSkNLdGY3cUpnTFZTY1FMbnlhNnNyRmtBdjBOakRUaE1mOUZWYm5UbUpmckRGbTEwU3l2ZEt2cFV6N2taWnQxdUhrdU12UmMwckotYTlnU0R5bDRCRWdxZXcyX2tMZjlraDJtMkoyOVFXODA4YkpWRDJiczNRa202QWlrSlhHWE1YUQ?oc=5",
+      "date": "2026-12-09T15:56:25Z"
     },
     {
       "source": "Google — INE inflación",
@@ -240,13 +247,6 @@
       "date": "2026-11-26T08:00:00Z"
     },
     {
-      "source": "Google — BCB reservas",
-      "title": "Bolivia busca triplicar sus reservas internacionales en 2027: ¿Cómo lo logrará? - Bolivia.com",
-      "desc": "Bolivia busca triplicar sus reservas internacionales en 2027: ¿Cómo lo logrará?&nbsp;&nbsp;Bolivia.com",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSF9aaE51SFloZjN0MkloUGhIX2ZoME0yN3VlNTNPVHhBbW93VjBiWnBNYmxMT0VKN29oZVFZMnJheXB6S3VwM2dDNFZGMzZyYl9Za0lPWkJCUXdISHdQNXFDZlZPZkU0NXZ0b2FxVWtWR3BrSkNuSVJGR25CMUk0cXlRMmxOUkg5eW05U3Fvd0thbFFLa1Y4dUpuTEVUWE1ydjVxMERybHFodzZ5VTVkdWZQS0dqT3paTkJNUUZn?oc=5",
-      "date": "2026-11-25T08:00:00Z"
-    },
-    {
       "source": "Google — FMI Bolivia",
       "title": "Bolivia está cumpliendo indicadores acordados con FMI, espera desembolso en diciembre: banco central - El Nuevo Herald",
       "desc": "Bolivia está cumpliendo indicadores acordados con FMI, espera desembolso en diciembre: banco central&nbsp;&nbsp;El Nuevo Herald",
@@ -268,22 +268,22 @@
       "date": "2026-11-24T08:00:00Z"
     },
     {
+      "source": "Google — BCB reservas",
+      "title": "Banco Central de Bolivia proyecta triplicar en 2027 reservas internacionales en divisas - Correo del Sur",
+      "desc": "Banco Central de Bolivia proyecta triplicar en 2027 reservas internacionales en divisas&nbsp;&nbsp;Correo del Sur",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSkNFMmI3VGxWdE9BTHYxbV9BcTQ0SDktWDdmUi03QllhVlMxWm5xdVowQm44WjF3S1JNWnh2X3ktWGFGQTBtZGdvRzdpaW4wTGI3NDJ0LVM0dDdHWnNNM1JTTGVUY3VzR0pubXdkRzVWS3h1Y1dERC0wOUxsQU00RGRUWlZCNnppY0Fqc3c2a2hHeDZDOUFLM19iSi1oM1pRa1FyeHpmeWhEUW1aaWJvU1poSVRiakQwaW5XM1VsaW5SbDgxVnZNbUpOdWJ5U21k?oc=5",
+      "date": "2026-11-24T08:00:00Z"
+    },
+    {
       "source": "Google — Economía Bolivia",
       "title": "Moneda boliviana es la más depreciada del mundo en 2026 frente al dólar, según Bloomberg - Economy Bolivia",
       "desc": "Moneda boliviana es la más depreciada del mundo en 2026 frente al dólar, según Bloomberg&nbsp;&nbsp;Economy Bolivia",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRjlUbktVaWJxNHl0R0V5MXdOSms3WllVQmg2bUk5My00dU5nRjh2dlBHd3ZVUThJNXN6MzVSanA0VHFyYWxuLTBRdjZoRXpTNVQ0YUxxTnhJMXMwVTRWSmVENW5XUmp5MHZuU1d4Y0JTNFYybHpQRHFjYVNLNGJYc0FGRzYwWEpBeUdKV3phV3pCUFhxUVhVbnRPX3hRQklSRzZKUVpvdWtVeFRYb2xRMjE1bjFKclU?oc=5",
       "date": "2026-11-24T08:00:00Z"
-    },
-    {
-      "source": "Google — Economía Bolivia",
-      "title": "BOLIVIA REDUCE LA INFLACIÓN, MULTIPLICA SUS RESERVAS Y RECUPERA CONFIANZA INTERNACIONAL EN EL PRIMER AÑO DEL GOBIERNO DE RODRIGO PAZ - MEFP",
-      "desc": "BOLIVIA REDUCE LA INFLACIÓN, MULTIPLICA SUS RESERVAS Y RECUPERA CONFIANZA INTERNACIONAL EN EL PRIMER AÑO DEL GOBIERNO DE RODRIGO PAZ&nbsp;&nbsp;MEFP",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwZEVWZmRzVERvUzZKTzFGZUlIS0swOU5URHVUV3dLOHNPOVhDWWlfQ3lYZjM0c1dmUHNVcjNHQURUSjVpZ2E2d1V4R1N5ZWFNOUZsRDBfdmVsc3M?oc=5",
-      "date": "2026-11-20T08:00:00Z"
     }
   ],
   "prediction": {
-    "buyTomorrow": 11.83,
+    "buyTomorrow": 11.84,
     "sellTomorrow": 11.88,
     "changeBuy": -0.02,
     "changeSell": -0.03,
@@ -4479,7 +4479,7 @@
     },
     {
       "date": "2026-12-17",
-      "buy": 11.85,
+      "buy": 11.86,
       "sell": 11.91
     }
   ]
