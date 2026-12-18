@@ -1,27 +1,27 @@
 {
-  "lastUpdated": "2026-12-17T21:37:45Z",
+  "lastUpdated": "2026-12-18T01:04:59Z",
   "displayDate": "jueves 17 de diciembre, 2026",
   "binance": {
-    "buy": 11.84,
-    "sell": 11.88,
+    "buy": 11.86,
+    "sell": 11.89,
     "available": true,
     "source": "binance_p2p"
   },
   "eldorado": {
     "buy": 11.8,
-    "sell": 11.81,
+    "sell": 11.79,
     "available": true,
     "source": "api_dbb_eldorado"
   },
   "takenos": {
     "buy": 12.12,
-    "sell": 11.74,
+    "sell": 11.75,
     "available": true,
     "source": "api_dbb_takenos"
   },
   "wallbit": {
-    "buy": 12.06,
-    "sell": 11.71,
+    "buy": 12.07,
+    "sell": 11.72,
     "available": true,
     "source": "api_dbb_wallbit"
   },
@@ -33,12 +33,12 @@
   },
   "bybit": {
     "buy": 11.87,
-    "sell": 11.86,
+    "sell": 11.84,
     "available": true,
     "source": "api_dbb_bybit"
   },
   "saldoar": {
-    "buy": 12.01,
+    "buy": 12.0,
     "sell": 11.69,
     "available": true,
     "source": "api_dbb_saldoar"
@@ -46,12 +46,12 @@
   "bcb": {
     "officialBuy": 11.81,
     "officialSell": 11.81,
-    "referentialBuy": 11.84,
-    "referentialSell": 11.88,
+    "referentialBuy": 11.86,
+    "referentialSell": 11.89,
     "vrdBuy": 9.79,
     "vrdSell": 10.0,
     "source": "api_dbb_officialRate",
-    "fetchedAt": "2026-12-17T21:37:39Z"
+    "fetchedAt": "2026-12-18T01:04:52Z"
   },
   "banks": [
     {
@@ -107,46 +107,74 @@
   ],
   "news": [
     {
-      "source": "El Deber",
-      "title": "Santa Cruz es el departamento con más siniestralidad, las motos representan el 40% de los casos",
-      "desc": "Hasta fines de noviembre se desembolsaron Bs 123 millones para pagos en la cobertura de seguros donde 25 mil personas resultaron afectadas en un total de 20 mil eventos",
-      "link": "https://eldeber.com.bo/santa-cruz/santa-cruz-departamento-siniestralidad-motos-representan-40-casos_1797541245",
-      "date": "2026-12-17T21:00:45Z"
+      "source": "La Razón",
+      "title": "FMI aprueba segundo desembolso para Bolivia por $us 214 millones",
+      "desc": "Los recursos corresponden al acuerdo de financiamiento de $us 1.900 millones, por 36 meses. El primer giro ingresó a las reservas del país en octubre.\nThe post FMI aprueba segundo desembolso para Boli…",
+      "link": "https://larazon.bo/economia-y-empresa/2026/12/17/fmi-aprueba-segundo-desembolso-para-bolivia-por-us-214-millones/",
+      "date": "2026-12-18T00:25:52Z"
     },
     {
       "source": "El Deber",
-      "title": "Blooming salda sus deudas y espera que la FIFA levante las sanciones",
-      "desc": "La Academia cruceña desembolsó 114.730,05 dólares para cancelar las deudas con los cinco futbolistas extranjeros que habían demandado al club.",
-      "link": "https://eldeber.com.bo/deportes/blooming-salda-deudas-espera-fifa-levante-sanciones_1797540800",
-      "date": "2026-12-17T20:53:20Z"
+      "title": "Drakic y Ortiz quedan libres tras declarar por la extracción de los fósiles en Motacucito",
+      "desc": "El abogado de ambos investigadores, Juan Pablo Peña, informó que sus defendidos se acogieron a su derecho constitucional al silencio y que el fiscal Juan Carlos Méndez dispuso que continúen el proceso…",
+      "link": "https://eldeber.com.bo/santa-cruz/drakic-ortiz-quedan-libres-declarar-extraccion-fosiles-motacucito_1797552681",
+      "date": "2026-12-18T00:11:21Z"
+    },
+    {
+      "source": "El Deber",
+      "title": "FMI autoriza segundo desembolso inmediato a Bolivia de $us. 214 millones",
+      "desc": "La autorización se dio en el marco del Servicio Ampliado del FMI (SAF) y llega tras la aprobación de la Ley de Inversiones",
+      "link": "https://eldeber.com.bo/economia/fmi-autoriza-segundo-desembolso-inmediato-bolivia-us-214-millones_1797552462",
+      "date": "2026-12-18T00:07:42Z"
     },
     {
       "source": "La Razón",
-      "title": "El petróleo sube impulsado por ataques a buques en Medio Oriente",
-      "desc": "El precio del barril de Brent del mar del Norte ganó un 4,04% hasta los 89,66 dólares.\nThe post El petróleo sube impulsado por ataques a buques en Medio Oriente appeared first on La Razón.",
-      "link": "https://larazon.bo/mundo/2026/12/17/el-petroleo-sube-impulsado-por-ataques-a-buques-en-medio-oriente/",
-      "date": "2026-12-17T20:39:21Z"
+      "title": "Diputados aprueba con cambios la ley del Fiscal General y la devuelve al Senado",
+      "desc": "Requena y Claros cuestionaron la verificación de asistencia y pidieron un conteo de los legisladores presentes.\nThe post Diputados aprueba con cambios la ley del Fiscal General y la devuelve al Senado…",
+      "link": "https://larazon.bo/nacional/2026/12/17/diputados-aprueba-con-cambios-la-ley-del-fiscal-general-y-la-devuelve-al-senado/",
+      "date": "2026-12-17T23:21:52Z"
     },
     {
       "source": "El Deber",
-      "title": "Aprueban en grande el proyecto de ley para la elección del Fiscal General",
-      "desc": "El diputado Manolo Rojas, miembro de la Comisión de Justicia Plural que analizó previamente la norma, explicó que la propuesta busca consolidar una ley permanente para cada designación y establecer et…",
-      "link": "https://eldeber.com.bo/pais/aprueban-grande-proyecto-ley-eleccion-fiscal-general_1797537579",
-      "date": "2026-12-17T19:59:39Z"
+      "title": "Este viernes, el gobierno nacional promulgará la Ley de Inversiones",
+      "desc": "La norma recibió el visto bueno de ambas Cámaras del Legislativo y quedó pendiente de promulgación por parte del Ejecutivo",
+      "link": "https://eldeber.com.bo/economia/este-viernes-gobierno-nacional-promulgara-ley-inversiones_1797549686",
+      "date": "2026-12-17T23:21:26Z"
     },
     {
       "source": "El Deber",
-      "title": "Leo Egüez fue sincero: \"Yo quería que nos toque Oriente\"",
-      "desc": "El entrenador de Guabirá se mostró contento por el enfrentamiento ante el equipo refinero en la Sudamericana 2027 y anticipó dos partidos de alta intensidad, con estadios llenos en Montero y Santa Cru…",
-      "link": "https://eldeber.com.bo/deportes/leo-eguez-fue-sincero-yo-queria-nos-toque-oriente_1797536561",
-      "date": "2026-12-17T19:42:41Z"
+      "title": "Ley para elegir al nuevo Fiscal General: diputados observan la normativa y la retornan al Senado",
+      "desc": "Al inicio de la tarde de este jueves y con más de dos tercios de los votos, la Cámara de Diputados aprobó en su estación en grande, el proyecto de ley para el proceso de selección y designación del Fi…",
+      "link": "https://eldeber.com.bo/pais/ley-elegir-nuevo-fiscal-general-diputados-sancionan-normativa-observaciones-remiten-senado_1797548728",
+      "date": "2026-12-17T23:05:28Z"
+    },
+    {
+      "source": "La Razón",
+      "title": "Paz llama a dejar de lado las diferencias políticas y reivindica la diversidad del país",
+      "desc": "El mandatario afirmó que las diferencias culturales y regionales no deben convertirse en motivos de división entre bolivianos.\nThe post Paz llama a dejar de lado las diferencias políticas y reivindica…",
+      "link": "https://larazon.bo/nacional/2026/12/17/paz-llama-a-dejar-de-lado-las-diferencias-politicas-y-reivindica-la-diversidad-del-pais/",
+      "date": "2026-12-17T23:03:14Z"
     },
     {
       "source": "El Deber",
-      "title": "Seis \"testigos\" del atentado armado contra un empresario cruceño brindan su declaración en la Fiscalía",
-      "desc": "Familiares y testigos circunstanciales brindaron su declaración ante la comisión fiscal que investiga el atentado armado que sufrió un empresario el pasado lunes, 14 de diciembre, en el ingreso de un …",
-      "link": "https://eldeber.com.bo/santa-cruz/seis-testigos-atentado-armado-empresario-cruceno-brindan-declaracion-fiscalia_1797535040",
-      "date": "2026-12-17T19:17:20Z"
+      "title": "Fiscalía secuestra dos cajas fuertes en la casa de la jueza Áñez",
+      "desc": "La jueza Carla Lorena Áñez fue aprehendida este jueves, luego de presentarse en dependencias policiales, debido a que tenía una orden vigente emitida por una comisión de fiscales",
+      "link": "https://eldeber.com.bo/santa-cruz/fiscalia-secuestra-dos-cajas-fuertes-casa-jueza-anez_1797548188",
+      "date": "2026-12-17T22:56:28Z"
+    },
+    {
+      "source": "La Razón",
+      "title": "CNI reclama participación empresarial para reglamentar la Ley de Inversiones",
+      "desc": "El titular de la entidad señaló que la reglamentación de la norma será determinante para que sus disposiciones se traduzcan en nuevas inversiones\nThe post CNI reclama participación empresarial para re…",
+      "link": "https://larazon.bo/economia-y-empresa/2026/12/17/cni-reclama-participacion-empresarial-para-reglamentar-la-ley-de-inversiones/",
+      "date": "2026-12-17T22:56:11Z"
+    },
+    {
+      "source": "La Razón",
+      "title": "Oxfam alerta que derogar el impuesto a las grandes fortunas agrava el déficit fiscal",
+      "desc": "La organización pidió a la Asamblea Legislativa Plurinacional rechazar las iniciativas que buscan abrogarlo\nThe post Oxfam alerta que derogar el impuesto a las grandes fortunas agrava el déficit fisca…",
+      "link": "https://larazon.bo/economia-y-empresa/2026/12/17/oxfam-alerta-que-derogar-el-impuesto-a-las-grandes-fortunas-agrava-el-deficit-fiscal/",
+      "date": "2026-12-17T22:42:21Z"
     },
     {
       "source": "Google — Dólar Bolivia",
@@ -252,41 +280,13 @@
       "desc": "Banco Central de Bolivia proyecta triplicar en 2027 reservas internacionales en divisas&nbsp;&nbsp;Correo del Sur",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSkNFMmI3VGxWdE9BTHYxbV9BcTQ0SDktWDdmUi03QllhVlMxWm5xdVowQm44WjF3S1JNWnh2X3ktWGFGQTBtZGdvRzdpaW4wTGI3NDJ0LVM0dDdHWnNNM1JTTGVUY3VzR0pubXdkRzVWS3h1Y1dERC0wOUxsQU00RGRUWlZCNnppY0Fqc3c2a2hHeDZDOUFLM19iSi1oM1pRa1FyeHpmeWhEUW1aaWJvU1poSVRiakQwaW5XM1VsaW5SbDgxVnZNbUpOdWJ5U21k?oc=5",
       "date": "2026-11-24T08:00:00Z"
-    },
-    {
-      "source": "Google — BCB reservas",
-      "title": "Banco Central quiere triplicar las reservas en divisas para el próximo año - Erbol |",
-      "desc": "Banco Central quiere triplicar las reservas en divisas para el próximo año&nbsp;&nbsp;Erbol |",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRl9ia0pTd2JmTThGRW9nTmtwVjN1dUtxY0NxQmNXQmVaOUVnN1hxV0RtQUtCMG42TGdQdXZYMThqcWpRS1h2XzJZcWNwZ05qVnZFOUljVTl4MDFwR3lPdmsxZENXRXdIRTl1dm9zSHFsWWwwblNTcWRtX0h4RERqd3d1S1ptM2pWZEFDZ25wYWZlVGJodDgzbGhGa21qUzJydmxhaWtlOHJ2dTJBTkNOb3dMRnF2NGExSW9Z?oc=5",
-      "date": "2026-11-24T08:00:00Z"
-    },
-    {
-      "source": "Google — Economía Bolivia",
-      "title": "Moneda boliviana es la más depreciada del mundo en 2026 frente al dólar, según Bloomberg - Economy Bolivia",
-      "desc": "Moneda boliviana es la más depreciada del mundo en 2026 frente al dólar, según Bloomberg&nbsp;&nbsp;Economy Bolivia",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRjlUbktVaWJxNHl0R0V5MXdOSms3WllVQmg2bUk5My00dU5nRjh2dlBHd3ZVUThJNXN6MzVSanA0VHFyYWxuLTBRdjZoRXpTNVQ0YUxxTnhJMXMwVTRWSmVENW5XUmp5MHZuU1d4Y0JTNFYybHpQRHFjYVNLNGJYc0FGRzYwWEpBeUdKV3phV3pCUFhxUVhVbnRPX3hRQklSRzZKUVpvdWtVeFRYb2xRMjE1bjFKclU?oc=5",
-      "date": "2026-11-24T08:00:00Z"
-    },
-    {
-      "source": "Google — Economía Bolivia",
-      "title": "BOLIVIA REDUCE LA INFLACIÓN, MULTIPLICA SUS RESERVAS Y RECUPERA CONFIANZA INTERNACIONAL EN EL PRIMER AÑO DEL GOBIERNO DE RODRIGO PAZ - MEFP",
-      "desc": "BOLIVIA REDUCE LA INFLACIÓN, MULTIPLICA SUS RESERVAS Y RECUPERA CONFIANZA INTERNACIONAL EN EL PRIMER AÑO DEL GOBIERNO DE RODRIGO PAZ&nbsp;&nbsp;MEFP",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwZEVWZmRzVERvUzZKTzFGZUlIS0swOU5URHVUV3dLOHNPOVhDWWlfQ3lYZjM0c1dmUHNVcjNHQURUSjVpZ2E2d1V4R1N5ZWFNOUZsRDBfdmVsc3M?oc=5",
-      "date": "2026-11-20T08:00:00Z"
-    },
-    {
-      "source": "Google — Economía Bolivia",
-      "title": "Informe revela avances en la economía boliviana en 2026 - La Patria Bolivia",
-      "desc": "Informe revela avances en la economía boliviana en 2026&nbsp;&nbsp;La Patria Bolivia",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZW1uWFVQakRFUmk3OEVaWmItYnE4ODBuSTdYVmFOTWgwUzE1TzJqT3p3cjl0VzJ6SUNmTy1Gc0l4UXMyZkpsRnY1SUV1UW16SHNiWjBPRUJCMXVRQmxUeHA0TDdGblFuWTFxelFaR1QtVlFJSC1lS2JHcGFkYS0wMkRMMUNYaXN3VlNXY2tBX3E?oc=5",
-      "date": "2026-11-20T08:00:00Z"
     }
   ],
   "prediction": {
-    "buyTomorrow": 11.83,
+    "buyTomorrow": 11.84,
     "sellTomorrow": 11.87,
-    "changeBuy": -0.01,
-    "changeSell": -0.01,
+    "changeBuy": -0.02,
+    "changeSell": -0.02,
     "trend": "baja",
     "confidence": "alta",
     "basedOnDays": 7
@@ -4479,8 +4479,8 @@
     },
     {
       "date": "2026-12-17",
-      "buy": 11.84,
-      "sell": 11.88
+      "buy": 11.86,
+      "sell": 11.89
     }
   ]
 }
