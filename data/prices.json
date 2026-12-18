@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-18T01:04:59Z",
-  "displayDate": "jueves 17 de diciembre, 2026",
+  "lastUpdated": "2026-12-18T04:11:47Z",
+  "displayDate": "viernes 18 de diciembre, 2026",
   "binance": {
-    "buy": 11.86,
-    "sell": 11.89,
+    "buy": 11.83,
+    "sell": 11.88,
     "available": true,
     "source": "binance_p2p"
   },
@@ -15,13 +15,13 @@
   },
   "takenos": {
     "buy": 12.12,
-    "sell": 11.75,
+    "sell": 11.71,
     "available": true,
     "source": "api_dbb_takenos"
   },
   "wallbit": {
-    "buy": 12.07,
-    "sell": 11.72,
+    "buy": 12.03,
+    "sell": 11.68,
     "available": true,
     "source": "api_dbb_wallbit"
   },
@@ -32,26 +32,26 @@
     "source": "api_dbb_airtm"
   },
   "bybit": {
-    "buy": 11.87,
-    "sell": 11.84,
+    "buy": 11.88,
+    "sell": 11.82,
     "available": true,
     "source": "api_dbb_bybit"
   },
   "saldoar": {
     "buy": 12.0,
-    "sell": 11.69,
+    "sell": 11.67,
     "available": true,
     "source": "api_dbb_saldoar"
   },
   "bcb": {
-    "officialBuy": 11.81,
-    "officialSell": 11.81,
-    "referentialBuy": 11.86,
-    "referentialSell": 11.89,
+    "officialBuy": 11.75,
+    "officialSell": 11.75,
+    "referentialBuy": 11.83,
+    "referentialSell": 11.88,
     "vrdBuy": 9.79,
     "vrdSell": 10.0,
     "source": "api_dbb_officialRate",
-    "fetchedAt": "2026-12-18T01:04:52Z"
+    "fetchedAt": "2026-12-18T04:11:40Z"
   },
   "banks": [
     {
@@ -108,10 +108,80 @@
   "news": [
     {
       "source": "La Razón",
+      "title": "La diáspora política y civil boliviana, el gran tema a abordar el 2027",
+      "desc": "No nos referimos ahora al exilio político boliviano, sino más bien al fenómeno de la extraordinaria disgregación de sus fuerzas políticas, particularmente en el seno de su Parlamento, donde actualment…",
+      "link": "https://larazon.bo/voces/2026/12/18/la-diaspora-politica-y-civil-boliviana-el-gran-tema-a-abordar-el-2027/",
+      "date": "2026-12-18T04:10:52Z"
+    },
+    {
+      "source": "Google — FMI Bolivia",
+      "title": "FMI concluye revisión de programa de crédito para Bolivia y desembolsa USD 214 millones - DW.com",
+      "desc": "FMI concluye revisión de programa de crédito para Bolivia y desembolsa USD 214 millones&nbsp;&nbsp;DW.com",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcVRzXzNuYWRBZEplajV1RHh2bUFmbUVqYVA5MWhHNXJBSWJ5a2laTkFHejl2R3M0anNOYWhHeTZEM04zTWNyeUpiOE9la2toWkI3anpjSnU5SGtTUWRGRGNOZm5QYzZyU2w5YzhiVEV2X2RGVDNJUUxWbHJDcmh3U2RfbWQwTk1RZm9DSy1TR1JhMXBRVTV3YUhKMElwSXdnRXMwdUpzcEpIWlnSAasBQVVfeXFMTzg5VkoxQkFmV3VOWDk5WFp3M3VSNVlXMU5uS0pmQ0dsNUFWU2lXaV9rb0tUYk9jOGJxSjNmTlpZTk5FUFd6clNvcUFBRF9Kb3paMVZfRDUxXzVJR2pJMTNQLXVPV19PRXI5ZEFUaFVjTTNGOGR6bjJQcWExVVVzVDJmbm9KUklZaGFaNmNnTkhXZXJLNDdidHNQdEZXb0xCTWpFMEliWVVYamdn?oc=5",
+      "date": "2026-12-18T04:07:30Z"
+    },
+    {
+      "source": "Google — FMI Bolivia",
+      "title": "FMI anuncia segundo desembolso inmediato de $us 214 millones para Bolivia - ABI - Agencia Boliviana de Información",
+      "desc": "FMI anuncia segundo desembolso inmediato de $us 214 millones para Bolivia&nbsp;&nbsp;ABI - Agencia Boliviana de Información",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSWZ5M0o4TUd0aEdaZktpUm9Cczg0WGtOZ0dQOUsxekN4aWdqeHIzWFE5NzRTY2x6RXd6eFdRT3NmYTJNY1ZwRmZpYl9WTlZtX0dYeUx3aU1ZeTcwbXdWSFFmVDVYNDl0X1Y4ZTlXcEtoUG5KbDVYa3hHS1FSUE5XcG1WWkw5TWZ0VkFmUTQyMV90UQ?oc=5",
+      "date": "2026-12-18T03:19:57Z"
+    },
+    {
+      "source": "La Razón",
+      "title": "Gobierno acelerará reglamentación de la Ley de Inversiones tras su promulgación",
+      "desc": "José Luis Gálvez afirmó que los equipos técnicos adelantaron parte del trabajo para poner en marcha Proinversión Bolivia\nThe post Gobierno acelerará reglamentación de la Ley de Inversiones tras su pro…",
+      "link": "https://larazon.bo/economia-y-empresa/2026/12/17/gobierno-acelerara-reglamentacion-de-la-ley-de-inversiones-tras-su-promulgacion/",
+      "date": "2026-12-18T03:16:12Z"
+    },
+    {
+      "source": "El Deber",
+      "title": "\"Volvemos a tener superávit comercial\", reacciona el presidente Paz",
+      "desc": "El Instituto Boliviano de Comercio Exterior (IBCE) reportó que Bolivia volverá a cerrar una gestión con superávit comercial, que supera los $us 2.300 millones, después de tres años consecutivos de déf…",
+      "link": "https://eldeber.com.bo/economia/volvemos-tener-superavit-comercial-reacciona-presidente-paz_1797560598",
+      "date": "2026-12-18T02:23:18Z"
+    },
+    {
+      "source": "El Deber",
+      "title": "Fujimori suma la segunda dimisión dentro de su gabinete en cuatro meses de mandato en Perú",
+      "desc": "La directora del programa social Juntos, Never Miranda, confirmó al Canal N la renuncia de la ministra y adujo \"motivos personales\". \"Nos ha pedido que redoblemos esfuerzos, continuemos la linea, y, s…",
+      "link": "https://eldeber.com.bo/mundo/fujimori-suma-segunda-dimision-dentro-gabinete-cuatro-meses-mandato-peru_1797557030",
+      "date": "2026-12-18T01:23:50Z"
+    },
+    {
+      "source": "Google — FMI Bolivia",
+      "title": "FMI aprueba nuevo desembolso de $us 214 millones para Bolivia y pronóstica contracción del 3 % este año - ANF Agencia de Noticias Fides Bolivia",
+      "desc": "FMI aprueba nuevo desembolso de $us 214 millones para Bolivia y pronóstica contracción del 3 % este año&nbsp;&nbsp;ANF Agencia de Noticias Fides Bolivia",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeFZiZDRmVUhHSmUzUEhGUlRoMHFmQm1pVk9RNkdwUHlrV0N3c1RaZ2dCMm5vWnFZTV9XNWlUbjJTQ1VObVk4elJhT3JiN21NRVlBMDROVDZXTXZ0RG5rMGhzVGN1RlZxaUpQR3ZKWUs2T1E0bnRJLVRJMEVSQnVPYzBEeFM3WU1rQmlNbllaT0dqdWRrNzJuQms2eGl2d3Vsb0w1blhzMnNib1A5WWxQVWhGakJIRTNDc0ZPNUxLWVVGNl9WYmVpSGZ6MnVvNXBpdEM2NmJB?oc=5",
+      "date": "2026-12-18T01:17:00Z"
+    },
+    {
+      "source": "Google — FMI Bolivia",
+      "title": "FMI autoriza segundo desembolso para Bolivia de $us 214 millones - La Patria Bolivia",
+      "desc": "FMI autoriza segundo desembolso para Bolivia de $us 214 millones&nbsp;&nbsp;La Patria Bolivia",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOM3ZfaktrNzNzUDZuVVVBMHRwVVA4SlJCRS1fYlZEYzIydXNMY1RiUWpxNVBDcS1BQTNPeGRUOEU2c1NNX0d6S2U4MnlIS0V5UVVCN0N6a1Q3VldBaHhDWk1pbWw1WTRsSDNocGR1Yld4blNSc3VYT3JwaG9IV2l6d1hQcDBFc2E1ejZ5RXhKLUduZVMtV09xNGp6bw?oc=5",
+      "date": "2026-12-18T01:08:53Z"
+    },
+    {
+      "source": "El Deber",
+      "title": "Jueza Áñez interpone una acción de libertad contra la fiscal Departamental de Santa Cruz",
+      "desc": "La audiencia se realizará este viernes, a las 8:15, en el Palacio de Justicia de Santa Cruz. La juzgadora denuncia la vulneración de sus derechos y niega haber ordenado la liberación de cuatro brasile…",
+      "link": "https://eldeber.com.bo/santa-cruz/jueza-anez-interpone-accion-libertad-fiscal-departamental-santa-cruz_1797556089",
+      "date": "2026-12-18T01:08:09Z"
+    },
+    {
+      "source": "La Razón",
       "title": "FMI aprueba segundo desembolso para Bolivia por $us 214 millones",
       "desc": "Los recursos corresponden al acuerdo de financiamiento de $us 1.900 millones, por 36 meses. El primer giro ingresó a las reservas del país en octubre.\nThe post FMI aprueba segundo desembolso para Boli…",
       "link": "https://larazon.bo/economia-y-empresa/2026/12/17/fmi-aprueba-segundo-desembolso-para-bolivia-por-us-214-millones/",
       "date": "2026-12-18T00:25:52Z"
+    },
+    {
+      "source": "Google — FMI Bolivia",
+      "title": "FMI aprueba desembolso “inmediato” de $us 214 millones para Bolivia luego de una primera revisión del acuerdo - eju.tv",
+      "desc": "FMI aprueba desembolso “inmediato” de $us 214 millones para Bolivia luego de una primera revisión del acuerdo&nbsp;&nbsp;eju.tv",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQTlctSU1vSk5RbkNEeGc2NUFhUDIxUUFaTGJfWFFNcm5iYjg3Z0pvaTQ4OXQ2ZW9IdG1mRTZKQm9MTlJURWMyM0V6NElfM0lNSy14Y0s1dVpqZGY4azlKOTNwdnBpZ0IybXpvTm9VSGlOaTZHTWNBMnpOcEFSNGgxc0JrZTNlOFExWFpjbmdwMmFfcHl3UVlXUEwyaTZvQWR0b1ZpMURWbkpIakRCY1VraG5LblRJbmhMZW5VcVQyRzk5UkxPZ1JqZDJB?oc=5",
+      "date": "2026-12-18T00:23:24Z"
     },
     {
       "source": "El Deber",
@@ -122,7 +192,7 @@
     },
     {
       "source": "El Deber",
-      "title": "FMI autoriza segundo desembolso inmediato a Bolivia de $us. 214 millones",
+      "title": "FMI autoriza segundo desembolso inmediato a Bolivia de $us 214 millones",
       "desc": "La autorización se dio en el marco del Servicio Ampliado del FMI (SAF) y llega tras la aprobación de la Ley de Inversiones",
       "link": "https://eldeber.com.bo/economia/fmi-autoriza-segundo-desembolso-inmediato-bolivia-us-214-millones_1797552462",
       "date": "2026-12-18T00:07:42Z"
@@ -133,48 +203,6 @@
       "desc": "Requena y Claros cuestionaron la verificación de asistencia y pidieron un conteo de los legisladores presentes.\nThe post Diputados aprueba con cambios la ley del Fiscal General y la devuelve al Senado…",
       "link": "https://larazon.bo/nacional/2026/12/17/diputados-aprueba-con-cambios-la-ley-del-fiscal-general-y-la-devuelve-al-senado/",
       "date": "2026-12-17T23:21:52Z"
-    },
-    {
-      "source": "El Deber",
-      "title": "Este viernes, el gobierno nacional promulgará la Ley de Inversiones",
-      "desc": "La norma recibió el visto bueno de ambas Cámaras del Legislativo y quedó pendiente de promulgación por parte del Ejecutivo",
-      "link": "https://eldeber.com.bo/economia/este-viernes-gobierno-nacional-promulgara-ley-inversiones_1797549686",
-      "date": "2026-12-17T23:21:26Z"
-    },
-    {
-      "source": "El Deber",
-      "title": "Ley para elegir al nuevo Fiscal General: diputados observan la normativa y la retornan al Senado",
-      "desc": "Al inicio de la tarde de este jueves y con más de dos tercios de los votos, la Cámara de Diputados aprobó en su estación en grande, el proyecto de ley para el proceso de selección y designación del Fi…",
-      "link": "https://eldeber.com.bo/pais/ley-elegir-nuevo-fiscal-general-diputados-sancionan-normativa-observaciones-remiten-senado_1797548728",
-      "date": "2026-12-17T23:05:28Z"
-    },
-    {
-      "source": "La Razón",
-      "title": "Paz llama a dejar de lado las diferencias políticas y reivindica la diversidad del país",
-      "desc": "El mandatario afirmó que las diferencias culturales y regionales no deben convertirse en motivos de división entre bolivianos.\nThe post Paz llama a dejar de lado las diferencias políticas y reivindica…",
-      "link": "https://larazon.bo/nacional/2026/12/17/paz-llama-a-dejar-de-lado-las-diferencias-politicas-y-reivindica-la-diversidad-del-pais/",
-      "date": "2026-12-17T23:03:14Z"
-    },
-    {
-      "source": "El Deber",
-      "title": "Fiscalía secuestra dos cajas fuertes en la casa de la jueza Áñez",
-      "desc": "La jueza Carla Lorena Áñez fue aprehendida este jueves, luego de presentarse en dependencias policiales, debido a que tenía una orden vigente emitida por una comisión de fiscales",
-      "link": "https://eldeber.com.bo/santa-cruz/fiscalia-secuestra-dos-cajas-fuertes-casa-jueza-anez_1797548188",
-      "date": "2026-12-17T22:56:28Z"
-    },
-    {
-      "source": "La Razón",
-      "title": "CNI reclama participación empresarial para reglamentar la Ley de Inversiones",
-      "desc": "El titular de la entidad señaló que la reglamentación de la norma será determinante para que sus disposiciones se traduzcan en nuevas inversiones\nThe post CNI reclama participación empresarial para re…",
-      "link": "https://larazon.bo/economia-y-empresa/2026/12/17/cni-reclama-participacion-empresarial-para-reglamentar-la-ley-de-inversiones/",
-      "date": "2026-12-17T22:56:11Z"
-    },
-    {
-      "source": "La Razón",
-      "title": "Oxfam alerta que derogar el impuesto a las grandes fortunas agrava el déficit fiscal",
-      "desc": "La organización pidió a la Asamblea Legislativa Plurinacional rechazar las iniciativas que buscan abrogarlo\nThe post Oxfam alerta que derogar el impuesto a las grandes fortunas agrava el déficit fisca…",
-      "link": "https://larazon.bo/economia-y-empresa/2026/12/17/oxfam-alerta-que-derogar-el-impuesto-a-las-grandes-fortunas-agrava-el-deficit-fiscal/",
-      "date": "2026-12-17T22:42:21Z"
     },
     {
       "source": "Google — Dólar Bolivia",
@@ -226,41 +254,6 @@
       "date": "2026-12-03T08:00:00Z"
     },
     {
-      "source": "Google — FMI Bolivia",
-      "title": "Bolivia espera un segundo desembolso del FMI tras superar la primera evaluación - Bolivia.com",
-      "desc": "Bolivia espera un segundo desembolso del FMI tras superar la primera evaluación&nbsp;&nbsp;Bolivia.com",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONS1GcTc4NkdTd2FXMHNLcTNxYVdBcGVFaWJpa3NYZjFHNmhjTkJDM05ZdzZKWUVwZGhBNXNZU0tkY1VJSGJDQVBOY3h2Z1I3Tkc4NXdLUEtESU5mREN1V2RnN0lUODc1ZlRuOVY4bWVSUlhDa29WRUlYVnUwVlM4cEl5a0YtNmdRdC0zN1dHLWtVNDNpUnFpajUtZ0dzY2Q3dUx3WnJPZkl2S0gtUGtabGJYcGgxRU02WHNCUWFUX1o?oc=5",
-      "date": "2026-11-27T08:00:00Z"
-    },
-    {
-      "source": "Google — FMI Bolivia",
-      "title": "FMI DESTACA LOS AVANCES ECONÓMICOS DE BOLIVIA Y ALCANZA ACUERDO TÉCNICO QUE ABRE PASO A UN DESEMBOLSO DE $US 212 MILLONES | MEFP - MEFP",
-      "desc": "FMI DESTACA LOS AVANCES ECONÓMICOS DE BOLIVIA Y ALCANZA ACUERDO TÉCNICO QUE ABRE PASO A UN DESEMBOLSO DE $US 212 MILLONES | MEFP&nbsp;&nbsp;MEFP",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zMk1qVUZ5NHR2OEdjT2stWk8xZ1hmM3ZVNVlMNFhPams4dHlyVlZUYzc3a0I4ZDdnYllIM3lqQ3VNMEN6cGZIOVJKM19KVTJ6bnlqblhoZ2lJMGs?oc=5",
-      "date": "2026-11-26T08:00:00Z"
-    },
-    {
-      "source": "Google — FMI Bolivia",
-      "title": "Bolivia accedió a un segundo desembolso del FMI por USD 212 millones y buscará impulsar la reactivación productiva - Infobae",
-      "desc": "Bolivia accedió a un segundo desembolso del FMI por USD 212 millones y buscará impulsar la reactivación productiva&nbsp;&nbsp;Infobae",
-      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPUS1BdExqb3Y1QlZuZE8yejdZTEJUMFUyazg3RFA5ZTNHZGtGdmg1QTBJcWotWG9rNlpScDZTSHE3c2hRYU5BakphMnBsRGo4d1pTaGs4djhLNEowdmJtWmRLaUZaTFc4NXdTcllxTWF4cXAyMTZNcUE2M2lTTTRUQ2JRN05iemV5UjZubWhvSkljR2tYcmZsUnVEYkROUGxJaG1hZEtTVmIxWC1JbnBQQ2I1WUdFbWZTYUxjY2RRYm41YUszNzVnemZlYWtXdm11Uzh1TENmWjVOZWxkNGtPMndINVpIRmQtUVVtSlJ6T1lUNi13VE14eF9jaEN5Ylk1MVl30gGeAkFVX3lxTE1WRkt1RnktTzBlRWNCT2IydUU5UWNOZHd5eC1qZDhZYUtkSVA0cGdncGRLeFF0Mzg1NlVyMGhRdnlNSXpSODJiQ0RaaHNCbzZ0aVZ3bHUzY2tWc2ZscldDQWJMU1dWMkNyZ3UyWVZqNEdSNHQ5bmxYczR1VzFISUE0RFpiZE5abHJBOFpwbUhjcUN0NjB5UHRtdDd0M1h3WUFfRmN5Tl9jZmNReHkxbzJQZkotUFh3bWt6MHBnbnlyS2hPd1FhOWFDYWV3bWtYTC0zYUJ1aHZaV19KYnFuRGtYM1ZvejZFTlpZZmRYa256Nmp2aHBxVlpSZkVhYUhaSXJlOXRnNGlYNm1idVJFV2pqMVhPWFF4YWItUDgyMUE?oc=5",
-      "date": "2026-11-26T08:00:00Z"
-    },
-    {
-      "source": "Google — FMI Bolivia",
-      "title": "Bolivia accederá al segundo desembolso de $us 212 millones del FMI tras superar primera revisión - Opinión Bolivia",
-      "desc": "Bolivia accederá al segundo desembolso de $us 212 millones del FMI tras superar primera revisión&nbsp;&nbsp;Opinión Bolivia",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcmNVdkhVT1V2c3h6SEltMjJCUVM5Tk9zeXV0Nno4YWhaLXNhc1ZvQ01nNGJ6MjBCZmZZSXVoOWhvVVBoQmRFYnNObjJmeWtHX3liU1BFcVhJNFN3bmVSajhqbU50SWdNTEdWYk91VTNQYzFiOGtBS2hzR0hwR0hMcjluaGMxY19pT2lhbml6cHY5Zy1YQ2F2dGZ6aFhVemd0OFI4VE9LNWR4QTA4M204V2k1a1lVd0kyeTZOYkxVQkpuM0pIQnpKaWNPM3JnZGd0MEhNTNIB2gFBVV95cUxQSUNsMjdrS3ozWGhZY2RDeVNveTU0UGdRTy1BWVlsMFFRdHFwYktvTUVXYzcwNUJZNEFId3lTanAzbm12Y1h4Y0lmQjZwT3k3UnVXVldfY3F4azlwYzM4a2h0Nk1WSlA4Sy1mVF9RSmVWU0o5SEQtazdycW83elFFTGYtVGdyLWdKdW9VV3d0X3owVUlXeHJvbkRZNkVKVHk4VVJJRjJFbFRRVXFsTTBpS2llMXl2MGhvTXAwMGFKX29JWDFfZDFrVlZxejZUWjlqbjNqR0U2cV9DZw?oc=5",
-      "date": "2026-11-26T08:00:00Z"
-    },
-    {
-      "source": "Google — FMI Bolivia",
-      "title": "Bolivia está cumpliendo indicadores acordados con FMI, espera desembolso en diciembre: banco central - El Nuevo Herald",
-      "desc": "Bolivia está cumpliendo indicadores acordados con FMI, espera desembolso en diciembre: banco central&nbsp;&nbsp;El Nuevo Herald",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUUFOc1ItZW54b3pyQjVvWGN4T1dNQnJaR2FwZFE2S3A2NktlT2psek1tY2IyQ2JmVTdEcVdMS01JVy11SE03blRaU0Y1UXJVRF9kZzhuRk1BeGxpV2Z6ZlZUWFF3RklOU1JGc29fZzlGUV9PdDY3djFWVThIRlVYTA?oc=5",
-      "date": "2026-11-24T16:52:10Z"
-    },
-    {
       "source": "Google — Dólar Bolivia",
       "title": "Moneda boliviana es la más depreciada del mundo frente al dólar en 2026 y estas son las razones - Bloomberg Línea",
       "desc": "Moneda boliviana es la más depreciada del mundo frente al dólar en 2026 y estas son las razones&nbsp;&nbsp;Bloomberg Línea",
@@ -280,13 +273,20 @@
       "desc": "Banco Central de Bolivia proyecta triplicar en 2027 reservas internacionales en divisas&nbsp;&nbsp;Correo del Sur",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSkNFMmI3VGxWdE9BTHYxbV9BcTQ0SDktWDdmUi03QllhVlMxWm5xdVowQm44WjF3S1JNWnh2X3ktWGFGQTBtZGdvRzdpaW4wTGI3NDJ0LVM0dDdHWnNNM1JTTGVUY3VzR0pubXdkRzVWS3h1Y1dERC0wOUxsQU00RGRUWlZCNnppY0Fqc3c2a2hHeDZDOUFLM19iSi1oM1pRa1FyeHpmeWhEUW1aaWJvU1poSVRiakQwaW5XM1VsaW5SbDgxVnZNbUpOdWJ5U21k?oc=5",
       "date": "2026-11-24T08:00:00Z"
+    },
+    {
+      "source": "Google — BCB reservas",
+      "title": "Banco Central quiere triplicar las reservas en divisas para el próximo año - Erbol |",
+      "desc": "Banco Central quiere triplicar las reservas en divisas para el próximo año&nbsp;&nbsp;Erbol |",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRl9ia0pTd2JmTThGRW9nTmtwVjN1dUtxY0NxQmNXQmVaOUVnN1hxV0RtQUtCMG42TGdQdXZYMThqcWpRS1h2XzJZcWNwZ05qVnZFOUljVTl4MDFwR3lPdmsxZENXRXdIRTl1dm9zSHFsWWwwblNTcWRtX0h4RERqd3d1S1ptM2pWZEFDZ25wYWZlVGJodDgzbGhGa21qUzJydmxhaWtlOHJ2dTJBTkNOb3dMRnF2NGExSW9Z?oc=5",
+      "date": "2026-11-24T08:00:00Z"
     }
   ],
   "prediction": {
-    "buyTomorrow": 11.84,
-    "sellTomorrow": 11.87,
+    "buyTomorrow": 11.81,
+    "sellTomorrow": 11.85,
     "changeBuy": -0.02,
-    "changeSell": -0.02,
+    "changeSell": -0.03,
     "trend": "baja",
     "confidence": "alta",
     "basedOnDays": 7
@@ -4481,6 +4481,11 @@
       "date": "2026-12-17",
       "buy": 11.86,
       "sell": 11.89
+    },
+    {
+      "date": "2026-12-18",
+      "buy": 11.83,
+      "sell": 11.88
     }
   ]
 }
