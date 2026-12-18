@@ -1,27 +1,27 @@
 {
-  "lastUpdated": "2026-12-18T17:06:31Z",
+  "lastUpdated": "2026-12-18T21:26:01Z",
   "displayDate": "viernes 18 de diciembre, 2026",
   "binance": {
-    "buy": 11.84,
-    "sell": 11.89,
+    "buy": 11.85,
+    "sell": 11.9,
     "available": true,
     "source": "binance_p2p"
   },
   "eldorado": {
-    "buy": 11.89,
-    "sell": 11.8,
+    "buy": 11.85,
+    "sell": 11.81,
     "available": true,
     "source": "api_dbb_eldorado"
   },
   "takenos": {
-    "buy": 12.12,
-    "sell": 11.73,
+    "buy": 12.14,
+    "sell": 11.74,
     "available": true,
     "source": "api_dbb_takenos"
   },
   "wallbit": {
-    "buy": 12.05,
-    "sell": 11.7,
+    "buy": 12.06,
+    "sell": 11.71,
     "available": true,
     "source": "api_dbb_wallbit"
   },
@@ -32,26 +32,26 @@
     "source": "api_dbb_airtm"
   },
   "bybit": {
-    "buy": 11.87,
+    "buy": 11.88,
     "sell": 11.86,
     "available": true,
     "source": "api_dbb_bybit"
   },
   "saldoar": {
-    "buy": 11.99,
-    "sell": 11.67,
+    "buy": 12.01,
+    "sell": 11.68,
     "available": true,
     "source": "api_dbb_saldoar"
   },
   "bcb": {
     "officialBuy": 11.75,
     "officialSell": 11.75,
-    "referentialBuy": 11.84,
-    "referentialSell": 11.89,
+    "referentialBuy": 11.85,
+    "referentialSell": 11.9,
     "vrdBuy": 9.79,
     "vrdSell": 10.0,
     "source": "api_dbb_officialRate",
-    "fetchedAt": "2026-12-18T17:06:26Z"
+    "fetchedAt": "2026-12-18T21:25:55Z"
   },
   "banks": [
     {
@@ -108,52 +108,73 @@
   "news": [
     {
       "source": "La Razón",
-      "title": "Kast reforma su gabinete por estancamiento económico en Chile",
-      "desc": "El Banco Central prevé para este año una contracción del 0,5% del PIB de Chile\nThe post Kast reforma su gabinete por estancamiento económico en Chile appeared first on La Razón.",
-      "link": "https://larazon.bo/mundo/2026/12/18/kast-reforma-su-gabinete-por-estancamiento-economico-en-chile/",
-      "date": "2026-12-18T16:50:15Z"
-    },
-    {
-      "source": "El Deber",
-      "title": "La Ley de Inversiones tardaría hasta tres años en mostrar resultados concretos en Bolivia, según viceministro",
-      "desc": "El Gobierno prevé que las primeras señales de llegada de capitales se perciban en seis a ocho meses.",
-      "link": "https://eldeber.com.bo/pais/ley-inversiones-tardara-tres-anos-mostrar-resultados-concretos-bolivia_1797612192",
-      "date": "2026-12-18T16:43:12Z"
+      "title": "Pachacute pide informe sobre el presupuesto de la oficina de la primera dama",
+      "desc": "La senadora cuestionó que la dependencia reciba más de Bs 8 millones. Comparó el monto con la Vicepresidencia y criticó el discurso de austeridad del Gobierno.\nThe post Pachacute pide informe sobre el…",
+      "link": "https://larazon.bo/nacional/2026/12/18/pachacute-pide-informe-sobre-el-presupuesto-de-la-oficina-de-la-primera-dama/",
+      "date": "2026-12-18T21:19:46Z"
     },
     {
       "source": "La Razón",
-      "title": "BCB prevé $us 1.500 MM en reservas líquidas, por debajo de la proyección de Economía",
-      "desc": "Mientras el ministro Christian Morales anticipó que el país superará los $us 2.000 millones, el titular del ente emisor estimó que el saldo rondará los $us 1.500 millones\nThe post BCB prevé $us 1.500 …",
-      "link": "https://larazon.bo/economia-y-empresa/2026/12/18/bcb-preve-us-1-500-mm-en-reservas-liquidas-por-debajo-de-la-proyeccion-de-economia/",
-      "date": "2026-12-18T16:36:50Z"
+      "title": "Legisladores cuestionan a Urioste por falta de avances en casos que involucran al Gobierno",
+      "desc": "Los asambleístas José Sánchez y Gabriel Corvera denuncian una investigación selectiva a dos semanas de que concluya el interinato del fiscal general del Estado.\nThe post Legisladores cuestionan a Urio…",
+      "link": "https://larazon.bo/nacional/2026/12/18/legisladores-cuestionan-a-urioste-por-falta-de-avances-en-casos-que-involucran-al-gobierno/",
+      "date": "2026-12-18T20:55:18Z"
     },
     {
       "source": "La Razón",
-      "title": "Senado sanciona crédito de $us 500 MM del BID",
-      "desc": "La Cámara de Senadores sancionó este viernes un crédito de hasta $us 500 millones del Banco Interamericano de Desarrollo (BID), destinado al Programa de Apoyo a la Estabilidad Macroeconómica y Fiscal …",
-      "link": "https://larazon.bo/economia-y-empresa/2026/12/18/senado-sanciona-credito-de-us-500-mm-del-bid/",
-      "date": "2026-12-18T16:16:44Z"
+      "title": "Precios del petróleo se cierran dispares por riesgos geopolíticos",
+      "desc": "El precio del barril de Brent del mar del Norte subió un 0,40% hasta los 90,02 dólares.\nThe post Precios del petróleo se cierran dispares por riesgos geopolíticos appeared first on La Razón.",
+      "link": "https://larazon.bo/mundo/2026/12/18/precios-del-petroleo-se-cierran-dispares-por-riesgos-geopoliticos/",
+      "date": "2026-12-18T20:52:25Z"
     },
     {
       "source": "El Deber",
-      "title": "YPFB busca financiar con la banca privada la importación de crudo para sus refinerías",
-      "desc": "Sebastián Daroca anunció la incorporación de nuevos proveedores, alternativas logísticas y entidades financieras al modelo de abastecimiento. La estatal busca que sus refinerías compren petróleo, lo p…",
-      "link": "https://eldeber.com.bo/economia/ypfb-busca-financiar-banca-privada-importacion-crudo-refinerias_1797610464",
-      "date": "2026-12-18T16:14:24Z"
+      "title": "Paz promete reglas claras a los inversionistas y advierte que los departamentos que bloqueen tendrán menos inversión",
+      "desc": "El mandatario cuestionó que durante anteriores gobiernos se rompieran contratos y se sometiera a chantajes a quienes llegaban al país a invertir. Aseguró que la nueva Ley de Inversiones busca garantiz…",
+      "link": "https://eldeber.com.bo/pais/paz-promete-reglas-claras-inversionistas-advierte-departamentos-bloqueen-tendran-menos-inversion_1797626708",
+      "date": "2026-12-18T20:45:39Z"
+    },
+    {
+      "source": "La Razón",
+      "title": "Olivo advierte que el IGF puede desincentivar inversiones de gran escala",
+      "desc": "A su juicio, esta situación puede restar atractivo a los proyectos de gran dimensión, precisamente aquellos que el país busca captar para dinamizar la actividad económica\nThe post Olivo advierte que e…",
+      "link": "https://larazon.bo/lr-article/2026/12/18/olivo-advierte-que-el-igf-puede-desincentivar-inversiones-de-gran-escala/",
+      "date": "2026-12-18T20:39:03Z"
     },
     {
       "source": "El Deber",
-      "title": "YPFB Refinación anuncia importación de crudo para producir combustibles y venderlos sin subvención",
-      "desc": "La estatal busca abastecer sus refinerías con petróleo importado ante la caída de la producción nacional. El nuevo modelo contempla comercializar los derivados a precios de mercado y reducir la compra…",
-      "link": "https://eldeber.com.bo/economia/ypfb-refinacion-anuncia-importacion-crudo-producir-combustibles-venderlos-subvencion_1797607120",
-      "date": "2026-12-18T15:18:40Z"
+      "title": "Industriales: “Hoy tenemos aprobada la Ley de Inversiones, mañana tenemos que tener un país libre de bloqueos\"",
+      "desc": "A su turno, el ministro Morales resaltó que el rumbo de la economía está mejorando, pues las reservas internacionales superan los $us 1.000 millones, después de haber recibido solamente 52 millones cu…",
+      "link": "https://eldeber.com.bo/la-paz/industriales-hoy-tenemos-aprobada-ley-inversiones-manana-tenemos-tener-pais-libre-bloqueos_1797624809",
+      "date": "2026-12-18T20:13:29Z"
+    },
+    {
+      "source": "Google — FMI Bolivia",
+      "title": "Bolivia recibe un nuevo desembolso del FMI por 214 millones de dólares - Infobae",
+      "desc": "Bolivia recibe un nuevo desembolso del FMI por 214 millones de dólares&nbsp;&nbsp;Infobae",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdjdONGVpMDNuY2k4OFNJb3d3RVB3dXgtcGJYSXVSb3F0NWUxT2x6dmN0a1g2ajExYTdERlF6eU42U2JLVjBaQnVTNFk5Sm40VWFJTnlCTFphQnNsVDdjeFY0dHJqaE15UnNyTlJtWFZObmU4dVo5NWN0aEk1Ymw3T2dJb2tXdzRUVGVoX0VjZ09qTDc0RFo4dzNoNFV6X0tKcnU4d3YydXJJM1JRcnJVbHMxOHpPWGZ1ek9GOUExRk7SAdsBQVVfeXFMT1Y1V3I4SmtDNGVpNU5UdE9kRHJqaGhyX3NXSTFqMFJIZ1JCVHVYZkZ0MnptTk9hUURhblZaTzJhRnE1R1NaSXlpREVoT21VRm9oMHQ4Z0JJeXZTOXBNaFBFdnE4YW1IR3ZJR3V4M2h2YXY2MTY0MEJYaXNPR3dTQzhITFNvcTVXV3ZpTU11RDg5S1ZLbm40TVhrUWlRTi1JXzItemlwWmtXUV9Lb0ZKTU04UFBoMnJzSkE4amFURVRiSWd5SWNWdWdQUlhNcFU2ZjIwM242SjFiMjYw?oc=5",
+      "date": "2026-12-18T19:17:00Z"
     },
     {
       "source": "El Deber",
-      "title": "Paz apuesta a reactivar la economía con recursos del FMI y la Ley de Inversiones",
-      "desc": "El mandatario destacó la aprobación de $us 214 millones tras la primera revisión del programa con el organismo internacional y agradeció a los legisladores por la sanción de la nueva normativa.",
-      "link": "https://eldeber.com.bo/economia/paz-apuesta-reactivar-economia-recursos-fmi-ley-inversiones_1797606029",
-      "date": "2026-12-18T15:00:29Z"
+      "title": "Suman a 23 los aprehendidos vinculados al rescate frustrado del líder criminal Junior de Almeida",
+      "desc": "Seis brasileños y un boliviano, son los últimos sujetos capturados en Santa Cruz, sindicados de formar parte del grupo armado que irrumpió una clínica en busca de rescatar al líder criminal denominado…",
+      "link": "https://eldeber.com.bo/santa-cruz/suman-23-aprehendidos-vinculados-rescate-frustrado-lider-criminal-junior-almeida_1797620770",
+      "date": "2026-12-18T19:06:10Z"
+    },
+    {
+      "source": "El Deber",
+      "title": "Vallegrande mira al mercado chino para exportar carne y fortalecer su producción con tecnología",
+      "desc": "El municipio busca inversiones para instalar industrias, procesar alimentos y abrir mercados para la producción de los Valles. Entre las propuestas está un frigorífico para exportar carne y busca tecn…",
+      "link": "https://eldeber.com.bo/santa-cruz/vallegrande-mira-mercado-chino-exportar-carne-fortalecer-produccion-tecnologia_1797619644",
+      "date": "2026-12-18T18:47:24Z"
+    },
+    {
+      "source": "El Deber",
+      "title": "Paz promulga la Ley de Inversiones en busca de capitales y empleo",
+      "desc": "La norma, que fue sancionada por el Legislativo, establece garantías para los inversionistas, incentivos productivos y mecanismos para agilizar trámites. La eliminación del Impuesto a las Grandes Fort…",
+      "link": "https://eldeber.com.bo/pais/paz-promulga-ley-inversiones-busca-capitales-empleo_1797618887",
+      "date": "2026-12-18T18:34:47Z"
     },
     {
       "source": "Google — Dólar Bolivia",
@@ -167,7 +188,7 @@
       "title": "FMI concluye revisión de programa de crédito para Bolivia y desembolsa USD 214 millones - DW.com",
       "desc": "FMI concluye revisión de programa de crédito para Bolivia y desembolsa USD 214 millones&nbsp;&nbsp;DW.com",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcVRzXzNuYWRBZEplajV1RHh2bUFmbUVqYVA5MWhHNXJBSWJ5a2laTkFHejl2R3M0anNOYWhHeTZEM04zTWNyeUpiOE9la2toWkI3anpjSnU5SGtTUWRGRGNOZm5QYzZyU2w5YzhiVEV2X2RGVDNJUUxWbHJDcmh3U2RfbWQwTk1RZm9DSy1TR1JhMXBRVTV3YUhKMElwSXdnRXMwdUpzcEpIWlnSAasBQVVfeXFMTzg5VkoxQkFmV3VOWDk5WFp3M3VSNVlXMU5uS0pmQ0dsNUFWU2lXaV9rb0tUYk9jOGJxSjNmTlpZTk5FUFd6clNvcUFBRF9Kb3paMVZfRDUxXzVJR2pJMTNQLXVPV19PRXI5ZEFUaFVjTTNGOGR6bjJQcWExVVVzVDJmbm9KUklZaGFaNmNnTkhXZXJLNDdidHNQdEZXb0xCTWpFMEliWVVYamdn?oc=5",
-      "date": "2026-12-18T04:26:22Z"
+      "date": "2026-12-18T04:07:56Z"
     },
     {
       "source": "Google — FMI Bolivia",
@@ -191,13 +212,6 @@
       "date": "2026-12-18T01:17:00Z"
     },
     {
-      "source": "Google — FMI Bolivia",
-      "title": "FMI aprueba segundo desembolso de $us 214 millones para Bolivia - Correo del Sur",
-      "desc": "FMI aprueba segundo desembolso de $us 214 millones para Bolivia&nbsp;&nbsp;Correo del Sur",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOb212YjRXSDBOaFk1NnlDZGw2RzdKLVIzZkhyVFBabjVNR0E0YXRfUnY0eUticE91QU94a3NLbENQVkdxeUppMUNSOUFKVmpzRENaUnozSVlHLVFuTW5rWktrbndPTTg1YkkzVFRuY1c2eXNnM3Z4MDlRN3BfQjI1UFUwVEJ2RS1MTUphUHdHLVVWSTN6SHZyTWNpYm02MlMwR1BJaFNjYTJBS0xKQklj?oc=5",
-      "date": "2026-12-18T00:12:00Z"
-    },
-    {
       "source": "Google — Dólar Bolivia",
       "title": "Precio del dólar hoy en Bolivia: cotización de apertura del 15 de diciembre - Infobae",
       "desc": "Precio del dólar hoy en Bolivia: cotización de apertura del 15 de diciembre&nbsp;&nbsp;Infobae",
@@ -210,13 +224,6 @@
       "desc": "Reservas líquidas: cuánto subieron y de dónde salieron los dólares&nbsp;&nbsp;elpost.com.bo",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYXhZTGM0X2hzd3RHSm1vcDJ2X0NGbHp4bC1HQlJGUjQ2cUhVMVRHclEzX2o0anJZME1SRWRYNVRTUFQxRU42aWhUNDFLSlZRclhPMUlCWWc4cmpnT2JQbVRiNjNDcHZnNjNCRWtqYkIwSUxwclNYQ0oxQzBmYk9CME5XYngyVnQzR3JSa2Y5U05XMEdvaHdjRG9mVFlPTG4y?oc=5",
       "date": "2026-12-15T05:04:00Z"
-    },
-    {
-      "source": "Google — Dólar Bolivia",
-      "title": "Tras haber roto la barrera de los Bs 12, el dólar baja y empieza la semana en Bs 11,91 - Visión 360",
-      "desc": "Tras haber roto la barrera de los Bs 12, el dólar baja y empieza la semana en Bs 11,91&nbsp;&nbsp;Visión 360",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbk9JMGhFM2JteVZhd2ZOcUhwclhVaGdONGJjSnFOdExDY24xNm9fUGg0Z1JVYUtvWGoxcllTWVhHd0VVaVF6UE91cl93UkJsVG5seXdJWFUwVGxFdzFyUGZTX3VIckYtLWdpcTgzWm5SVDdWM0V3NXBmLTVfR2ktdDg3QzhZWm9RSzh4cVBQVkZHMjBxZVdMbE1wdXZaT3lzcDJ0VjAwT1VLay1JMGJveTFhNjVHY2NzN2VqSnp4d1lmQmRaem9YUkJNOHZENmdGS0HSAdcBQVVfeXFMT3NIVktjdDFwY0h0ODA5NF9aZ3kwclJQWGhJeXR6LTF4WGFvRWk3MXM3dDhGWGg4NGpjWnJ2VHBTVTE3VWtjODZRdUtBMktrSkJVWnRIVU1EZ21tNzR1clA4VFdrdVJqZm8yS2pUajBBTEpOblpTQmtNNmQybDA0MC1hd3VsVkM4VTlveHRSOEhLRDZWSldPZ3FncVpRdUhZVGxKbzc2dkNJczZYZ2U0dGdNb1JXQkUzcmQzZjVJYm1LbVp0R1dWSVBvSWJlSGxBMDVqVmZ6VjQ?oc=5",
-      "date": "2026-12-14T13:17:34Z"
     },
     {
       "source": "Google — Dólar Bolivia",
@@ -234,6 +241,13 @@
     },
     {
       "source": "Google — Dólar Bolivia",
+      "title": "BCB fija el tipo de cambio en Bs. 11,90 por dólar - La Patria Bolivia",
+      "desc": "BCB fija el tipo de cambio en Bs. 11,90 por dólar&nbsp;&nbsp;La Patria Bolivia",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcUNoRkhrQ0JfS3NuT3FQT1ZsRmZINjNub0IzdDBiQjh4cjk1ejN4RER4b29YeXlCQWN3Y0Zpa3NDVHZHaWxYM19LZTBaMXBUYzFmdnFmb2ZDZ0g1TzlsZ2VKQWlTT1VNME5ETHVyUWdOOUxmbGJGaGd1dVg2SUxhTA?oc=5",
+      "date": "2026-11-28T08:00:00Z"
+    },
+    {
+      "source": "Google — Dólar Bolivia",
       "title": "Moneda boliviana es la más depreciada del mundo frente al dólar en 2026 y estas son las razones - Bloomberg Línea",
       "desc": "Moneda boliviana es la más depreciada del mundo frente al dólar en 2026 y estas son las razones&nbsp;&nbsp;Bloomberg Línea",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWVRqd09tRl9mMUhQemhtSHoybkNzbGRUYm85SHRHamZqNlJmZWYzbFdGTVJjeXVtYXhEU1ZzNmdGRWZOWlRIUi10aVhCUG10Y3ZRQUo5a0Y2UVRRTTd5WTZkcDY3VmFqdUhmM01seDdDLVV3bU9Qa2ZzeXZERm01Tl9jMXJidzRmMjdJYV9fSV9BVjY2cTJtcGVlMGhKdzMxc3hqX19sQ0RaNXFIMTVyMzlKSmxYTTREVUpPMDhDNlBGVHg5Y0tqN3NQZk5vMGR3UXfSAeYBQVVfeXFMTzdyR2JMSWN5UGN3QmgzdEotcDRCMDdMV1hMd2R0UTV2bmZmVDQ0QTJfNVhfMlhvV3IyQUx1ek5lSi16WDVldXNHWlBBWl93cnE3RUNXb2ViMkQ0QURuc01WZXJwZjNWamFMUndjdGE4d2NDZzk1UkpSbVNueGs1MDBDR3BNU29WMkQtWmV2cWdiSF9rdExxZkVpWDFuZTBSZ00zT3BSU1lXckVwWHB2bTZIRnF0ZW9fYlZLLUdMcHQwV2Z1TXRvOXNkYVlWYjJZTW5zQkt4SExMM1Vqd2xnYlB0V2l3OEE?oc=5",
@@ -241,16 +255,16 @@
     },
     {
       "source": "Google — BCB reservas",
-      "title": "BCB busca triplicar las reservas en dólares y propone convertir parte del oro el dólares - Opinión Bolivia",
-      "desc": "BCB busca triplicar las reservas en dólares y propone convertir parte del oro el dólares&nbsp;&nbsp;Opinión Bolivia",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWW5zdHBQbFZfTnk3dWVKdzB5c0lJRmFBQUQ3Szlzb3IzWl9VTk44ZVczektwbVBrbFA5RUVLVmhaX1NrVXlkS3BrRDZkS3dtNVN1QlRVcS1Ic0E0QlVqaUJMX0VjOUhMSHllRVhYX1A2dEt0S0FmR0xvSFZLX25VaHk1Q3k0MnN0c014dlhBR2twYnY5ZEVZV09Qb1I0U1hiYXI1LV9uVjU0Tkdod0R1NERpMVg2LXFYdEduV2phVXRKaDAwSkcxSVV30gHPAUFVX3lxTE1RNzB1cWJWTWtoMHplTU1RT3RqYVBWaXUwQ0tkdXNqOEM1SXJqeDBfRUtjU3lxTnRXQWszSFZCSmNQRjFQZWIwZXFGampNUENxSlZkYXNheDdnLUJUd2VKRWkwV1F0bHlzLV9YWDdyVWxseFhualJQLThWdWczWmNTTlRnWkJZTDBjVU5oWm84N2RFSkhGMTlvRFQ5OExsSEprUXR4bTkwY05iTDhkT3N4am1KRTdSd3dpUi1xMng5OXJVMXhra1llSG1VZVNudw?oc=5",
+      "title": "Banco Central de Bolivia proyecta triplicar en 2027 reservas internacionales en divisas - Correo del Sur",
+      "desc": "Banco Central de Bolivia proyecta triplicar en 2027 reservas internacionales en divisas&nbsp;&nbsp;Correo del Sur",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSkNFMmI3VGxWdE9BTHYxbV9BcTQ0SDktWDdmUi03QllhVlMxWm5xdVowQm44WjF3S1JNWnh2X3ktWGFGQTBtZGdvRzdpaW4wTGI3NDJ0LVM0dDdHWnNNM1JTTGVUY3VzR0pubXdkRzVWS3h1Y1dERC0wOUxsQU00RGRUWlZCNnppY0Fqc3c2a2hHeDZDOUFLM19iSi1oM1pRa1FyeHpmeWhEUW1aaWJvU1poSVRiakQwaW5XM1VsaW5SbDgxVnZNbUpOdWJ5U21k?oc=5",
       "date": "2026-11-24T08:00:00Z"
     },
     {
       "source": "Google — BCB reservas",
-      "title": "Banco Central de Bolivia proyecta triplicar en 2027 reservas internacionales en divisas - Correo del Sur",
-      "desc": "Banco Central de Bolivia proyecta triplicar en 2027 reservas internacionales en divisas&nbsp;&nbsp;Correo del Sur",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSkNFMmI3VGxWdE9BTHYxbV9BcTQ0SDktWDdmUi03QllhVlMxWm5xdVowQm44WjF3S1JNWnh2X3ktWGFGQTBtZGdvRzdpaW4wTGI3NDJ0LVM0dDdHWnNNM1JTTGVUY3VzR0pubXdkRzVWS3h1Y1dERC0wOUxsQU00RGRUWlZCNnppY0Fqc3c2a2hHeDZDOUFLM19iSi1oM1pRa1FyeHpmeWhEUW1aaWJvU1poSVRiakQwaW5XM1VsaW5SbDgxVnZNbUpOdWJ5U21k?oc=5",
+      "title": "BCB busca triplicar las reservas en dólares y propone convertir parte del oro el dólares - Opinión Bolivia",
+      "desc": "BCB busca triplicar las reservas en dólares y propone convertir parte del oro el dólares&nbsp;&nbsp;Opinión Bolivia",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWW5zdHBQbFZfTnk3dWVKdzB5c0lJRmFBQUQ3Szlzb3IzWl9VTk44ZVczektwbVBrbFA5RUVLVmhaX1NrVXlkS3BrRDZkS3dtNVN1QlRVcS1Ic0E0QlVqaUJMX0VjOUhMSHllRVhYX1A2dEt0S0FmR0xvSFZLX25VaHk1Q3k0MnN0c014dlhBR2twYnY5ZEVZV09Qb1I0U1hiYXI1LV9uVjU0Tkdod0R1NERpMVg2LXFYdEduV2phVXRKaDAwSkcxSVV30gHPAUFVX3lxTE1RNzB1cWJWTWtoMHplTU1RT3RqYVBWaXUwQ0tkdXNqOEM1SXJqeDBfRUtjU3lxTnRXQWszSFZCSmNQRjFQZWIwZXFGampNUENxSlZkYXNheDdnLUJUd2VKRWkwV1F0bHlzLV9YWDdyVWxseFhualJQLThWdWczWmNTTlRnWkJZTDBjVU5oWm84N2RFSkhGMTlvRFQ5OExsSEprUXR4bTkwY05iTDhkT3N4am1KRTdSd3dpUi1xMng5OXJVMXhra1llSG1VZVNudw?oc=5",
       "date": "2026-11-24T08:00:00Z"
     },
     {
@@ -266,26 +280,12 @@
       "desc": "BOLIVIA REDUCE LA INFLACIÓN, MULTIPLICA SUS RESERVAS Y RECUPERA CONFIANZA INTERNACIONAL EN EL PRIMER AÑO DEL GOBIERNO DE RODRIGO PAZ&nbsp;&nbsp;MEFP",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwZEVWZmRzVERvUzZKTzFGZUlIS0swOU5URHVUV3dLOHNPOVhDWWlfQ3lYZjM0c1dmUHNVcjNHQURUSjVpZ2E2d1V4R1N5ZWFNOUZsRDBfdmVsc3M?oc=5",
       "date": "2026-11-20T08:00:00Z"
-    },
-    {
-      "source": "Google — Economía Bolivia",
-      "title": "Informe revela avances en la economía boliviana en 2026 - La Patria Bolivia",
-      "desc": "Informe revela avances en la economía boliviana en 2026&nbsp;&nbsp;La Patria Bolivia",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZW1uWFVQakRFUmk3OEVaWmItYnE4ODBuSTdYVmFOTWgwUzE1TzJqT3p3cjl0VzJ6SUNmTy1Gc0l4UXMyZkpsRnY1SUV1UW16SHNiWjBPRUJCMXVRQmxUeHA0TDdGblFuWTFxelFaR1QtVlFJSC1lS2JHcGFkYS0wMkRMMUNYaXN3VlNXY2tBX3E?oc=5",
-      "date": "2026-11-20T08:00:00Z"
-    },
-    {
-      "source": "Google — Economía Bolivia",
-      "title": "El FMI prevé que Bolivia será la única economía de la región que se contraerá en 2026 y 2027 - Infobae",
-      "desc": "El FMI prevé que Bolivia será la única economía de la región que se contraerá en 2026 y 2027&nbsp;&nbsp;Infobae",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONHBCeFRyU29Tb3ZVZXNkeUlEVUJ0bnZWWEtNSTZMVnBxQk1JYU13Z1N6cGEwRHlHbEo3MWZiYjduaHJUYktjdEYtcDNaLTJtdFpvc1lidGhUUFBBRVQtOVhUT0puMGgxMkk2eGhJT1hwTE43QTEyV1VEcGR4ZmJtZHBaelotS1hZbWNXTXA2Tm1TaFVQVy01Z05Dc2pZa0lqMnhLN0w0ai1iWWZWdGxEMmpEXzZlSlZkSHVFYzZUSkxLelViMDd6ZjhUNjZNY1VhNGJtbWhpYTFBam1HRXRlMEpaUzFPUdIBgAJBVV95cUxNelplYkFHeVlXWGhYTU5ScnRvbXM3bUVPMHAyR0ViU1FkZ09RTGdSU05uWEx6X2puNGRHYzR0TVBVeThfR2JzRHBKSElWU19vRmNrMHhsZ0FNQWM5dWM3NWN4dzUxU1FhT2YtM3hDY2xfMGhkaUt5R0laR0s4eGhTYVREa3luSndpcjdodFFFWE0wYWtlTzJkbGZndFI5c08zTURXb09BZUlOcGtySElERTYyc0d6QW54dC1FLS12eHg2TWhJOXFkMGNyQVpDTEx1TVZmeDJQVXZwcDNtLURFUElLUFNURGQtd0NxLXBRZnJUN3dKOUtlWTZXWDdpWFdw?oc=5",
-      "date": "2026-10-14T07:00:00Z"
     }
   ],
   "prediction": {
     "buyTomorrow": 11.82,
-    "sellTomorrow": 11.86,
-    "changeBuy": -0.02,
+    "sellTomorrow": 11.87,
+    "changeBuy": -0.03,
     "changeSell": -0.03,
     "trend": "baja",
     "confidence": "alta",
@@ -4484,8 +4484,8 @@
     },
     {
       "date": "2026-12-18",
-      "buy": 11.84,
-      "sell": 11.89
+      "buy": 11.85,
+      "sell": 11.9
     }
   ]
 }
