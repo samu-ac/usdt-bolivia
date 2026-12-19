@@ -1,27 +1,27 @@
 {
-  "lastUpdated": "2026-12-19T00:57:39Z",
-  "displayDate": "viernes 18 de diciembre, 2026",
+  "lastUpdated": "2026-12-19T04:05:58Z",
+  "displayDate": "sabado 19 de diciembre, 2026",
   "binance": {
-    "buy": 11.89,
-    "sell": 11.94,
+    "buy": 11.87,
+    "sell": 11.93,
     "available": true,
     "source": "binance_p2p"
   },
   "eldorado": {
-    "buy": 11.85,
+    "buy": 11.88,
     "sell": 11.83,
     "available": true,
     "source": "api_dbb_eldorado"
   },
   "takenos": {
     "buy": 12.17,
-    "sell": 11.78,
+    "sell": 11.76,
     "available": true,
     "source": "api_dbb_takenos"
   },
   "wallbit": {
-    "buy": 12.09,
-    "sell": 11.74,
+    "buy": 12.08,
+    "sell": 11.73,
     "available": true,
     "source": "api_dbb_wallbit"
   },
@@ -32,26 +32,26 @@
     "source": "api_dbb_airtm"
   },
   "bybit": {
-    "buy": 11.91,
-    "sell": 11.88,
+    "buy": 11.92,
+    "sell": 11.87,
     "available": true,
     "source": "api_dbb_bybit"
   },
   "saldoar": {
-    "buy": 12.1,
-    "sell": 11.85,
+    "buy": 12.13,
+    "sell": 11.87,
     "available": true,
     "source": "api_dbb_saldoar"
   },
   "bcb": {
-    "officialBuy": 11.75,
-    "officialSell": 11.75,
-    "referentialBuy": 11.89,
-    "referentialSell": 11.94,
+    "officialBuy": 11.74,
+    "officialSell": 11.74,
+    "referentialBuy": 11.87,
+    "referentialSell": 11.93,
     "vrdBuy": 9.79,
     "vrdSell": 10.0,
     "source": "api_dbb_officialRate",
-    "fetchedAt": "2026-12-19T00:57:32Z"
+    "fetchedAt": "2026-12-19T04:05:51Z"
   },
   "banks": [
     {
@@ -107,6 +107,62 @@
   ],
   "news": [
     {
+      "source": "Google — FMI Bolivia",
+      "title": "Bolivia recibe un nuevo desembolso del FMI por 214 millones de dólares - Jornada",
+      "desc": "Bolivia recibe un nuevo desembolso del FMI por 214 millones de dólares&nbsp;&nbsp;Jornada",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZk1ha3R3WnJ1cWtwTEJpaDFPSWVteUpmZEZDdTNWT0JFSXNhTG15SGhrbUlVbjdxck11eFdhTGl6OW1Rd0VnT2RMZWpYRnB1Yy1SV3J0bHctcmd2YXFQRWxibDloZWEyZk9pQkFnZHNEYmpES29KcmFXS3dWSUUzQUNjbjN6dlJlcVNNVm9lOWNvQUVNUWE3Yjd3?oc=5",
+      "date": "2026-12-19T03:23:41Z"
+    },
+    {
+      "source": "La Razón",
+      "title": "Alcaldía de Guarayos declara desastre por crisis hídrica y raciona el agua",
+      "desc": "En el área urbana se cuenta con reservas de agua garantizadas para diciembre y enero. Se fijó el racionamiento de 05:00 a 20:00.\nThe post Alcaldía de Guarayos declara desastre por crisis hídrica y rac…",
+      "link": "https://larazon.bo/sociedad/2026/12/18/alcaldia-de-guarayos-declara-desastre-por-crisis-hidrica-y-raciona-el-agua/",
+      "date": "2026-12-19T02:52:51Z"
+    },
+    {
+      "source": "El Deber",
+      "title": "El Parlamento cubano aprueba nueva Ley de Inversión Extranjera que busca atraer capital",
+      "desc": "Como otra novedad está la inclusión de los cubanos residentes en el exterior como inversionistas extranjeros, quienes podrán beneficiarse de los tratados internacionales suscritos por Cuba en materia …",
+      "link": "https://eldeber.com.bo/mundo/parlamento-cubano-aprueba-nueva-ley-inversion-extranjera-busca-atraer-capital_1797648624",
+      "date": "2026-12-19T02:50:24Z"
+    },
+    {
+      "source": "La Razón",
+      "title": "Consejo refuerza lucha contra la trata y protección de víctimas",
+      "desc": "La agenda contempló el seguimiento de casos relevantes, incluidos aquellos que involucran a ciudadanos bolivianos en el exterior.\nThe post Consejo refuerza lucha contra la trata y protección de víctim…",
+      "link": "https://larazon.bo/ciudades/2026/12/18/consejo-refuerza-lucha-contra-la-trata-y-proteccion-de-victimas/",
+      "date": "2026-12-19T02:04:09Z"
+    },
+    {
+      "source": "El Deber",
+      "title": "La cirugía: el tratamiento que más reducción de peso logra en pacientes con obesidad",
+      "desc": "Los pacientes que tuvieron una intervención de bypass gástrico redujeron su peso corporal en un 31%; los que se sometieron una gastrectomía en manga un 25%, y los que tomaron el medicamento tirzepatid…",
+      "link": "https://eldeber.com.bo/salud-y-bienestar/cirugia-tratamiento-reduccion-peso-logra-pacientes-obesidad_1797644848",
+      "date": "2026-12-19T01:49:30Z"
+    },
+    {
+      "source": "El Deber",
+      "title": "Segundo desembolso del FMI por $us 211 millones llegará a Bolivia la próxima semana",
+      "desc": "El presidente del BCB manifestó que estos fondos estarán destinados al fortalecimiento de las reservas internacionales y anticipó que su ingreso permitirá incrementar los activos externos",
+      "link": "https://eldeber.com.bo/economia/segundo-desembolso-fmi-us-211-millones-llegara-bolivia-proxima-semana_1797644452",
+      "date": "2026-12-19T01:40:52Z"
+    },
+    {
+      "source": "El Deber",
+      "title": "BCB reforzará campaña en mercados y transporte para garantizar la aceptación de billetes de la serie B",
+      "desc": "El titular del BCB exhortó a las comerciantes y gremialistas a aceptar los billetes de la serie B y confiar en su validez, ante las dudas que persisten en algunos sectores por el temor a tener dificul…",
+      "link": "https://eldeber.com.bo/economia/bcb-reforzara-campana-mercados-transporte-garantizar-aceptacion-billetes-serie-b_1797642426",
+      "date": "2026-12-19T01:07:06Z"
+    },
+    {
+      "source": "El Deber",
+      "title": "Audiencia de jueza Áñez será este sábado y la Fiscalía pedirá su detención en Palmasola",
+      "desc": "La audiencia cautelar fue fijada para este sábado a las 09:00 en el Palacio de Justicia de Santa Cruz. La Fiscalía Anticorrupción sostiene que existen declaraciones testificales e indicios que respald…",
+      "link": "https://eldeber.com.bo/santa-cruz/audiencia-jueza-anez-sera-este-sabado-fiscalia-pedira-detencion-palmasola_1797641214",
+      "date": "2026-12-19T00:46:54Z"
+    },
+    {
       "source": "La Razón",
       "title": "Daniela Mérida Gallery invita a descubrir y regalar arte esta Navidad",
       "desc": "Maestros bolivianos, artistas contemporáneos y talentos emergentes en una propuesta que invita a descubrir, regalar y coleccionar arte.\nThe post Daniela Mérida Gallery invita a descubrir y regalar art…",
@@ -114,11 +170,11 @@
       "date": "2026-12-19T00:14:54Z"
     },
     {
-      "source": "El Deber",
-      "title": "Gobierno modifica el Decreto 5716 y habilita ajustes al precio del diésel sin depender de la variación internacional",
-      "desc": "El Decreto Supremo 5792, publicado este viernes en la Gaceta Oficial, permite al ente regulador actualizar el precio del carburante cuando varíen los costos de importación. La norma surge tras el acue…",
-      "link": "https://eldeber.com.bo/economia/gobierno-modifica-decreto-5716-habilita-ajustes-precio-diesel-depender-variacion-internacional_1797636672",
-      "date": "2026-12-18T23:31:12Z"
+      "source": "La Razón",
+      "title": "Gobierno modifica el Decreto 5716 y habilita ajustes al precio del diésel según costos",
+      "desc": "La medida llega tras el acuerdo con el transporte, que buscaba una tarifa referencial de Bs 17,90 por litro sujeta a verificación.\nThe post Gobierno modifica el Decreto 5716 y habilita ajustes al prec…",
+      "link": "https://larazon.bo/economia-y-empresa/2026/12/18/gobierno-cambia-el-decreto-5716-y-habilita-ajustes-al-precio-del-diesel-segun-costos/",
+      "date": "2026-12-18T23:11:04Z"
     },
     {
       "source": "La Razón",
@@ -126,34 +182,6 @@
       "desc": "La estatal petrolera pondrá en marcha un nuevo modelo de negocio que permitirá a sus refinerías comprar petróleo en el exterior\nThe post Nuevo modelo: YPFB importará crudo para refinarlo y venderlo de…",
       "link": "https://larazon.bo/economia-y-empresa/2026/12/18/nuevo-modelo-ypfb-importara-crudo-para-refinarlo-y-venderlo-desde-2027/",
       "date": "2026-12-18T22:55:13Z"
-    },
-    {
-      "source": "El Deber",
-      "title": "“No vamos a tolerar ningún acto de corrupción”, Urioste defiende investigación contra jueza que favoreció a cuatro brasileños",
-      "desc": "José Armando Urioste sostuvo que la Fiscalía solicitó 150 días de detención preventiva para los cuatro investigados por presuntos vínculos con el PCC y que la jueza Carla Lorena Áñez los liberó sin to…",
-      "link": "https://eldeber.com.bo/santa-cruz/no-vamos-tolerar-ningun-acto-corrupcion-urioste-defiende-investigacion-jueza-favorecio-cuatro-brasilenos_1797634335",
-      "date": "2026-12-18T22:52:15Z"
-    },
-    {
-      "source": "La Razón",
-      "title": "Fiscalía investiga a jueza que liberó a cuatro brasileños",
-      "desc": "El Fiscal General anunció la investigación por prevaricato e incumplimiento de deberes.\nThe post Fiscalía investiga a jueza que liberó a cuatro brasileños appeared first on La Razón.",
-      "link": "https://larazon.bo/nacional/2026/12/18/fiscalia-investiga-a-jueza-que-libero-a-cuatro-brasilenos/",
-      "date": "2026-12-18T22:52:01Z"
-    },
-    {
-      "source": "La Razón",
-      "title": "La Paz: transportistas de los Yungas no pagarán peajes",
-      "desc": "Aseguran que hicieron llegar sus reclamos a la ABC regional desde marzo y no hay respuesta\nThe post La Paz: transportistas de los Yungas no pagarán peajes appeared first on La Razón.",
-      "link": "https://larazon.bo/ciudades/2026/12/18/la-paz-transportistas-de-los-yungas-no-pagaran-peajes/",
-      "date": "2026-12-18T22:32:49Z"
-    },
-    {
-      "source": "Google — FMI Bolivia",
-      "title": "Bolivia recibe un nuevo desembolso del FMI por 214 millones de dólares - Noticias SIN",
-      "desc": "Bolivia recibe un nuevo desembolso del FMI por 214 millones de dólares&nbsp;&nbsp;Noticias SIN",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaEhYZTdzTUJKaVUzVHdEZzFDX3lwcHRNZHljWEJqa0NudlVzSFNJa0VWdDZDSDVjWjQ4Vk1QdnNQczFhdXF3SDRxdDhjLTlVS3hPN21icmluNUJ0S1Z0aVExYjRrMjVneG1vLURHSlYxOXpkV1o5Rkhqdl9vSkt3dXg4dV9icE5BX2RCNjNuNHVHdHdXZmpjREJtTHhlWkY3aXd2bkNvLUd4eUt1aXV0WkVqSmRHMVHSAb8BQVVfeXFMUHZaOHFOWU9sclF2YTRKWS13dHFXNU9UZWhHVlE2VVJUbDZvcE1LV3pvbk5wQjJIcXpiRzdobnRBOXg3YlJ2c3Y1THF3UFJOLXJ2VnpZVUlsTWgxQzRkY2dqMXhpall2WkdLenA0SDh3XzlRTVNjY293eVpsRU5HbU1nVzY3aUNRbGJxbWZEdm9CZk91RFg4MHdQQUJlVUNWaEtESnh3S3ZwUU4zS2ROalhaN2xwU2hMUWFWWmZTekU?oc=5",
-      "date": "2026-12-18T19:13:56Z"
     },
     {
       "source": "Google — Dólar Bolivia",
@@ -164,17 +192,17 @@
     },
     {
       "source": "Google — FMI Bolivia",
-      "title": "FMI concluye revisión de programa de crédito para Bolivia y desembolsa USD 214 millones - DW.com",
-      "desc": "FMI concluye revisión de programa de crédito para Bolivia y desembolsa USD 214 millones&nbsp;&nbsp;DW.com",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcVRzXzNuYWRBZEplajV1RHh2bUFmbUVqYVA5MWhHNXJBSWJ5a2laTkFHejl2R3M0anNOYWhHeTZEM04zTWNyeUpiOE9la2toWkI3anpjSnU5SGtTUWRGRGNOZm5QYzZyU2w5YzhiVEV2X2RGVDNJUUxWbHJDcmh3U2RfbWQwTk1RZm9DSy1TR1JhMXBRVTV3YUhKMElwSXdnRXMwdUpzcEpIWlnSAasBQVVfeXFMTzg5VkoxQkFmV3VOWDk5WFp3M3VSNVlXMU5uS0pmQ0dsNUFWU2lXaV9rb0tUYk9jOGJxSjNmTlpZTk5FUFd6clNvcUFBRF9Kb3paMVZfRDUxXzVJR2pJMTNQLXVPV19PRXI5ZEFUaFVjTTNGOGR6bjJQcWExVVVzVDJmbm9KUklZaGFaNmNnTkhXZXJLNDdidHNQdEZXb0xCTWpFMEliWVVYamdn?oc=5",
-      "date": "2026-12-18T04:07:56Z"
+      "title": "El FMI aprueba segundo desembolso para Bolivia - Correo del Sur",
+      "desc": "El FMI aprueba segundo desembolso para Bolivia&nbsp;&nbsp;Correo del Sur",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONFJwd0l6NlBCd1prMWxtcnpOMHBNcUQxZ0YxcURlaDh2ZVhMTldrVEZubXNZRGpTWFBER2xXN3pNbjhrQi1WaGhsd3RUYWhWdzB1VklUUDhJUUtOTEgtUnZJUlY5RndyWnJNWXFGUThoTjNteHVKbUZEU1NMZG9NSC0yc3lrLUxCRjFBN3QycDItVGNhb1lvTkVR?oc=5",
+      "date": "2026-12-18T08:24:00Z"
     },
     {
       "source": "Google — FMI Bolivia",
-      "title": "FMI anuncia segundo desembolso inmediato de $us 214 millones para Bolivia - ABI - Agencia Boliviana de Información",
-      "desc": "FMI anuncia segundo desembolso inmediato de $us 214 millones para Bolivia&nbsp;&nbsp;ABI - Agencia Boliviana de Información",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSWZ5M0o4TUd0aEdaZktpUm9Cczg0WGtOZ0dQOUsxekN4aWdqeHIzWFE5NzRTY2x6RXd6eFdRT3NmYTJNY1ZwRmZpYl9WTlZtX0dYeUx3aU1ZeTcwbXdWSFFmVDVYNDl0X1Y4ZTlXcEtoUG5KbDVYa3hHS1FSUE5XcG1WWkw5TWZ0VkFmUTQyMV90UQ?oc=5",
-      "date": "2026-12-18T03:19:57Z"
+      "title": "FMI concluye revisión de programa de crédito para Bolivia y desembolsa USD 214 millones - DW.com",
+      "desc": "FMI concluye revisión de programa de crédito para Bolivia y desembolsa USD 214 millones&nbsp;&nbsp;DW.com",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcVRzXzNuYWRBZEplajV1RHh2bUFmbUVqYVA5MWhHNXJBSWJ5a2laTkFHejl2R3M0anNOYWhHeTZEM04zTWNyeUpiOE9la2toWkI3anpjSnU5SGtTUWRGRGNOZm5QYzZyU2w5YzhiVEV2X2RGVDNJUUxWbHJDcmh3U2RfbWQwTk1RZm9DSy1TR1JhMXBRVTV3YUhKMElwSXdnRXMwdUpzcEpIWlnSAasBQVVfeXFMTzg5VkoxQkFmV3VOWDk5WFp3M3VSNVlXMU5uS0pmQ0dsNUFWU2lXaV9rb0tUYk9jOGJxSjNmTlpZTk5FUFd6clNvcUFBRF9Kb3paMVZfRDUxXzVJR2pJMTNQLXVPV19PRXI5ZEFUaFVjTTNGOGR6bjJQcWExVVVzVDJmbm9KUklZaGFaNmNnTkhXZXJLNDdidHNQdEZXb0xCTWpFMEliWVVYamdn?oc=5",
+      "date": "2026-12-18T05:45:29Z"
     },
     {
       "source": "Google — FMI Bolivia",
@@ -252,41 +280,13 @@
       "desc": "Moneda boliviana es la más depreciada del mundo en 2026 frente al dólar, según Bloomberg&nbsp;&nbsp;Economy Bolivia",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRjlUbktVaWJxNHl0R0V5MXdOSms3WllVQmg2bUk5My00dU5nRjh2dlBHd3ZVUThJNXN6MzVSanA0VHFyYWxuLTBRdjZoRXpTNVQ0YUxxTnhJMXMwVTRWSmVENW5XUmp5MHZuU1d4Y0JTNFYybHpQRHFjYVNLNGJYc0FGRzYwWEpBeUdKV3phV3pCUFhxUVhVbnRPX3hRQklSRzZKUVpvdWtVeFRYb2xRMjE1bjFKclU?oc=5",
       "date": "2026-11-24T08:00:00Z"
-    },
-    {
-      "source": "Google — Economía Bolivia",
-      "title": "BOLIVIA REDUCE LA INFLACIÓN, MULTIPLICA SUS RESERVAS Y RECUPERA CONFIANZA INTERNACIONAL EN EL PRIMER AÑO DEL GOBIERNO DE RODRIGO PAZ - MEFP",
-      "desc": "BOLIVIA REDUCE LA INFLACIÓN, MULTIPLICA SUS RESERVAS Y RECUPERA CONFIANZA INTERNACIONAL EN EL PRIMER AÑO DEL GOBIERNO DE RODRIGO PAZ&nbsp;&nbsp;MEFP",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwZEVWZmRzVERvUzZKTzFGZUlIS0swOU5URHVUV3dLOHNPOVhDWWlfQ3lYZjM0c1dmUHNVcjNHQURUSjVpZ2E2d1V4R1N5ZWFNOUZsRDBfdmVsc3M?oc=5",
-      "date": "2026-11-20T08:00:00Z"
-    },
-    {
-      "source": "Google — Economía Bolivia",
-      "title": "Informe revela avances en la economía boliviana en 2026 - La Patria Bolivia",
-      "desc": "Informe revela avances en la economía boliviana en 2026&nbsp;&nbsp;La Patria Bolivia",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZW1uWFVQakRFUmk3OEVaWmItYnE4ODBuSTdYVmFOTWgwUzE1TzJqT3p3cjl0VzJ6SUNmTy1Gc0l4UXMyZkpsRnY1SUV1UW16SHNiWjBPRUJCMXVRQmxUeHA0TDdGblFuWTFxelFaR1QtVlFJSC1lS2JHcGFkYS0wMkRMMUNYaXN3VlNXY2tBX3E?oc=5",
-      "date": "2026-11-20T08:00:00Z"
-    },
-    {
-      "source": "Google — Economía Bolivia",
-      "title": "El FMI prevé que Bolivia será la única economía de la región que se contraerá en 2026 y 2027 - Infobae",
-      "desc": "El FMI prevé que Bolivia será la única economía de la región que se contraerá en 2026 y 2027&nbsp;&nbsp;Infobae",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONHBCeFRyU29Tb3ZVZXNkeUlEVUJ0bnZWWEtNSTZMVnBxQk1JYU13Z1N6cGEwRHlHbEo3MWZiYjduaHJUYktjdEYtcDNaLTJtdFpvc1lidGhUUFBBRVQtOVhUT0puMGgxMkk2eGhJT1hwTE43QTEyV1VEcGR4ZmJtZHBaelotS1hZbWNXTXA2Tm1TaFVQVy01Z05Dc2pZa0lqMnhLN0w0ai1iWWZWdGxEMmpEXzZlSlZkSHVFYzZUSkxLelViMDd6ZjhUNjZNY1VhNGJtbWhpYTFBam1HRXRlMEpaUzFPUdIBgAJBVV95cUxNelplYkFHeVlXWGhYTU5ScnRvbXM3bUVPMHAyR0ViU1FkZ09RTGdSU05uWEx6X2puNGRHYzR0TVBVeThfR2JzRHBKSElWU19vRmNrMHhsZ0FNQWM5dWM3NWN4dzUxU1FhT2YtM3hDY2xfMGhkaUt5R0laR0s4eGhTYVREa3luSndpcjdodFFFWE0wYWtlTzJkbGZndFI5c08zTURXb09BZUlOcGtySElERTYyc0d6QW54dC1FLS12eHg2TWhJOXFkMGNyQVpDTEx1TVZmeDJQVXZwcDNtLURFUElLUFNURGQtd0NxLXBRZnJUN3dKOUtlWTZXWDdpWFdw?oc=5",
-      "date": "2026-10-14T07:00:00Z"
-    },
-    {
-      "source": "Google — BCB reservas",
-      "title": "Reservas de oro llegan a 25,3 toneladas y concentran el 87% de las reservas internacionales - La Razón Digital Bolivia",
-      "desc": "Reservas de oro llegan a 25,3 toneladas y concentran el 87% de las reservas internacionales&nbsp;&nbsp;La Razón Digital Bolivia",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQ3EzUkFBWHpuV3pmQm5NbEktNE91RjhXSHA5a1BRRWhBcUtqUGl4ODZfY0NMN0NybmhBSXduMHViWHpmNGpSOGdLakJfbkhTRHlRNl8tcmxhck8tS1o1TjByblhXMU1IaFlsTXNGanY0XzFIUi1jV25rNElxZzZ4TVhHSGpQWVU2Ymh5QVVkRW0wamdfdDVuYUpGY1hNVXRxSWpMbVctUmoySUxuZy1JTGs2Nm1zV1VFQmtiQ2g0aGRZNFBmazc4ZU1rb3ItUk1HbTctMzNR?oc=5",
-      "date": "2026-10-09T07:00:00Z"
     }
   ],
   "prediction": {
-    "buyTomorrow": 11.84,
-    "sellTomorrow": 11.89,
-    "changeBuy": -0.05,
-    "changeSell": -0.05,
+    "buyTomorrow": 11.85,
+    "sellTomorrow": 11.9,
+    "changeBuy": -0.02,
+    "changeSell": -0.03,
     "trend": "baja",
     "confidence": "alta",
     "basedOnDays": 7
@@ -4486,6 +4486,11 @@
       "date": "2026-12-18",
       "buy": 11.89,
       "sell": 11.94
+    },
+    {
+      "date": "2026-12-19",
+      "buy": 11.87,
+      "sell": 11.93
     }
   ]
 }
