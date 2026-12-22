@@ -1,27 +1,27 @@
 {
-  "lastUpdated": "2026-12-21T20:35:42Z",
+  "lastUpdated": "2026-12-22T02:56:54Z",
   "displayDate": "lunes 21 de diciembre, 2026",
   "binance": {
-    "buy": 11.8,
-    "sell": 11.85,
+    "buy": 11.82,
+    "sell": 11.87,
     "available": true,
     "source": "binance_p2p"
   },
   "eldorado": {
     "buy": 11.88,
-    "sell": 11.74,
+    "sell": 11.76,
     "available": true,
     "source": "api_dbb_eldorado"
   },
   "takenos": {
-    "buy": 12.08,
-    "sell": 11.68,
+    "buy": 12.11,
+    "sell": 11.7,
     "available": true,
     "source": "api_dbb_takenos"
   },
   "wallbit": {
-    "buy": 12.0,
-    "sell": 11.65,
+    "buy": 12.02,
+    "sell": 11.67,
     "available": true,
     "source": "api_dbb_wallbit"
   },
@@ -32,26 +32,26 @@
     "source": "api_dbb_airtm"
   },
   "bybit": {
-    "buy": 11.81,
-    "sell": 11.8,
+    "buy": 11.87,
+    "sell": 11.83,
     "available": true,
     "source": "api_dbb_bybit"
   },
   "saldoar": {
-    "buy": 11.96,
-    "sell": 11.6,
+    "buy": 11.94,
+    "sell": 11.63,
     "available": true,
     "source": "api_dbb_saldoar"
   },
   "bcb": {
     "officialBuy": 11.74,
     "officialSell": 11.74,
-    "referentialBuy": 11.8,
-    "referentialSell": 11.85,
+    "referentialBuy": 11.82,
+    "referentialSell": 11.87,
     "vrdBuy": 9.79,
     "vrdSell": 10.0,
     "source": "api_dbb_officialRate",
-    "fetchedAt": "2026-12-21T20:35:36Z"
+    "fetchedAt": "2026-12-22T02:56:47Z"
   },
   "banks": [
     {
@@ -108,52 +108,59 @@
   "news": [
     {
       "source": "El Deber",
-      "title": "La FIFA sanciona por manipulación de partidos al club colombiano Boyacá Chicó",
-      "desc": "La FIFA sancionó al club colombiano Boyacá Chicó con la pérdida de 24 puntos en la temporada 2027, repartidos entre los torneos Apertura y Clausura, por infringir las normas contra la manipulación de …",
-      "link": "https://eldeber.com.bo/deportes/fifa-sanciona-manipulacion-partidos-club-colombiano-boyaca-chico_1797884589",
-      "date": "2026-12-21T20:23:09Z"
+      "title": "Cinco jueces se excusan de atender el caso de Álvaro Gutiérrez y su audiencia sigue sin fecha",
+      "desc": "Gutiérrez fue aprehendido el sábado e imputado por tráfico de influencias, consorcio y prevaricato. La Fiscalía solicita 180 días de detención preventiva en Palmasola",
+      "link": "https://eldeber.com.bo/santa-cruz/cinco-jueces-excusan-atender-caso-alvaro-gutierrez-audiencia-sigue-fecha_1797901980",
+      "date": "2026-12-22T01:13:00Z"
+    },
+    {
+      "source": "El Deber",
+      "title": "Fiscalía revela chats entre los jueces Gutiérrez y Áñez y los considera indicios de una relación de amistad",
+      "desc": "La fiscal departamental, Rose María Barrientos, afirmó que existen conversaciones, fotografías y registros de encuentros entre ambos administradores de justicia. El Ministerio Público sostiene que Gut…",
+      "link": "https://eldeber.com.bo/santa-cruz/fiscalia-revela-chats-jueces-gutierrez-anez-considera-indicios-relacion-amistad_1797901320",
+      "date": "2026-12-22T01:02:00Z"
+    },
+    {
+      "source": "El Deber",
+      "title": "Perú presenta proyecto de nuevo terminal portuario que requerirá 286 millones de inversión",
+      "desc": "La Agencia de Promoción de la Inversión Privada (Proinversión) señaló en un comunicado que la obra busca potenciar el corredor logístico del norte y fortalecer la competitividad de los sectores agroex…",
+      "link": "https://eldeber.com.bo/mundo/peru-presenta-proyecto-nuevo-terminal-portuario-requerira-286-millones-inversion_1797900828",
+      "date": "2026-12-22T00:53:48Z"
     },
     {
       "source": "La Razón",
-      "title": "Paz respalda a Urioste y cuestiona el papel de la Fiscalía y la Justicia",
-      "desc": "El Ministerio de Gobierno negó que el Ejecutivo interfiera en las decisiones judiciales y afirmó que la autonomía de la Justicia no puede amparar actos de prevaricato \nThe post Paz respalda a Urioste …",
-      "link": "https://larazon.bo/nacional/2026/12/21/paz-respalda-a-urioste-y-cuestiona-el-papel-de-la-fiscalia-y-la-justicia/",
-      "date": "2026-12-21T20:21:28Z"
-    },
-    {
-      "source": "El Deber",
-      "title": "Gutiérrez sigue sin juez ni fecha para su audiencia cautelar tras tres excusas",
-      "desc": "La Fiscalía imputó al juez por presunto tráfico de influencias, consorcio y prevaricato; y solicitó 180 días de detención preventiva en Palmasola. Su defensa advirtió que, si no se define su situación…",
-      "link": "https://eldeber.com.bo/santa-cruz/gutierrez-sigue-juez-fecha-audiencia-cautelar-tres-excusas_1797884447",
-      "date": "2026-12-21T20:20:47Z"
+      "title": "Lara califica de ‘despilfarro’ el PGE 2027 y cuestiona gastos del Gobierno",
+      "desc": "El vicepresidente observó los recursos destinados al avión presidencial y los viajes de ministros. También advirtió que el presupuesto podría entrar en vigencia mediante un decreto supremo.\nThe post L…",
+      "link": "https://larazon.bo/nacional/2026/12/21/lara-califica-de-despilfarro-el-pge-2027-y-cuestiona-gastos-del-gobierno/",
+      "date": "2026-12-22T00:13:18Z"
     },
     {
       "source": "La Razón",
-      "title": "CEPB alista reglamento para designar a sus representantes en la Agencia Boliviana de Inversiones",
-      "desc": "La entidad empresarial busca establecer criterios de 'idoneidad, experiencia y capacidad' para elegir a los delegados\nThe post CEPB alista reglamento para designar a sus representantes en la Agencia B…",
-      "link": "https://larazon.bo/economia-y-empresa/2026/12/21/cepb-alista-reglamento-para-designar-a-sus-representantes-en-la-agencia-boliviana-de-inversiones/",
-      "date": "2026-12-21T20:09:25Z"
+      "title": "Fiscalía reactiva la investigación contra el exprocurador Wilfredo Chávez",
+      "desc": "El caso está relacionado con contratos de servicios legales que habrían ocasionado un daño económico superior a Bs 5,4 millones.\nThe post Fiscalía reactiva la investigación contra el exprocurador Wilf…",
+      "link": "https://larazon.bo/nacional/2026/12/21/fiscalia-reactiva-la-investigacion-contra-el-exprocurador-wilfredo-chavez/",
+      "date": "2026-12-22T00:04:25Z"
     },
     {
       "source": "El Deber",
-      "title": "Pobladores regalan una vaquilla al presidente Rodrigo Paz",
-      "desc": "El mandatario se sorprendió por el regalo de los comunarios en agradecimiento al impulso de la infraestructura hidráulica, con una inversión de Bs 84,6 millones",
-      "link": "https://eldeber.com.bo/pais/pobladores-regalan-vaquilla-presidente-rodrigo-paz_1797883545",
-      "date": "2026-12-21T20:05:45Z"
+      "title": "Fiscalía imputa a ex concejal de San Matías señalado como \"jefe de las sucursales del PCC en Bolivia\"",
+      "desc": "La fiscal Rosemary Barrientos afirmó que el exconcejal dirigía réplicas del PCC en provincias fronterizas y que existen indicios que lo vinculan con los recientes asesinatos registrados en la frontera…",
+      "link": "https://eldeber.com.bo/santa-cruz/fiscalia-imputa-exconcejal-san-matias-senalado-jefe-sucursales-pcc_1797897138",
+      "date": "2026-12-21T23:52:18Z"
     },
     {
       "source": "El Deber",
-      "title": "Incendio en almacén de reciclaje alarma a vecinos de Alto Següencoma por una fuga de gas",
-      "desc": "El fuego generó una densa columna de humo negro y amenazó viviendas y edificios cercanos. Bomberos, la Policía y personal de YPFB se movilizaron para controlar la emergencia.",
-      "link": "https://eldeber.com.bo/pais/incendio-almacen-reciclaje-alarma-vecinos-alto-seguencoma-fuga-gas_1797878125",
-      "date": "2026-12-21T18:35:25Z"
+      "title": "“Hay mineros con más de $us 100 millones”: exdirigente de la COB pide elevar aportes del sector hasta el 40%",
+      "desc": "Jaime Solares afirmó que algunos cooperativistas mineros acumulan patrimonios superiores a los $us 100 millones y cuestionó que su contribución al Estado ronde el 10%",
+      "link": "https://eldeber.com.bo/pais/hay-mineros-us-100-millones-exdirigente-cob-pide-elevar-aportes-sector-40_1797894257",
+      "date": "2026-12-21T23:04:17Z"
     },
     {
-      "source": "El Deber",
-      "title": "OpenAI desactiva un modelo de IA que debía optimizar chips y acabó organizando una boda virtual",
-      "desc": "OpenAI ha detenido un experimento después de que los agentes que creó mostraran comportamientos inesperados como la construcción de un mundo virtual para celebrar una boda colectiva, a la que incluso …",
-      "link": "https://eldeber.com.bo/bbc/openai-desactiva-modelo-ia-debia-optimizar-chips-acabo-organizando-boda-virtual_1797871628",
-      "date": "2026-12-21T16:47:08Z"
+      "source": "La Razón",
+      "title": "‘Estamos confundidos’, dicen los choferes sobre la propuesta oficial por el diésel",
+      "desc": "El secretario general de la organización informó que el sector recibió una propuesta de modificación normativa, pero consideró que su contenido no responde a la principal demanda\nThe post &#8216;Estam…",
+      "link": "https://larazon.bo/economia-y-empresa/2026/12/21/estamos-confundidos-dicen-los-choferes-sobre-la-propuesta-oficial-por-el-diesel/",
+      "date": "2026-12-21T22:24:18Z"
     },
     {
       "source": "Google — BCB reservas",
@@ -213,10 +220,10 @@
     },
     {
       "source": "Google — FMI Bolivia",
-      "title": "FMI decide nuevo desembolso de crédito para Bolivia: $us 214 millones - Los Tiempos",
-      "desc": "FMI decide nuevo desembolso de crédito para Bolivia: $us 214 millones&nbsp;&nbsp;Los Tiempos",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT3lfUlBKdmtON2NHS3puT1FDS2w2b2dINFlEVlMxWGJxa2ZCS2lWdjhjSzRsSldWVm91Zk5oSWcwVjllNy1wb0F5YTd6ODBubkt5M216RmtQdkdIOXpDcXdMV1pYZ1NrVExzcHpoWGJUbFdnRmhTWHRVM1BwUE5JZlYxQ1BsYURyRjg4eHFYQWhTdHVnRm9CR0JON0VHSlpXcXF0bDlTVWgwUjFlYVVlYktHbFVmZw?oc=5",
-      "date": "2026-12-18T01:41:38Z"
+      "title": "FMI aprueba nuevo desembolso de $us 214 millones para Bolivia y pronóstica contracción del 3 % este año - ANF Agencia de Noticias Fides Bolivia",
+      "desc": "FMI aprueba nuevo desembolso de $us 214 millones para Bolivia y pronóstica contracción del 3 % este año&nbsp;&nbsp;ANF Agencia de Noticias Fides Bolivia",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeFZiZDRmVUhHSmUzUEhGUlRoMHFmQm1pVk9RNkdwUHlrV0N3c1RaZ2dCMm5vWnFZTV9XNWlUbjJTQ1VObVk4elJhT3JiN21NRVlBMDROVDZXTXZ0RG5rMGhzVGN1RlZxaUpQR3ZKWUs2T1E0bnRJLVRJMEVSQnVPYzBEeFM3WU1rQmlNbllaT0dqdWRrNzJuQms2eGl2d3Vsb0w1blhzMnNib1A5WWxQVWhGakJIRTNDc0ZPNUxLWVVGNl9WYmVpSGZ6MnVvNXBpdEM2NmJB?oc=5",
+      "date": "2026-12-18T01:17:00Z"
     },
     {
       "source": "Google — USDT Bolivia",
@@ -240,18 +247,18 @@
       "date": "2026-12-13T08:00:00Z"
     },
     {
+      "source": "Google — Dólar Bolivia",
+      "title": "Precio del dólar hoy en Bolivia: cotización de cierre del 11 de diciembre - Infobae",
+      "desc": "Precio del dólar hoy en Bolivia: cotización de cierre del 11 de diciembre&nbsp;&nbsp;Infobae",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT0JQa0d6Wm84TkhkVHhFc1BZNUswazhWN1FMMDF5aGpHUFFXT2tsNjl1b2RqV2ZJTFBHSXMyRW1rdTkyeGtMTXpaQjJoM0xkY1dSWTlXdFAtM2JoYTBxM09nSHVwWXlIaUE5VWEzMHFGMm01enpfZFBqVEpVMm95a1JUYzJCXzBaMVNidkFvbDN6Z0k3UUY3V1JpQXlMLWZKd1ZXSks0dlF6czJydnNMRFBudnV2elpJ0gHTAUFVX3lxTE5GR0kxVV9SZlJkdUgwX2xmOTE1S0JxTHY1Z1NsVmwwNTFLNmpiQXJZNExKUHZuNkIzaTR6aEV6blpsQjN6MHFQNGN2ZFhFdDRVRnBIdkNrSWtVZVM3bXZKeW1BN05TVEhNSDBoYjZnQ213MDlSY01UaWtMSUFlc1JETjlMUWlhdXJ2NWZRNFBkSGxRY19kR0lRSGZWZXlVUUdJRkw2NGQxb0doekxVTW9XUWluXzY4MU1nUHdHcy1RanBuaVJQYTFNcW93YU45eWJOeDA?oc=5",
+      "date": "2026-12-11T08:00:00Z"
+    },
+    {
       "source": "Google — INE inflación",
       "title": "El INE informa que cómo está la inflación hasta noviembre: revisa las cifras - Bolivia.com",
       "desc": "El INE informa que cómo está la inflación hasta noviembre: revisa las cifras&nbsp;&nbsp;Bolivia.com",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa0ljaEpobVB4Vkhac29jTkJaYlVlRjFwNlp5MTFWQjRQSEJ5dkRpZm94bnRyZE1EdDFQUFdTcFNpeEpVUS1YMUR4UUV0NThEQVRNQVVPRHBFS25sajRXV3FnbjFuTF9CQ2dSNmM5TmN2VlQtbktDZG1iR3l5SEk5U2FISGlkS2RvTm5WMklUN09CQkRYdWJ5UDBiSV9wcW0xVW93QjNQUWx0X0g4Qm9yUXRldXZPT1Bw?oc=5",
       "date": "2026-12-08T19:35:42Z"
-    },
-    {
-      "source": "Google — Dólar Bolivia",
-      "title": "Dólar hoy en Bolivia: cotización de cierre del 3 de diciembre - Infobae",
-      "desc": "Dólar hoy en Bolivia: cotización de cierre del 3 de diciembre&nbsp;&nbsp;Infobae",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNLWpFTldMQmx1NzhpY1FLS3J2SGFWSnRIQ0VmaG5Nd1d6dkEydUM4SGxlcTl6ZXNmTkgtTU5EUE1rWWtUREs4YlI2cVRraEZBWGN2TEo3QVlYd2xaS3o1clp4MUUyMzBUa2g4cmpibmNsNHN2ckItVHBQNDR5WmpjeUQ2Q0c5OUFZVm1ncnk3dERITXF1dlZVVDc4TGVWR1ZaSG5NMGk0Mm7SAcMBQVVfeXFMUGlXX3ZxSVFmamtTZVNXN0RNTDdLcG0tTlNYaUxMQ2hNV1NfTDJxREc3QWVBYUdsOHlfM3RTanNzdzB4NEpKaFFJZkU3Vk56WEZjZXFtQlVFYTNYMkpWWmlkQXRzdl9BaWpGcVoxbzZ3bEhNd3Zxd2hEY1ZEREtRdFZHWjZqeDBaLUlZWTcwZ2dHcldIMnpxQmhDWUZta0pTdXBMdUo1MnFxRHk3Q2JDcTZhcWhweVNGRkNBTzF4R05KcVhF?oc=5",
-      "date": "2026-12-03T08:00:00Z"
     },
     {
       "source": "Google — INE inflación",
@@ -273,20 +280,13 @@
       "desc": "Banco Central de Bolivia proyecta triplicar en 2027 reservas internacionales en divisas&nbsp;&nbsp;Correo del Sur",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSkNFMmI3VGxWdE9BTHYxbV9BcTQ0SDktWDdmUi03QllhVlMxWm5xdVowQm44WjF3S1JNWnh2X3ktWGFGQTBtZGdvRzdpaW4wTGI3NDJ0LVM0dDdHWnNNM1JTTGVUY3VzR0pubXdkRzVWS3h1Y1dERC0wOUxsQU00RGRUWlZCNnppY0Fqc3c2a2hHeDZDOUFLM19iSi1oM1pRa1FyeHpmeWhEUW1aaWJvU1poSVRiakQwaW5XM1VsaW5SbDgxVnZNbUpOdWJ5U21k?oc=5",
       "date": "2026-11-24T08:00:00Z"
-    },
-    {
-      "source": "Google — Economía Bolivia",
-      "title": "Bolivia reduce su riesgo país más de 58% y busca inversiones - Rumbo Minero",
-      "desc": "Bolivia reduce su riesgo país más de 58% y busca inversiones&nbsp;&nbsp;Rumbo Minero",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcXB1bEc0Q0h3YkpQZ1BIRklWTllsTGlRcGh2SG5HUUdJSlpMU2xyZXM0Tlc2ODZNTlNMVzJUaDU5NFIwVlBGbUdSVGJVVnA2R3FvNVc5cmM4TzF3eE43SmVvR0pGOEt0X3ZEdmtxM3pqRXhRZF9STWFpMEJzamJUTWU2RnUtWkpWaV9xczNTQ1BJcE9adlFodi1xeUM?oc=5",
-      "date": "2026-11-23T08:00:00Z"
     }
   ],
   "prediction": {
-    "buyTomorrow": 11.82,
-    "sellTomorrow": 11.87,
-    "changeBuy": 0.02,
-    "changeSell": 0.02,
+    "buyTomorrow": 11.83,
+    "sellTomorrow": 11.88,
+    "changeBuy": 0.01,
+    "changeSell": 0.01,
     "trend": "alza",
     "confidence": "alta",
     "basedOnDays": 7
@@ -4494,8 +4494,8 @@
     },
     {
       "date": "2026-12-21",
-      "buy": 11.8,
-      "sell": 11.85
+      "buy": 11.82,
+      "sell": 11.87
     }
   ]
 }
