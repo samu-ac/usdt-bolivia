@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-22T02:56:54Z",
-  "displayDate": "lunes 21 de diciembre, 2026",
+  "lastUpdated": "2026-12-22T05:45:26Z",
+  "displayDate": "martes 22 de diciembre, 2026",
   "binance": {
-    "buy": 11.82,
-    "sell": 11.87,
+    "buy": 11.81,
+    "sell": 11.86,
     "available": true,
     "source": "binance_p2p"
   },
@@ -14,7 +14,7 @@
     "source": "api_dbb_eldorado"
   },
   "takenos": {
-    "buy": 12.11,
+    "buy": 12.1,
     "sell": 11.7,
     "available": true,
     "source": "api_dbb_takenos"
@@ -33,25 +33,25 @@
   },
   "bybit": {
     "buy": 11.87,
-    "sell": 11.83,
+    "sell": 11.82,
     "available": true,
     "source": "api_dbb_bybit"
   },
   "saldoar": {
     "buy": 11.94,
-    "sell": 11.63,
+    "sell": 11.62,
     "available": true,
     "source": "api_dbb_saldoar"
   },
   "bcb": {
-    "officialBuy": 11.74,
-    "officialSell": 11.74,
-    "referentialBuy": 11.82,
-    "referentialSell": 11.87,
+    "officialBuy": 11.71,
+    "officialSell": 11.71,
+    "referentialBuy": 11.81,
+    "referentialSell": 11.86,
     "vrdBuy": 9.79,
     "vrdSell": 10.0,
     "source": "api_dbb_officialRate",
-    "fetchedAt": "2026-12-22T02:56:47Z"
+    "fetchedAt": "2026-12-22T05:45:19Z"
   },
   "banks": [
     {
@@ -61,28 +61,18 @@
     },
     {
       "name": "BCP",
-      "buy": 11.24,
-      "sell": 12.04
+      "buy": 11.21,
+      "sell": 12.01
     },
     {
       "name": "Banco Bisa",
-      "buy": 11.04,
-      "sell": 11.95
+      "buy": 11.01,
+      "sell": 11.92
     },
     {
       "name": "BNB",
-      "buy": 10.94,
-      "sell": 12.04
-    },
-    {
-      "name": "Banco FIE",
-      "buy": 10.74,
-      "sell": 12.09
-    },
-    {
-      "name": "Banco Económico",
-      "buy": 10.74,
-      "sell": 12.04
+      "buy": 10.91,
+      "sell": 12.01
     },
     {
       "name": "Banco Unión",
@@ -90,9 +80,19 @@
       "sell": 12.04
     },
     {
+      "name": "Banco FIE",
+      "buy": 10.71,
+      "sell": 12.06
+    },
+    {
+      "name": "Banco Económico",
+      "buy": 10.71,
+      "sell": 12.01
+    },
+    {
       "name": "Mercantil Santa Cruz",
-      "buy": 10.73,
-      "sell": 12.04
+      "buy": 10.7,
+      "sell": 12.01
     },
     {
       "name": "BancoSol",
@@ -102,10 +102,24 @@
     {
       "name": "Banco Ganadero",
       "buy": null,
-      "sell": 12.04
+      "sell": 12.01
     }
   ],
   "news": [
+    {
+      "source": "La Razón",
+      "title": "Nacionalización",
+      "desc": "El 21 de diciembre se celebra el día del minero y, simultáneamente, el día del petrolero. En el caso del minero, hace referencia a la masacre de Catavi en 1942 y en el petrolero, a la nacionalización …",
+      "link": "https://larazon.bo/opinion/columnistas/2026/12/22/nacionalizacion/",
+      "date": "2026-12-22T04:15:50Z"
+    },
+    {
+      "source": "Google — Dólar Bolivia",
+      "title": "¿A cuánto estará el dólar este martes? Conozca la cotización oficial en Bolivia - Red Uno",
+      "desc": "¿A cuánto estará el dólar este martes? Conozca la cotización oficial en Bolivia&nbsp;&nbsp;Red Uno",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRXUyR01MdElLbGRaQ1Y3aFNOTjdqcDNZMDhGNEgxSkJoNFk5RVZtY0xkNjRzbTNRRUR5V29vcHBvbmpYVzRXcFd4M2x1elpzUWh1b0d2ZklQUE5jeEtVdEdadlVXQ1EwZzBhY1hOeVY3dlN1N01LNk1YSk82a3R0TUNDXzBFVVpTWldSVHQ0N3FsRExLcFJteGdOX29abTBnNXE0QW1jUjdRY2FJT1BXMTlzaldtblhQVWlDMEtnWXR5akUwRmc?oc=5",
+      "date": "2026-12-22T03:41:35Z"
+    },
     {
       "source": "El Deber",
       "title": "Cinco jueces se excusan de atender el caso de Álvaro Gutiérrez y su audiencia sigue sin fecha",
@@ -156,11 +170,11 @@
       "date": "2026-12-21T23:04:17Z"
     },
     {
-      "source": "La Razón",
-      "title": "‘Estamos confundidos’, dicen los choferes sobre la propuesta oficial por el diésel",
-      "desc": "El secretario general de la organización informó que el sector recibió una propuesta de modificación normativa, pero consideró que su contenido no responde a la principal demanda\nThe post &#8216;Estam…",
-      "link": "https://larazon.bo/economia-y-empresa/2026/12/21/estamos-confundidos-dicen-los-choferes-sobre-la-propuesta-oficial-por-el-diesel/",
-      "date": "2026-12-21T22:24:18Z"
+      "source": "Google — Dólar Bolivia",
+      "title": "¿A cuánto está el dólar este lunes? Estas son las cotizaciones en Bolivia - Red Uno",
+      "desc": "¿A cuánto está el dólar este lunes? Estas son las cotizaciones en Bolivia&nbsp;&nbsp;Red Uno",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMTh6ak5mdkRDTER1LWlKTmhRMHdHRkZZOWtHcUliMDlrYmUyZlJFdnJsbktwY2RBQThRWm83Qkk5SFk4ZnB0MW1tejB4VkMxMXR5cmgya0o0bzcwNHd6aGFlWE85V29KcXhNRWJrSGVNRTFDbkZmN3IwV0M1Y1liUWlhWnRRUm5tc0tlSV9MS04tMjluZGE5R0tyR2I3dkt4N2VxT3RWRFV3NW1wdzN3YVJLZnR6XzdqR09KVEF3?oc=5",
+      "date": "2026-12-21T17:41:35Z"
     },
     {
       "source": "Google — BCB reservas",
@@ -168,13 +182,6 @@
       "desc": "Presidente del BCB espera que lleguen más desembolsos de préstamos para cerrar el año con unas RIN fortalecidas&nbsp;&nbsp;ANF Agencia de Noticias Fides Bolivia",
       "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPcW1aWFNvaFh4UzVHYXF1R3c3Rm1VNEYyQVR6cDFoMUZTblRrWVBSZ1hGYmR6eXpxUk1zSWNVOUhnOHluX0IyYURMSjZxa3NxSDVaUF9NejU0ZWhaalJTaHFnZWRUR05oUm9OQk1LdFpOUTkzVk5QSXVYeHY0NkZEbkUwMHZBVzBmVjRld25EUDFSQ2swZUNRd0Z0SG1JSkVLMDYyNHNseGVQdWU4Y0Z1RkI0cFNGd0dUNC1rS05SZG56a0dnYUhFS2R0ZjRKR3lncGZwXzVIazA1TGN4Zk5VZ0kwX2o?oc=5",
       "date": "2026-12-21T14:40:00Z"
-    },
-    {
-      "source": "Google — Dólar Bolivia",
-      "title": "¿A cuánto está el dólar en Bolivia este lunes 21 de diciembre? Revisa las cotizaciones - Red Uno",
-      "desc": "¿A cuánto está el dólar en Bolivia este lunes 21 de diciembre? Revisa las cotizaciones&nbsp;&nbsp;Red Uno",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYUtRcUNYTjFUTmZzbkh1QTFMYmZTNk9MM0c1Vnp0cjdiRm5DeVJzcVRRbVNwZG5PQ0hwUE5RS3dQLUpmNkp0TTBCX040andyQWlJOFJOQnZLUEJWU2I3OHhfaDNFTF9jV2lMdkpoSVdPZGJOak04RW12V0VtUFVMT19KR2NIRlZKYzRGdGM3dGx1X0k2N1dXWVJ3VlZfZ0tLeHdjOE80NGtndXVwZWE2ZEo4YkpLbXhMNmlrQnR2eWNTRGFWdzJPS1JaUWRrMTA?oc=5",
-      "date": "2026-12-21T10:51:28Z"
     },
     {
       "source": "Google — Dólar Bolivia",
@@ -273,18 +280,11 @@
       "desc": "Bolivia está cumpliendo indicadores acordados con FMI, espera desembolso en diciembre: banco central&nbsp;&nbsp;El Nuevo Herald",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUUFOc1ItZW54b3pyQjVvWGN4T1dNQnJaR2FwZFE2S3A2NktlT2psek1tY2IyQ2JmVTdEcVdMS01JVy11SE03blRaU0Y1UXJVRF9kZzhuRk1BeGxpV2Z6ZlZUWFF3RklOU1JGc29fZzlGUV9PdDY3djFWVThIRlVYTA?oc=5",
       "date": "2026-11-24T16:52:10Z"
-    },
-    {
-      "source": "Google — BCB reservas",
-      "title": "Banco Central de Bolivia proyecta triplicar en 2027 reservas internacionales en divisas - Correo del Sur",
-      "desc": "Banco Central de Bolivia proyecta triplicar en 2027 reservas internacionales en divisas&nbsp;&nbsp;Correo del Sur",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSkNFMmI3VGxWdE9BTHYxbV9BcTQ0SDktWDdmUi03QllhVlMxWm5xdVowQm44WjF3S1JNWnh2X3ktWGFGQTBtZGdvRzdpaW4wTGI3NDJ0LVM0dDdHWnNNM1JTTGVUY3VzR0pubXdkRzVWS3h1Y1dERC0wOUxsQU00RGRUWlZCNnppY0Fqc3c2a2hHeDZDOUFLM19iSi1oM1pRa1FyeHpmeWhEUW1aaWJvU1poSVRiakQwaW5XM1VsaW5SbDgxVnZNbUpOdWJ5U21k?oc=5",
-      "date": "2026-11-24T08:00:00Z"
     }
   ],
   "prediction": {
-    "buyTomorrow": 11.83,
-    "sellTomorrow": 11.88,
+    "buyTomorrow": 11.82,
+    "sellTomorrow": 11.87,
     "changeBuy": 0.01,
     "changeSell": 0.01,
     "trend": "alza",
@@ -4496,6 +4496,11 @@
       "date": "2026-12-21",
       "buy": 11.82,
       "sell": 11.87
+    },
+    {
+      "date": "2026-12-22",
+      "buy": 11.81,
+      "sell": 11.86
     }
   ]
 }
