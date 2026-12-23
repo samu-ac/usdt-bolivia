@@ -1,57 +1,57 @@
 {
-  "lastUpdated": "2026-12-23T18:25:18Z",
+  "lastUpdated": "2026-12-23T23:54:28Z",
   "displayDate": "miercoles 23 de diciembre, 2026",
   "binance": {
-    "buy": 11.71,
-    "sell": 11.75,
+    "buy": 11.75,
+    "sell": 11.81,
     "available": true,
     "source": "binance_p2p"
   },
   "eldorado": {
-    "buy": 11.82,
-    "sell": 11.66,
+    "buy": 11.8,
+    "sell": 11.7,
     "available": true,
     "source": "api_dbb_eldorado"
   },
   "takenos": {
-    "buy": 11.99,
-    "sell": 11.59,
+    "buy": 12.04,
+    "sell": 11.65,
     "available": true,
     "source": "api_dbb_takenos"
   },
   "wallbit": {
-    "buy": 11.91,
-    "sell": 11.56,
+    "buy": 11.97,
+    "sell": 11.62,
     "available": true,
     "source": "api_dbb_wallbit"
   },
   "airtm": {
-    "buy": 11.92,
-    "sell": 11.33,
+    "buy": 11.98,
+    "sell": 11.39,
     "available": true,
     "source": "api_dbb_airtm"
   },
   "bybit": {
-    "buy": 11.72,
-    "sell": 11.71,
+    "buy": 11.79,
+    "sell": 11.78,
     "available": true,
     "source": "api_dbb_bybit"
   },
   "saldoar": {
-    "buy": 11.84,
-    "sell": 11.5,
+    "buy": 11.86,
+    "sell": 11.53,
     "available": true,
     "source": "api_dbb_saldoar"
   },
   "bcb": {
     "officialBuy": 11.67,
     "officialSell": 11.67,
-    "referentialBuy": 11.71,
-    "referentialSell": 11.75,
+    "referentialBuy": 11.75,
+    "referentialSell": 11.81,
     "vrdBuy": 9.79,
     "vrdSell": 10.0,
     "source": "api_dbb_officialRate",
-    "fetchedAt": "2026-12-23T18:25:12Z"
+    "fetchedAt": "2026-12-23T23:54:22Z"
   },
   "banks": [
     {
@@ -107,88 +107,88 @@
   ],
   "news": [
     {
-      "source": "La Razón",
-      "title": "Sucre: Renovarán más de 24.000 luminarias con tecnología led",
-      "desc": "El proyecto tiene una inversión referencial de 6.3 millones de dólares del BID\nThe post Sucre: Renovarán más de 24.000 luminarias con tecnología led appeared first on La Razón.",
-      "link": "https://larazon.bo/ciudades/2026/12/23/sucre-renovaran-mas-de-24-000-luminarias-con-tecnologia-led/",
-      "date": "2026-12-23T18:16:32Z"
+      "source": "El Deber",
+      "title": "Rescatan a los primeros 17 mineros atrapados en Sorata; reciben atención médica",
+      "desc": "El rescate se desarrolla después de que el ministro Justiniano confirmara que se logró establecer contacto con 27 mineros que permanecían atrapados y con vida",
+      "link": "https://eldeber.com.bo/pais/sorata-rescatan-primeros-mineros-atrapados-san-lorenzo_1798068572",
+      "date": "2026-12-23T23:29:32Z"
     },
     {
       "source": "La Razón",
-      "title": "El consumo de carne bovina cae en 14% por bloqueos y alza de costos: Fegasacruz",
-      "desc": "El presidente de Fegasacruz dijo que en los primeros 10 meses de este año, las exportaciones de carne bovina marcaron un récord superaron el valor de todo el año 2025\nThe post El consumo de carne bovi…",
-      "link": "https://larazon.bo/economia-y-empresa/2026/12/23/el-consumo-de-carne-bovina-cae-en-14-por-bloqueos-y-alza-de-costos-fegasacruz/",
-      "date": "2026-12-23T18:11:22Z"
+      "title": "Sorata: 17 mineros salieron de la mina y uno se retiró",
+      "desc": "El operativo cuenta con personal especializado, efectivos militares y equipos de bombeo para facilitar el acceso y la evacuación de los mineros.\nThe post Sorata: 17 mineros salieron de la mina y uno s…",
+      "link": "https://larazon.bo/sociedad/2026/12/23/sorata-17-mineros-salieron-de-la-mina-y-uno-se-retiro/",
+      "date": "2026-12-23T23:29:06Z"
     },
     {
       "source": "La Razón",
-      "title": "La jueza Carla Lorena Áñez es nuevamente aprehendida",
-      "desc": "La jueza Carla Lorena Áñez se presentó este miércoles en la Fiscalía de Santa Cruz y fue aprehendida. El juez Álvaro Gutiérrez enfrenta un proceso por tráfico de influencias\nThe post La jueza Carla Lo…",
-      "link": "https://larazon.bo/nacional/2026/12/23/la-jueza-carla-lorena-anez-es-nuevamente-aprehendida/",
-      "date": "2026-12-23T17:57:13Z"
-    },
-    {
-      "source": "La Razón",
-      "title": "Automóvil Club Boliviano logra certificación de calidad ISO 9001:2015",
-      "desc": "El ACB es el segundo club social y deportivo de Bolivia en alcanzar esta certificación, después del Club de Tenis.\nThe post Automóvil Club Boliviano logra certificación de calidad ISO 9001:2015 appear…",
-      "link": "https://larazon.bo/sociedad/2026/12/23/automovil-club-boliviano-logra-certificacion-de-calidad-iso-90012015/",
-      "date": "2026-12-23T17:54:54Z"
-    },
-    {
-      "source": "La Razón",
-      "title": "‘Nuestras refinerías pueden competir’, asevera Rodrigo Paz",
-      "desc": "El presidente señaló que su administración impulsa proyectos para recuperar la capacidad energética del país y garantizar el abastecimiento durante las próximas cuatro décadas\nThe post &#8216;Nuestras…",
-      "link": "https://larazon.bo/economia-y-empresa/2026/12/23/nuestras-refinerias-pueden-competir-asevera-rodrigo-paz/",
-      "date": "2026-12-23T17:49:03Z"
+      "title": "EEUU y China prorrogan tregua arancelaria hasta el 10 de julio",
+      "desc": "Las relaciones comerciales entre las dos mayores economías del mundo han sido turbulentas\nThe post EEUU y China prorrogan tregua arancelaria hasta el 10 de julio appeared first on La Razón.",
+      "link": "https://larazon.bo/mundo/2026/12/23/eeuu-y-china-prorrogan-tregua-arancelaria-hasta-el-10-de-julio/",
+      "date": "2026-12-23T23:22:14Z"
     },
     {
       "source": "El Deber",
-      "title": "Vuelven a aprehender a la jueza Carla Lorena Áñez en la Fiscalía de Santa Cruz",
-      "desc": "La autoridad judicial debe declarar ante la comisión de fiscales anticorrupción. El juez Álvaro Gutiérrez, quien le concedió la libertad el pasado sábado, también está aprehendido y enfrenta una audie…",
-      "link": "https://eldeber.com.bo/santa-cruz/vuelven-aprehender-jueza-carla-lorena-anez-fiscalia-santa-cruz_1798047256",
-      "date": "2026-12-23T17:34:16Z"
+      "title": "Sorata: Sinchi Wayra envía dos bombas sumergibles para acelerar el rescate de mineros atrapados",
+      "desc": "Los equipos fueron proporcionados por el Grupo Minero Sinchi Wayra y corresponden al modelo Flygt 2201 HT, de fabricación sueca. Cada bomba tiene una potencia de 36 kilovatios (48 HP) y un peso de 385…",
+      "link": "https://eldeber.com.bo/la-paz/sorata-sinchi-wayra-envia-dos-bombas-sumergibles-acelerar-rescate-mineros-atrapados_1798067091",
+      "date": "2026-12-23T23:04:51Z"
     },
     {
-      "source": "Google — BCB reservas",
-      "title": "Banco Central Boliviano recibe nuevo crédito del FMI - La Radio del Sur",
-      "desc": "Banco Central Boliviano recibe nuevo crédito del FMI&nbsp;&nbsp;La Radio del Sur",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNmJWb1Myd1gzOF9oQThIY0phNkJkQzM3dFlCdzJoZkhaYjVfX2hmdHVnUlRVWVNyY3JaRTVHaVFNalNQUndibDVKTm9PZ1RlWHJOUjgyeXZaajQtaUxfcGZfZmdHaExvU3NPT2phZEtNUmtjVmczb3ZnUWZuYlV4SlJiaS16ZFFrMEkxTEIzaw?oc=5",
-      "date": "2026-12-23T17:26:15Z"
+      "source": "El Deber",
+      "title": "Sorata: ministro confirma que hay 27 mineros con vida, el operativo de rescate continúa",
+      "desc": "Según indicaron la mina tiene 60 metros de profundidad, lo que complica el trabajo de los buzos. Afirman que las bombas de agua siguen trabajando y de a poco, desciende el nivel",
+      "link": "https://eldeber.com.bo/pais/sorata-ministro-confirma-hay-27-mineros-vida-operativo-rescate-continua_1798066871",
+      "date": "2026-12-23T23:01:11Z"
+    },
+    {
+      "source": "La Razón",
+      "title": "Paz plantea captar recursos internacionales a fondo perdido para biodiversidad",
+      "desc": "La autoridad señaló que Bolivia cuenta con importantes reservas de agua dulce y una amplia biodiversidad que pueden convertirse en activos\nThe post Paz plantea captar recursos internacionales a fondo …",
+      "link": "https://larazon.bo/economia-y-empresa/2026/12/23/paz-plantea-captar-recursos-internacionales-a-fondo-perdido-para-biodiversidad/",
+      "date": "2026-12-23T22:57:48Z"
+    },
+    {
+      "source": "La Razón",
+      "title": "Sorata: ministro confirma que 27 mineros siguen con vida",
+      "desc": "Ernesto Justiniano informó que los trabajadores permanecen atrapados en la mina San Lorenzo de Luriacani\nThe post Sorata: ministro confirma que 27 mineros siguen con vida appeared first on La Razón.",
+      "link": "https://larazon.bo/sociedad/2026/12/23/sorata-ministro-confirma-que-27-mineros-siguen-con-vida/",
+      "date": "2026-12-23T22:57:19Z"
+    },
+    {
+      "source": "El Deber",
+      "title": "Invitan a descubrir Santa Cruz en familia durante el feriado largo",
+      "desc": "Son cinco propuestas en cinco regiones del departamento, en la que los visitantes podrán conocer las costumbres, la gastronomía, las tradiciones y la historia de cada pueblo",
+      "link": "https://eldeber.com.bo/santa-cruz/invitan-descubrir-santa-cruz-familia-feriado-largo_1798065948",
+      "date": "2026-12-23T22:45:48Z"
+    },
+    {
+      "source": "La Razón",
+      "title": "Adepor alerta sobre un panorama incierto para la producción porcina en 2027",
+      "desc": "En esta gestión, las granjas no lograron acompañar el crecimiento de la demanda debido a la reducción de la cadena productiva\nThe post Adepor alerta sobre un panorama incierto para la producción porci…",
+      "link": "https://larazon.bo/economia-y-empresa/2026/12/23/adepor-alerta-sobre-un-panorama-incierto-para-la-produccion-porcina-en-2027/",
+      "date": "2026-12-23T22:45:35Z"
+    },
+    {
+      "source": "El Deber",
+      "title": "Paraguay declara la catástrofe climática por los efectos de El Niño",
+      "desc": "En una conferencia de prensa, Alliana, acompañado por integrantes de su gabinete, jefes militares y otros funcionarios, indicó que la medida, adoptada mediante un decreto, permite \"emplear a las Fuerz…",
+      "link": "https://eldeber.com.bo/mundo/paraguay-declara-catastrofe-climatica-efectos-nino_1798065698",
+      "date": "2026-12-23T22:41:38Z"
     },
     {
       "source": "Google — Dólar Bolivia",
       "title": "¿A cuánto se cotiza el dólar paralelo en Bolivia? Estas son las referencias - Red Uno",
       "desc": "¿A cuánto se cotiza el dólar paralelo en Bolivia? Estas son las referencias&nbsp;&nbsp;Red Uno",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVUdLenBDVkhDbG9FTjNya0NsdDRFbEVnTWczcHhyelY1ZVp2ZzV4RHZneklZSXdHYzlqVTlKSzhWUUY3MmlfRF9HRTVfQ293OEM0VDk2azlybjJsYVc4TGtZQ3VMeWdfUnpkaVYxZVdSaER3bmJ2cm5feWN2ZEhGM2VaWXFzenhnT3VRQ1dFbEN5ejI5eDJIdkdhVFVkZzZ3ZUdKemFISGRuTEtUSFpwZHc4UE5kdGl3SWlqbGpaM1k?oc=5",
-      "date": "2026-12-23T17:01:36Z"
+      "date": "2026-12-23T20:27:07Z"
     },
     {
-      "source": "El Deber",
-      "title": "Gobierno anuncia que los recursos para las autonomías subirán un 35% en 2027",
-      "desc": "El mandatario cifró en más de 26.000 millones de bolivianos los recursos proyectados para las regiones y universidades. También anunció que el proyecto de ley para transferir el control del RAU a las …",
-      "link": "https://eldeber.com.bo/pais/gobierno-anuncia-recursos-autonomias-subiran-35-2027_1798045256",
-      "date": "2026-12-23T17:00:56Z"
-    },
-    {
-      "source": "El Deber",
-      "title": "\"Million Dollar Baby\" y otras 5 películas emblemáticas de Clint Eastwood",
-      "desc": "Con la muerte de Clint Eastwood, este martes, a los 96 años, la industria del cine ha perdido a una de sus grandes figuras",
-      "link": "https://eldeber.com.bo/bbc/million-dollar-baby-otras-5-peliculas-emblematicas-clint-eastwood_1798044569",
-      "date": "2026-12-23T16:49:29Z"
-    },
-    {
-      "source": "El Deber",
-      "title": "El Consejo de la División Profesional se reunirá este miércoles de forma virtual",
-      "desc": "La reunión fue convocada para las 19:00 y tendrá como principal objetivo analizar y definir el formato de los torneos del fútbol boliviano para la temporada 2027. También se abordarán los espacios de …",
-      "link": "https://eldeber.com.bo/deportes/consejo-division-profesional-reunira-este-miercoles-forma-virtual_1798044378",
-      "date": "2026-12-23T16:46:48Z"
-    },
-    {
-      "source": "El Deber",
-      "title": "Caen dos bolivianos en megaoperativo que incautó 481 kg de droga y armas en Argentina",
-      "desc": "Los agentes antidroga de la Policía argentina realizaron el seguimiento a la organización de traficantes, durante seis meses. Los narcotraficantes respondieron con disparos y se produjo un enfrentamie…",
-      "link": "https://eldeber.com.bo/pais/caen-dos-bolivianos-megaoperativo-incauto-481-kilos-droga-arsenal-armas-argentina_1798043711",
-      "date": "2026-12-23T16:35:11Z"
+      "source": "Google — BCB reservas",
+      "title": "Banco Central Boliviano recibe nuevo crédito del FMI - La Radio del Sur",
+      "desc": "Banco Central Boliviano recibe nuevo crédito del FMI&nbsp;&nbsp;La Radio del Sur",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNmJWb1Myd1gzOF9oQThIY0phNkJkQzM3dFlCdzJoZkhaYjVfX2hmdHVnUlRVWVNyY3JaRTVHaVFNalNQUndibDVKTm9PZ1RlWHJOUjgyeXZaajQtaUxfcGZfZmdHaExvU3NPT2phZEtNUmtjVmczb3ZnUWZuYlV4SlJiaS16ZFFrMEkxTEIzaw?oc=5",
+      "date": "2026-12-23T17:32:00Z"
     },
     {
       "source": "Google — FMI Bolivia",
@@ -196,13 +196,6 @@
       "desc": "PDES y SAF-FMI 2026-2030&nbsp;&nbsp;ANF Agencia de Noticias Fides Bolivia",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BV19rT3VFYU5NaHZnSFRLWWthTEZyY1o3NFhsNTN3dkpPV2Q0MXhfT0x2X0x2ZU5sMmhuUmNkdElHcWpXTktMZzRqOHNaQ25oVlZDS2E2UXZmRkdKYndmT2plYUtVNjAzNDFubHplR29fdjNTeVdXV3Fmd0g0SDA?oc=5",
       "date": "2026-12-23T13:16:31Z"
-    },
-    {
-      "source": "Google — FMI Bolivia",
-      "title": "Bolivia recibe vía Banco Central el segundo desembolso del FMI por $us 207, 2 millones - Los Tiempos",
-      "desc": "Bolivia recibe vía Banco Central el segundo desembolso del FMI por $us 207, 2 millones&nbsp;&nbsp;Los Tiempos",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMTMzM0liMEZXNmY0MmlBY0VyTkhsMFlXMHgtT0VqZ285QmlBNnh3RDBwem5xUEM1SlpDOGVYRU91WldxY2FHdDJaTktrbkxGcml2aGJ5M1lVN1V4RFNQVHlWMGpIUUVKVDZZYmE0VVMxWG9CUndxU0NyZ2w1MW82dEppTVJoY2VxellQczI2dklfRFl2MzEzRnotVHQ3djh5T1ZVWkRCWEFjUlFIM3VRRjNiOGgzb25fVVA3bQ?oc=5",
-      "date": "2026-12-23T12:39:46Z"
     },
     {
       "source": "Google — Dólar Bolivia",
@@ -247,6 +240,13 @@
       "date": "2026-12-22T17:26:33Z"
     },
     {
+      "source": "Google — FMI Bolivia",
+      "title": "El BCB recibe desembolso del FMI por $us 207, 2 millones; el dinero fortalecerá las reservas - Brújula Digital",
+      "desc": "El BCB recibe desembolso del FMI por $us 207, 2 millones; el dinero fortalecerá las reservas&nbsp;&nbsp;Brújula Digital",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONV9PSlBVT01nSTZWbDlXeS02RFJycDFkOU5iQ09ZNUNHX0REdlBuNFZkcHlYaEpDMmMxODRCQlJ3RWs4TXFuYmZGN0s2NGVjSThMU0hSOWFyb0lRY3lMeVcySUoyRTkzZWpmTng3NzBlQzdyM3FJYzNKaUhKaTJqamlEeVFRQ2hSdE93VzhWN0tnV1FyU3lzcE1IdGVXVmxrRGtQcWZGdHhUWW5SS2Y5UWJ2TXlSUXBBTGlhZW0zdHN4c0dTTGpCM1l6a3k5TXZSZy1iVXJGM2ZEci01WWw4?oc=5",
+      "date": "2026-12-22T14:41:00Z"
+    },
+    {
       "source": "Google — Dólar Bolivia",
       "title": "El dólar oficial vuelve a bajar en Bolivia: así evoluciona el tipo de cambio del BCB - Bolivia.com",
       "desc": "El dólar oficial vuelve a bajar en Bolivia: así evoluciona el tipo de cambio del BCB&nbsp;&nbsp;Bolivia.com",
@@ -283,11 +283,11 @@
     }
   ],
   "prediction": {
-    "buyTomorrow": 11.74,
-    "sellTomorrow": 11.78,
-    "changeBuy": 0.03,
-    "changeSell": 0.03,
-    "trend": "alza",
+    "buyTomorrow": 11.76,
+    "sellTomorrow": 11.81,
+    "changeBuy": 0.01,
+    "changeSell": 0.0,
+    "trend": "estable",
     "confidence": "alta",
     "basedOnDays": 7
   },
@@ -4504,8 +4504,8 @@
     },
     {
       "date": "2026-12-23",
-      "buy": 11.71,
-      "sell": 11.75
+      "buy": 11.75,
+      "sell": 11.81
     }
   ]
 }
