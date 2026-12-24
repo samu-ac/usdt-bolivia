@@ -1,57 +1,57 @@
 {
-  "lastUpdated": "2026-12-23T23:54:28Z",
-  "displayDate": "miercoles 23 de diciembre, 2026",
+  "lastUpdated": "2026-12-24T05:05:25Z",
+  "displayDate": "jueves 24 de diciembre, 2026",
   "binance": {
-    "buy": 11.75,
-    "sell": 11.81,
+    "buy": 11.78,
+    "sell": 11.84,
     "available": true,
     "source": "binance_p2p"
   },
   "eldorado": {
     "buy": 11.8,
-    "sell": 11.7,
+    "sell": 11.71,
     "available": true,
     "source": "api_dbb_eldorado"
   },
   "takenos": {
-    "buy": 12.04,
-    "sell": 11.65,
+    "buy": 12.05,
+    "sell": 11.67,
     "available": true,
     "source": "api_dbb_takenos"
   },
   "wallbit": {
-    "buy": 11.97,
-    "sell": 11.62,
+    "buy": 11.99,
+    "sell": 11.64,
     "available": true,
     "source": "api_dbb_wallbit"
   },
   "airtm": {
-    "buy": 11.98,
-    "sell": 11.39,
+    "buy": 11.99,
+    "sell": 11.4,
     "available": true,
     "source": "api_dbb_airtm"
   },
   "bybit": {
-    "buy": 11.79,
+    "buy": 11.85,
     "sell": 11.78,
     "available": true,
     "source": "api_dbb_bybit"
   },
   "saldoar": {
-    "buy": 11.86,
-    "sell": 11.53,
+    "buy": 11.87,
+    "sell": 11.54,
     "available": true,
     "source": "api_dbb_saldoar"
   },
   "bcb": {
-    "officialBuy": 11.67,
-    "officialSell": 11.67,
-    "referentialBuy": 11.75,
-    "referentialSell": 11.81,
+    "officialBuy": 11.68,
+    "officialSell": 11.68,
+    "referentialBuy": 11.78,
+    "referentialSell": 11.84,
     "vrdBuy": 9.79,
     "vrdSell": 10.0,
     "source": "api_dbb_officialRate",
-    "fetchedAt": "2026-12-23T23:54:22Z"
+    "fetchedAt": "2026-12-24T05:05:19Z"
   },
   "banks": [
     {
@@ -61,33 +61,33 @@
     },
     {
       "name": "BCP",
-      "buy": 11.17,
-      "sell": 11.97
+      "buy": 11.18,
+      "sell": 11.98
     },
     {
       "name": "Banco Bisa",
-      "buy": 10.97,
-      "sell": 11.87
+      "buy": 10.98,
+      "sell": 11.88
     },
     {
       "name": "BNB",
-      "buy": 10.87,
-      "sell": 11.97
+      "buy": 10.88,
+      "sell": 11.98
     },
     {
       "name": "Banco Ganadero",
       "buy": 10.8,
-      "sell": 11.97
+      "sell": 11.98
+    },
+    {
+      "name": "Banco Económico",
+      "buy": 10.68,
+      "sell": 11.98
     },
     {
       "name": "Banco FIE",
       "buy": 10.67,
       "sell": 12.02
-    },
-    {
-      "name": "Banco Económico",
-      "buy": 10.67,
-      "sell": 11.97
     },
     {
       "name": "Banco Unión",
@@ -96,8 +96,8 @@
     },
     {
       "name": "Mercantil Santa Cruz",
-      "buy": 10.66,
-      "sell": 11.97
+      "buy": 10.67,
+      "sell": 11.98
     },
     {
       "name": "BancoSol",
@@ -107,74 +107,74 @@
   ],
   "news": [
     {
-      "source": "El Deber",
-      "title": "Rescatan a los primeros 17 mineros atrapados en Sorata; reciben atención médica",
-      "desc": "El rescate se desarrolla después de que el ministro Justiniano confirmara que se logró establecer contacto con 27 mineros que permanecían atrapados y con vida",
-      "link": "https://eldeber.com.bo/pais/sorata-rescatan-primeros-mineros-atrapados-san-lorenzo_1798068572",
-      "date": "2026-12-23T23:29:32Z"
+      "source": "La Razón",
+      "title": "Gravísimo: ‘Estoy metiendo, a todo el mundo, a la cárcel’",
+      "desc": "Si fuese verdad, el presidente Rodrigo Paz estaría cometiendo injerencia política en un poder independiente como es el judicial, tal y como lo establece la propia Constitución Política de Bolivia. Si …",
+      "link": "https://larazon.bo/opinion/columnistas/2026/12/24/gravisimo-estoy-metiendo-a-todo-el-mundo-a-la-carcel/",
+      "date": "2026-12-24T05:03:04Z"
     },
     {
       "source": "La Razón",
-      "title": "Sorata: 17 mineros salieron de la mina y uno se retiró",
-      "desc": "El operativo cuenta con personal especializado, efectivos militares y equipos de bombeo para facilitar el acceso y la evacuación de los mineros.\nThe post Sorata: 17 mineros salieron de la mina y uno s…",
-      "link": "https://larazon.bo/sociedad/2026/12/23/sorata-17-mineros-salieron-de-la-mina-y-uno-se-retiro/",
-      "date": "2026-12-23T23:29:06Z"
+      "title": "Paz habla con mineros rescatados y les pide comenzar de nuevo",
+      "desc": "El Presidente se comunicó por videollamada con tres trabajadores que permanecieron más de 40 horas atrapados en una mina inundada de Sorata. \nThe post Paz habla con mineros rescatados y les pide comen…",
+      "link": "https://larazon.bo/sociedad/2026/12/24/paz-habla-con-mineros-rescatados-y-les-pide-comenzar-de-nuevo/",
+      "date": "2026-12-24T04:51:07Z"
     },
     {
       "source": "La Razón",
-      "title": "EEUU y China prorrogan tregua arancelaria hasta el 10 de julio",
-      "desc": "Las relaciones comerciales entre las dos mayores economías del mundo han sido turbulentas\nThe post EEUU y China prorrogan tregua arancelaria hasta el 10 de julio appeared first on La Razón.",
-      "link": "https://larazon.bo/mundo/2026/12/23/eeuu-y-china-prorrogan-tregua-arancelaria-hasta-el-10-de-julio/",
-      "date": "2026-12-23T23:22:14Z"
+      "title": "El 0,01% de ricos frente al 99,99% de los demás",
+      "desc": "Uno de los episodios que mayor controversia ha generado en los últimos días es el intento de incorporar la eliminación del Impuesto a las Grandes Fortunas (IGF) en el proyecto de Ley de Inversiones. D…",
+      "link": "https://larazon.bo/opinion/columnistas/2026/12/24/el-001-de-ricos-frente-al-9999-de-los-demas/",
+      "date": "2026-12-24T04:47:42Z"
     },
     {
       "source": "El Deber",
-      "title": "Sorata: Sinchi Wayra envía dos bombas sumergibles para acelerar el rescate de mineros atrapados",
-      "desc": "Los equipos fueron proporcionados por el Grupo Minero Sinchi Wayra y corresponden al modelo Flygt 2201 HT, de fabricación sueca. Cada bomba tiene una potencia de 36 kilovatios (48 HP) y un peso de 385…",
-      "link": "https://eldeber.com.bo/la-paz/sorata-sinchi-wayra-envia-dos-bombas-sumergibles-acelerar-rescate-mineros-atrapados_1798067091",
-      "date": "2026-12-23T23:04:51Z"
-    },
-    {
-      "source": "El Deber",
-      "title": "Sorata: ministro confirma que hay 27 mineros con vida, el operativo de rescate continúa",
-      "desc": "Según indicaron la mina tiene 60 metros de profundidad, lo que complica el trabajo de los buzos. Afirman que las bombas de agua siguen trabajando y de a poco, desciende el nivel",
-      "link": "https://eldeber.com.bo/pais/sorata-ministro-confirma-hay-27-mineros-vida-operativo-rescate-continua_1798066871",
-      "date": "2026-12-23T23:01:11Z"
+      "title": "Riadas en La Paz dejan nueve fallecidos tras confirmarse la muerte de un minero en Sorata",
+      "desc": "La cifra de víctimas fatales sube a nueve tras el deceso de un trabajador atrapado en una mina inundada. La Policía había confirmado ocho cuerpos recuperados del río durante la tarde",
+      "link": "https://eldeber.com.bo/la-paz/riadas-paz-dejan-nueve-fallecidos-confirmarse-muerte-minero-sorata_1798080263",
+      "date": "2026-12-24T02:44:23Z"
     },
     {
       "source": "La Razón",
-      "title": "Paz plantea captar recursos internacionales a fondo perdido para biodiversidad",
-      "desc": "La autoridad señaló que Bolivia cuenta con importantes reservas de agua dulce y una amplia biodiversidad que pueden convertirse en activos\nThe post Paz plantea captar recursos internacionales a fondo …",
-      "link": "https://larazon.bo/economia-y-empresa/2026/12/23/paz-plantea-captar-recursos-internacionales-a-fondo-perdido-para-biodiversidad/",
-      "date": "2026-12-23T22:57:48Z"
-    },
-    {
-      "source": "La Razón",
-      "title": "Sorata: ministro confirma que 27 mineros siguen con vida",
-      "desc": "Ernesto Justiniano informó que los trabajadores permanecen atrapados en la mina San Lorenzo de Luriacani\nThe post Sorata: ministro confirma que 27 mineros siguen con vida appeared first on La Razón.",
-      "link": "https://larazon.bo/sociedad/2026/12/23/sorata-ministro-confirma-que-27-mineros-siguen-con-vida/",
-      "date": "2026-12-23T22:57:19Z"
+      "title": "Los 26 mineros son rescatados en Sorata y se confirma un fallecido",
+      "desc": "Ernesto Justiniano informó que al menos 25 trabajadores fueron evacuados de la mina San Lorenzo de Luriacani tras casi 44 horas atrapados.\nThe post Los 26 mineros son rescatados en Sorata y se confirm…",
+      "link": "https://larazon.bo/sociedad/2026/12/23/al-menos-25-mineros-son-rescatados-en-sorata-y-se-confirma-un-fallecido/",
+      "date": "2026-12-24T01:16:34Z"
     },
     {
       "source": "El Deber",
-      "title": "Invitan a descubrir Santa Cruz en familia durante el feriado largo",
-      "desc": "Son cinco propuestas en cinco regiones del departamento, en la que los visitantes podrán conocer las costumbres, la gastronomía, las tradiciones y la historia de cada pueblo",
-      "link": "https://eldeber.com.bo/santa-cruz/invitan-descubrir-santa-cruz-familia-feriado-largo_1798065948",
-      "date": "2026-12-23T22:45:48Z"
-    },
-    {
-      "source": "La Razón",
-      "title": "Adepor alerta sobre un panorama incierto para la producción porcina en 2027",
-      "desc": "En esta gestión, las granjas no lograron acompañar el crecimiento de la demanda debido a la reducción de la cadena productiva\nThe post Adepor alerta sobre un panorama incierto para la producción porci…",
-      "link": "https://larazon.bo/economia-y-empresa/2026/12/23/adepor-alerta-sobre-un-panorama-incierto-para-la-produccion-porcina-en-2027/",
-      "date": "2026-12-23T22:45:35Z"
+      "title": "EEUU promueve las deportaciones con una canción del grupo mexicano Los Tucanes de Tijuana",
+      "desc": "El video, publicado en las redes sociales del ICE, muestra extractos de un videoclip del grupo mexicano, imágenes de migrantes en vuelos de deportación y un texto que dice '3.000 dólares + vuelo grati…",
+      "link": "https://eldeber.com.bo/mundo/eeuu-promueve-deportaciones-cancion-grupo-mexicano-tucanes-tijuana_1798074341",
+      "date": "2026-12-24T01:05:41Z"
     },
     {
       "source": "El Deber",
-      "title": "Paraguay declara la catástrofe climática por los efectos de El Niño",
-      "desc": "En una conferencia de prensa, Alliana, acompañado por integrantes de su gabinete, jefes militares y otros funcionarios, indicó que la medida, adoptada mediante un decreto, permite \"emplear a las Fuerz…",
-      "link": "https://eldeber.com.bo/mundo/paraguay-declara-catastrofe-climatica-efectos-nino_1798065698",
-      "date": "2026-12-23T22:41:38Z"
+      "title": "Rescate en Sorata termina con 26 mineros a salvo y un trabajador fallecido",
+      "desc": "El presidente Rodrigo Paz confirmó la muerte de uno de los 27 mineros que quedaron atrapados en la mina San Lorenzo de Luriacani, en el municipio paceño de Sorata",
+      "link": "https://eldeber.com.bo/pais/rescate-sorata-termina-26-mineros-salvo-trabajador-fallecido_1798073327",
+      "date": "2026-12-24T00:48:47Z"
+    },
+    {
+      "source": "La Razón",
+      "title": "Paz expresa su emoción por el rescate de mineros en Sorata",
+      "desc": "El mandatario destacó el trabajo de los equipos de emergencia y afirmó que la noticia devuelve la esperanza a las familias de los trabajadores atrapados.\nThe post Paz expresa su emoción por el rescate…",
+      "link": "https://larazon.bo/sociedad/2026/12/23/paz-expresa-su-emocion-por-el-rescate-de-mineros-en-sorata/",
+      "date": "2026-12-24T00:27:17Z"
+    },
+    {
+      "source": "El Deber",
+      "title": "“Gracias al Señor por darme la vida todavía”, dice el primer minero rescatado en Sorata",
+      "desc": "“Espero que no se preocupen mis familiares, mis hijos. Me voy a recuperar muy pronto. Gracias a todos”, expresó Paulino Machicado Rodríguez ante los medios de comunicación",
+      "link": "https://eldeber.com.bo/pais/gracias-senor-darme-vida-todavia-dice-primer-minero-rescatado-sorata_1798071058",
+      "date": "2026-12-24T00:10:58Z"
+    },
+    {
+      "source": "El Deber",
+      "title": "La estrecha relación que Clint Eastwood mantuvo a través del cine con México y España",
+      "desc": "Clint Eastwood tuvo una trayectoria de siete décadas en la industria cinematográfica que casi no tiene paralelo",
+      "link": "https://eldeber.com.bo/bbc/estrecha-relacion-clint-eastwood-mantuvo-traves-cine-mexico-espana_1798066762",
+      "date": "2026-12-23T22:59:22Z"
     },
     {
       "source": "Google — Dólar Bolivia",
@@ -283,11 +283,11 @@
     }
   ],
   "prediction": {
-    "buyTomorrow": 11.76,
-    "sellTomorrow": 11.81,
-    "changeBuy": 0.01,
-    "changeSell": 0.0,
-    "trend": "estable",
+    "buyTomorrow": 11.73,
+    "sellTomorrow": 11.8,
+    "changeBuy": -0.05,
+    "changeSell": -0.04,
+    "trend": "baja",
     "confidence": "alta",
     "basedOnDays": 7
   },
@@ -4506,6 +4506,11 @@
       "date": "2026-12-23",
       "buy": 11.75,
       "sell": 11.81
+    },
+    {
+      "date": "2026-12-24",
+      "buy": 11.78,
+      "sell": 11.84
     }
   ]
 }
