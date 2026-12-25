@@ -1,44 +1,44 @@
 {
-  "lastUpdated": "2026-12-24T23:50:38Z",
-  "displayDate": "jueves 24 de diciembre, 2026",
+  "lastUpdated": "2026-12-25T04:53:12Z",
+  "displayDate": "viernes 25 de diciembre, 2026",
   "binance": {
-    "buy": 11.79,
+    "buy": 11.77,
     "sell": 11.82,
     "available": true,
     "source": "binance_p2p"
   },
   "eldorado": {
     "buy": 11.81,
-    "sell": 11.7,
+    "sell": 11.67,
     "available": true,
     "source": "api_dbb_eldorado"
   },
   "takenos": {
     "buy": 12.06,
-    "sell": 11.68,
+    "sell": 11.65,
     "available": true,
     "source": "api_dbb_takenos"
   },
   "wallbit": {
-    "buy": 12.0,
-    "sell": 11.65,
+    "buy": 11.97,
+    "sell": 11.62,
     "available": true,
     "source": "api_dbb_wallbit"
   },
   "airtm": {
-    "buy": 11.99,
-    "sell": 11.4,
+    "buy": 11.98,
+    "sell": 11.39,
     "available": true,
     "source": "api_dbb_airtm"
   },
   "bybit": {
-    "buy": 11.81,
-    "sell": 11.79,
+    "buy": 11.8,
+    "sell": 11.75,
     "available": true,
     "source": "api_dbb_bybit"
   },
   "saldoar": {
-    "buy": 11.91,
+    "buy": 11.9,
     "sell": 11.63,
     "available": true,
     "source": "api_dbb_saldoar"
@@ -46,12 +46,12 @@
   "bcb": {
     "officialBuy": 11.68,
     "officialSell": 11.68,
-    "referentialBuy": 11.79,
+    "referentialBuy": 11.77,
     "referentialSell": 11.82,
     "vrdBuy": 9.79,
     "vrdSell": 10.0,
     "source": "api_dbb_officialRate",
-    "fetchedAt": "2026-12-24T23:50:33Z"
+    "fetchedAt": "2026-12-25T04:52:26Z"
   },
   "banks": [
     {
@@ -107,6 +107,27 @@
   ],
   "news": [
     {
+      "source": "La Razón",
+      "title": "La Paz busca su futuro industrial",
+      "desc": "La industria paceña espera un 2027 próspero, con inversión extranjera y menores costos. El 10 de diciembre se realizó la primera Cumbre Industrial de La Paz, “La Paz Imparable”, organizada por la Cáma…",
+      "link": "https://larazon.bo/opinion/columnistas/2026/12/25/la-paz-busca-su-futuro-industrial/",
+      "date": "2026-12-25T04:24:48Z"
+    },
+    {
+      "source": "La Razón",
+      "title": "Corresponsabilidad ciudadana frente a quienes el Estado abandona",
+      "desc": "Cada diciembre, las luces navideñas contrastan con la escena cotidiana de niños, adolescentes y adultos mayores pidiendo monedas o vendiendo dulces en esquinas. En un restaurante exclusivo, solemos de…",
+      "link": "https://larazon.bo/voces/2026/12/25/corresponsabilidad-ciudadana-frente-a-quienes-el-estado-abandona/",
+      "date": "2026-12-25T04:15:26Z"
+    },
+    {
+      "source": "La Razón",
+      "title": "Subsecretario de EEUU destaca rescate de mineros en Sorata",
+      "desc": "Christopher Landau felicitó al Gobierno boliviano por la evacuación de 26 trabajadores que permanecieron atrapados más de 40 horas en una mina inundada.\nThe post Subsecretario de EEUU destaca rescate …",
+      "link": "https://larazon.bo/sociedad/2026/12/24/subsecretario-de-eeuu-destaca-rescate-de-mineros-en-sorata/",
+      "date": "2026-12-24T23:58:40Z"
+    },
+    {
       "source": "El Deber",
       "title": "Identifican a un uruguayo como presunto autor del robo de más de Bs 2 millones en la ‘boda del año’",
       "desc": "Las cámaras de seguridad instaladas en la vivienda de Maguiver Choque permitieron avanzar en la investigación. La Fiscalía confirmó que el sospechoso es un extranjero que obtuvo la ciudadanía bolivian…",
@@ -154,139 +175,13 @@
       "desc": "La Asociación Cultural Sad Hill, impulsora de la revitalización del camposanto, colocó una lápida dedicada a al actor y director de cine estadounidense. Una cruz de madera con la inscripción con su no…",
       "link": "https://eldeber.com.bo/cultura-y-entretenimiento/clint-eastwood-tiene-cruz-cementerio-sad-hill-inscripcion-poncho-sombrero_1798146914",
       "date": "2026-12-24T21:15:14Z"
-    },
-    {
-      "source": "La Razón",
-      "title": "Ley establece 13 etapas para elegir al nuevo Fiscal General",
-      "desc": "La norma fija una evaluación de 200 puntos, una nota mínima de 130 y un plazo máximo de 90 días calendario para completar la selección y designación.\nThe post Ley establece 13 etapas para elegir al nu…",
-      "link": "https://larazon.bo/nacional/2026/12/24/ley-establece-13-etapas-para-elegir-al-nuevo-fiscal-general/",
-      "date": "2026-12-24T20:57:33Z"
-    },
-    {
-      "source": "La Razón",
-      "title": "Paz agradece a las Fuerzas Armadas y la Policía por rescate en Sorata",
-      "desc": "El Presidente afirmó que el Gobierno continuará con la agenda normativa y buscará presentar a Bolivia ante el mundo como un destino para las inversiones.\nThe post Paz agradece a las Fuerzas Armadas y …",
-      "link": "https://larazon.bo/nacional/2026/12/24/paz-agradece-a-las-fuerzas-armadas-y-la-policia-por-rescate-en-sorata/",
-      "date": "2026-12-24T19:23:41Z"
-    },
-    {
-      "source": "La Razón",
-      "title": "Perú impulsa corredor logístico en el norte con inversiones superiores a $us 18.000 MM",
-      "desc": "Proinversión promueve una cartera de 32 iniciativas bajo asociaciones público-privadas, seis proyectos en activos y una adenda para conectar la costa, los Andes y la Amazonía\nThe post Perú impulsa cor…",
-      "link": "https://larazon.bo/economia-y-empresa/2026/12/24/peru-impulsa-corredor-logistico-en-el-norte-con-inversiones-superiores-a-us-18-000-mm/",
-      "date": "2026-12-24T18:24:28Z"
-    },
-    {
-      "source": "Google — Dólar Bolivia",
-      "title": "¿Conviene comprar dólares este 24 de diciembre? Revisa las cotizaciones - Red Uno",
-      "desc": "¿Conviene comprar dólares este 24 de diciembre? Revisa las cotizaciones&nbsp;&nbsp;Red Uno",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYUNOX2Z2bHVWb1ZJMEYzbUxqYzJycElkUVE0Q2IzNS1sdjkyREw5R01MSy1sNjF6ZThhUWViOUpuTDNrc0JQVUZ3SUpYTDc1OGVIV1hlZ281UDFsYmF3MjBqXzQwUUNwR3hzdVVMQ1pXS1JacmJHR2lFU0pBYkJHc1hGbjdETjNlTWlxT3FENWZxTHhQbVV3Z2RfSFM5UGFfdDdCX29fdTNkTHVVWnRkaGZ3cF9rNmFqckhZ?oc=5",
-      "date": "2026-12-24T17:42:49Z"
-    },
-    {
-      "source": "Google — Dólar Bolivia",
-      "title": "¿Necesitas cambiar dólares para tus compras navideñas? Mira las cotizaciones - Red Uno",
-      "desc": "¿Necesitas cambiar dólares para tus compras navideñas? Mira las cotizaciones&nbsp;&nbsp;Red Uno",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOVRPaHhLNjBFN2UyUU14Z1Y3LXZrLVM0ZUpmYWpyS2ZwU0pUZUhMTWM3RzVZZUFjck5qbVhuRXpqelNDY1N0WEJ3U2NrUzQ0alJkMzhoazdHaVdHeXlPMGtCaC1ja2lEdkhyRDhleGZEMUVoTjJMUFJyUkVsZUVKYzBud2FZQVZwX0JtOGJoOFhqQkxldmVSbmxUQ1FuZGNPWWV3Yk13amc1MUZCbXlXeEtJemFNdzVzWTFyZkNPdG5pQQ?oc=5",
-      "date": "2026-12-24T12:11:27Z"
-    },
-    {
-      "source": "Google — BCB reservas",
-      "title": "Reservas: el BCB suma todo; el FMI resta el oro que no se puede vender y lo que se debe - elpost.com.bo",
-      "desc": "Reservas: el BCB suma todo; el FMI resta el oro que no se puede vender y lo que se debe&nbsp;&nbsp;elpost.com.bo",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVEVCQ28yc2dQckF6ZGpWZHlsRmtyLWJkUWtoWFVrSTNscXY5WFhCd1FZWVM0RUZVNlpoSVEtREF0S21HY1hwdl93UnY4ZzdRcUREdjNQOWw4MF8waVdIdy1LdGhUYVozQzIxU2xRakZPNHV0VjQ0aVg5UmFPUUtCa0N0c2ZYbXdXWms5R3R4aFptblJNaUhyRHctRmVXRDFob0tVcV83UEhUS3BOOFZrOGlhVE9NUUFtZnln?oc=5",
-      "date": "2026-12-24T05:05:00Z"
-    },
-    {
-      "source": "Google — Dólar Bolivia",
-      "title": "Precio del dólar hoy en Bolivia: cotización de apertura del 23 de diciembre - Infobae",
-      "desc": "Precio del dólar hoy en Bolivia: cotización de apertura del 23 de diciembre&nbsp;&nbsp;Infobae",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRWFQQk96MEoyNUVpOW5BNjlFQUFFWDRqT0hZcWRLNTA4Ujl4Qm9QUlAxR3NNSFZlblVYNFIwZldoT181WlRHWFJlZmdPQ2RXek9qU0lvYlpTVjFQdGpLZjVvRlhBT0p3c0FQdXhlelgxUW84cW02c0twNGJGUVdJRjRxWVBOTlctRGlDMlFOSDNtdEVXeG5uVjNIS0dnYjFUX1NxUGNWNUJrNXBxeGQ2VFFnZlZteG9fSC1V0gHWAUFVX3lxTE5paTJmVnpiTjYzTjZWWFJDbTFKZ0lRc2VfLS02ZHB2N1hYU2pBUmRyY0RvSzh4akdVNDdCaEV1NmhadGc4UWpsekc2S3hsQjNUQWhIUFVxbERjMWpTc1RGcl9XT1dyM09na25MdkhqdWF6NFhLUDRlT0pMR1AwMmt1U05BdFVXeUxEUHN3cW9EN2hYeXRvWVdyREcta0JCOGcycWdmVkdvb2VQMDFqZjcyQjB2VFJRaWZTRjZVTzBNa0ZYRWhpcm1kYTZEdzB4MTAyZGw3amc?oc=5",
-      "date": "2026-12-23T12:17:00Z"
-    },
-    {
-      "source": "Google — FMI Bolivia",
-      "title": "Reservas internacionales de Bolivia llegan a 4.126 millones de dólares con apoyo del FMI - Red Uno",
-      "desc": "Reservas internacionales de Bolivia llegan a 4.126 millones de dólares con apoyo del FMI&nbsp;&nbsp;Red Uno",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaVdBOUdZSXRFU1dVWXpBWk9sSzhrakRYUlNDVjI3bTRLMTh0TkI1ckN2M3laSDhvODkwRWtEajdXUjZnNk9EOXhnOW44bWs4M3JFYkJWX3NuYUpCQzZEQ2V1Y01TTDFtWVhzMFJhdHZzT3d4NE5CcnhQc01KcXk1RklZTmVQWG1DV2l3Z2l1NFZUVHZiVU5WcXh2UF9zTHRzZjR2bExxOW1Gcmc5dG12ZU1zV2FpVGdad0kzWHVCZkN6OHBBcWw1S2NOaTY3dG1CX0xWZw?oc=5",
-      "date": "2026-12-23T10:22:49Z"
-    },
-    {
-      "source": "Google — BCB reservas",
-      "title": "Reservas internacionales suben a $us 4.126 millones - Correo del Sur",
-      "desc": "Reservas internacionales suben a $us 4.126 millones&nbsp;&nbsp;Correo del Sur",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbUdxNlEzYVFxZnNuVXhKQlUxRzdpTU1DXy1qeDlZVzlsZldLOUl1NmNZSzlvRGFIazhMZzRpMlBXMDFMdnJYT1RhTWF4R2tkQ0d3VGhqYUNhQ1h6YkZzWml1b0oxbm44ZUdFeEE2YU96TlhfZjBmSUlaUXMwakRQSHlEZUxiRnl6LUgxSlBOTGx2Sk1jSXhweE5pQkxrSG8?oc=5",
-      "date": "2026-12-23T05:29:00Z"
-    },
-    {
-      "source": "Google — BCB reservas",
-      "title": "BCB revela que las 24 toneladas de reservas de oro de Bolivia están invertidas en el exterior - eju.tv",
-      "desc": "BCB revela que las 24 toneladas de reservas de oro de Bolivia están invertidas en el exterior&nbsp;&nbsp;eju.tv",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQWFJejEybXk1TTlpVENNeGZ4SDFDSU1Hb0VMTXA4MG9UTnpld2JySXlQVGlSenR4S1dEN3pHNjBVWDEtTC1aRG5QY0d5OTg1aGdvcGhSeGxpYnU1QlAyQ0lPSTVOYnVPZ3NGcFBBM1F6Rk41Wm1SQ0pfM3M3RXRNdkh5ajFZMDhfdWpNaW91UExsNVdZa0c5dG1jWkZOc2hOOHRkUlFxTFNGRnRaNWt6a1FicGwzX09K?oc=5",
-      "date": "2026-12-22T19:38:24Z"
-    },
-    {
-      "source": "Google — BCB reservas",
-      "title": "¡Llegó el segundo desembolso!: el FMI transfiere $us 207,2 millones al BCB - Bolivia.com",
-      "desc": "¡Llegó el segundo desembolso!: el FMI transfiere $us 207,2 millones al BCB&nbsp;&nbsp;Bolivia.com",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZTNPeWpwNlJ5UWpwR1ZielBKamxtOHRoVDF1TXhGOHViSXVxMzhmeWxMdTZMYlRLamJmTU1qQzBWUWptY2RSRGw1SDdnRG01TzVmQVlJaHo2bWRIM1lzVHo1MFpjX3VwV1FkOUVXNDlvTWFpeWs1dlRYVTN6d2UwVDA2amZQd0NBUDU1Y2RlblIxUEZSbVFQVW56TGhyemlJQVI4aUtGTXJvMzR1ZmdNNWZIZXllaXFNa2NyZEE0OEs?oc=5",
-      "date": "2026-12-22T17:26:33Z"
-    },
-    {
-      "source": "Google — FMI Bolivia",
-      "title": "El BCB recibe desembolso del FMI por $us 207, 2 millones; el dinero fortalecerá las reservas - Brújula Digital",
-      "desc": "El BCB recibe desembolso del FMI por $us 207, 2 millones; el dinero fortalecerá las reservas&nbsp;&nbsp;Brújula Digital",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONV9PSlBVT01nSTZWbDlXeS02RFJycDFkOU5iQ09ZNUNHX0REdlBuNFZkcHlYaEpDMmMxODRCQlJ3RWs4TXFuYmZGN0s2NGVjSThMU0hSOWFyb0lRY3lMeVcySUoyRTkzZWpmTng3NzBlQzdyM3FJYzNKaUhKaTJqamlEeVFRQ2hSdE93VzhWN0tnV1FyU3lzcE1IdGVXVmxrRGtQcWZGdHhUWW5SS2Y5UWJ2TXlSUXBBTGlhZW0zdHN4c0dTTGpCM1l6a3k5TXZSZy1iVXJGM2ZEci01WWw4?oc=5",
-      "date": "2026-12-22T14:41:00Z"
-    },
-    {
-      "source": "Google — Dólar Bolivia",
-      "title": "El dólar oficial vuelve a bajar en Bolivia: así evoluciona el tipo de cambio del BCB - Bolivia.com",
-      "desc": "El dólar oficial vuelve a bajar en Bolivia: así evoluciona el tipo de cambio del BCB&nbsp;&nbsp;Bolivia.com",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSTZ2eGZsWlpSd0RHSERTak5ET2ZveEFWOENJb0x2dEJDR3lsbDBsdDk4ZUlLUEluODFWYzN6M2ZqOEFSZXRhZVFFS3RNZDB1MGlzWnpxaFpGdXhxc2dhaFk5RDdwM3ZMRHhBS0RodmgzSHF2dDZsU01jblBQYXpsUkdMRlM4d1RQRFVsbXZXZTB6Y1BtdWlaRy1aSFRKNjI4RUxVSGZGU2dHNWJCYVUyQUdwN2hqUDJub05MNHl5SQ?oc=5",
-      "date": "2026-12-22T14:31:05Z"
-    },
-    {
-      "source": "Google — FMI Bolivia",
-      "title": "¿El FMI salva a Rodrigo Paz? - eju.tv",
-      "desc": "¿El FMI salva a Rodrigo Paz?&nbsp;&nbsp;eju.tv",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZSTNsNTY1VFB1U2dvYzRaTjFGa0ZjNFlHbHFvWThsdS1FYUJLejVac3prcG9kdXJ4WEZQUGRJV05ENDkwTGNyNHZLSnQ2OU81emFPTGg3UWktZmRaUUVF?oc=5",
-      "date": "2026-12-22T13:44:47Z"
-    },
-    {
-      "source": "Google — Economía Bolivia",
-      "title": "Ranking Cepal: Bolivia tendrá el menor crecimiento económico de Latinoamérica y El Caribe en este 2026 - Economy Bolivia",
-      "desc": "Ranking Cepal: Bolivia tendrá el menor crecimiento económico de Latinoamérica y El Caribe en este 2026&nbsp;&nbsp;Economy Bolivia",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE91NGFneW5nSHJFR2lyUDdybDhmV0lvT09UaWNrU3l3NnlXU2JialR1WGVYemx2MVcxMTB1S1RXUDQ2eXV1YzF4cHVyWXZYc1Z4d1l3aFluaHc?oc=5",
-      "date": "2026-12-21T14:35:23Z"
-    },
-    {
-      "source": "Google — Dólar Bolivia",
-      "title": "BCB mantendrá el tipo de cambio en Bs 6,96 para la venta y Bs 6,86 para la compra - Economy Bolivia",
-      "desc": "BCB mantendrá el tipo de cambio en Bs 6,96 para la venta y Bs 6,86 para la compra&nbsp;&nbsp;Economy Bolivia",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOT1VVOHRhZy1hSlFoN1dBdXF4X3BId203aFI4RDVMcWpJaEJkNFh2aDhmRWtwT1NxVGsxR2JYUmpVU25iUXpJbWthV1FkRS1ib1dBWVZoOWNSMzlaNEJ2X0F4cHRsTzNhWlZ1MGlMQXdNVUFjbmFZcWMtYXpLQ2FkSDFYVHNIT3hRTE15Y0d0WVVKVWtERW9GNXBFdm1kVHJ4TWlUYlEyMEZpVVlLM3BTSTRhTkw?oc=5",
-      "date": "2026-12-19T03:17:37Z"
-    },
-    {
-      "source": "Google — FMI Bolivia",
-      "title": "FMI concluye revisión de programa de crédito para Bolivia y desembolsa USD 214 millones - DW.com",
-      "desc": "FMI concluye revisión de programa de crédito para Bolivia y desembolsa USD 214 millones&nbsp;&nbsp;DW.com",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcVRzXzNuYWRBZEplajV1RHh2bUFmbUVqYVA5MWhHNXJBSWJ5a2laTkFHejl2R3M0anNOYWhHeTZEM04zTWNyeUpiOE9la2toWkI3anpjSnU5SGtTUWRGRGNOZm5QYzZyU2w5YzhiVEV2X2RGVDNJUUxWbHJDcmh3U2RfbWQwTk1RZm9DSy1TR1JhMXBRVTV3YUhKMElwSXdnRXMwdUpzcEpIWlnSAasBQVVfeXFMTzg5VkoxQkFmV3VOWDk5WFp3M3VSNVlXMU5uS0pmQ0dsNUFWU2lXaV9rb0tUYk9jOGJxSjNmTlpZTk5FUFd6clNvcUFBRF9Kb3paMVZfRDUxXzVJR2pJMTNQLXVPV19PRXI5ZEFUaFVjTTNGOGR6bjJQcWExVVVzVDJmbm9KUklZaGFaNmNnTkhXZXJLNDdidHNQdEZXb0xCTWpFMEliWVVYamdn?oc=5",
-      "date": "2026-12-18T04:07:56Z"
-    },
-    {
-      "source": "Google — USDT Bolivia",
-      "title": "El Dorado y Tala lanzan préstamos en USDT sin colateral en Bolivia - CriptoNoticias",
-      "desc": "El Dorado y Tala lanzan préstamos en USDT sin colateral en Bolivia&nbsp;&nbsp;CriptoNoticias",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYWhBVEpSLUhqcUdRYzc2VHNDZWhFUFRhYlNPMkd2WmdvM2xwSW4wTnhqUUJzN3lNZUdJM3pvYXBtc3BFTC1LSmxkMTAzUUQtblV0bWw5bzlTUTZuVVVZVVcxcXVTektlVV9aZG1GdTlRTi0yUWx4alRzd2RIb0VlamlZbkc1QmZyOW1ZM0xtQWl2ejg?oc=5",
-      "date": "2026-12-17T20:29:06Z"
     }
   ],
   "prediction": {
-    "buyTomorrow": 11.74,
-    "sellTomorrow": 11.79,
-    "changeBuy": -0.05,
-    "changeSell": -0.03,
+    "buyTomorrow": 11.73,
+    "sellTomorrow": 11.77,
+    "changeBuy": -0.04,
+    "changeSell": -0.05,
     "trend": "baja",
     "confidence": "alta",
     "basedOnDays": 7
@@ -4510,6 +4405,11 @@
     {
       "date": "2026-12-24",
       "buy": 11.79,
+      "sell": 11.82
+    },
+    {
+      "date": "2026-12-25",
+      "buy": 11.77,
       "sell": 11.82
     }
   ]
