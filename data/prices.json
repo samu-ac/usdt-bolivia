@@ -1,57 +1,57 @@
 {
-  "lastUpdated": "2026-12-25T04:53:12Z",
+  "lastUpdated": "2026-12-25T18:04:37Z",
   "displayDate": "viernes 25 de diciembre, 2026",
   "binance": {
-    "buy": 11.77,
-    "sell": 11.82,
+    "buy": 11.8,
+    "sell": 11.85,
     "available": true,
     "source": "binance_p2p"
   },
   "eldorado": {
-    "buy": 11.81,
-    "sell": 11.67,
+    "buy": 11.8,
+    "sell": 11.71,
     "available": true,
     "source": "api_dbb_eldorado"
   },
   "takenos": {
-    "buy": 12.06,
-    "sell": 11.65,
+    "buy": 12.09,
+    "sell": 11.68,
     "available": true,
     "source": "api_dbb_takenos"
   },
   "wallbit": {
-    "buy": 11.97,
-    "sell": 11.62,
+    "buy": 12.0,
+    "sell": 11.65,
     "available": true,
     "source": "api_dbb_wallbit"
   },
   "airtm": {
-    "buy": 11.98,
-    "sell": 11.39,
+    "buy": 12.01,
+    "sell": 11.42,
     "available": true,
     "source": "api_dbb_airtm"
   },
   "bybit": {
-    "buy": 11.8,
-    "sell": 11.75,
+    "buy": 11.81,
+    "sell": 11.79,
     "available": true,
     "source": "api_dbb_bybit"
   },
   "saldoar": {
-    "buy": 11.9,
-    "sell": 11.63,
+    "buy": 11.93,
+    "sell": 11.69,
     "available": true,
     "source": "api_dbb_saldoar"
   },
   "bcb": {
     "officialBuy": 11.68,
     "officialSell": 11.68,
-    "referentialBuy": 11.77,
-    "referentialSell": 11.82,
+    "referentialBuy": 11.8,
+    "referentialSell": 11.85,
     "vrdBuy": 9.79,
     "vrdSell": 10.0,
     "source": "api_dbb_officialRate",
-    "fetchedAt": "2026-12-25T04:52:26Z"
+    "fetchedAt": "2026-12-25T18:04:31Z"
   },
   "banks": [
     {
@@ -107,81 +107,186 @@
   ],
   "news": [
     {
-      "source": "La Razón",
-      "title": "La Paz busca su futuro industrial",
-      "desc": "La industria paceña espera un 2027 próspero, con inversión extranjera y menores costos. El 10 de diciembre se realizó la primera Cumbre Industrial de La Paz, “La Paz Imparable”, organizada por la Cáma…",
-      "link": "https://larazon.bo/opinion/columnistas/2026/12/25/la-paz-busca-su-futuro-industrial/",
-      "date": "2026-12-25T04:24:48Z"
-    },
-    {
-      "source": "La Razón",
-      "title": "Corresponsabilidad ciudadana frente a quienes el Estado abandona",
-      "desc": "Cada diciembre, las luces navideñas contrastan con la escena cotidiana de niños, adolescentes y adultos mayores pidiendo monedas o vendiendo dulces en esquinas. En un restaurante exclusivo, solemos de…",
-      "link": "https://larazon.bo/voces/2026/12/25/corresponsabilidad-ciudadana-frente-a-quienes-el-estado-abandona/",
-      "date": "2026-12-25T04:15:26Z"
-    },
-    {
-      "source": "La Razón",
-      "title": "Subsecretario de EEUU destaca rescate de mineros en Sorata",
-      "desc": "Christopher Landau felicitó al Gobierno boliviano por la evacuación de 26 trabajadores que permanecieron atrapados más de 40 horas en una mina inundada.\nThe post Subsecretario de EEUU destaca rescate …",
-      "link": "https://larazon.bo/sociedad/2026/12/24/subsecretario-de-eeuu-destaca-rescate-de-mineros-en-sorata/",
-      "date": "2026-12-24T23:58:40Z"
+      "source": "El Deber",
+      "title": "Rescataron a los 26 mineros, pero las riadas dejaron al norte paceño aislado y golpeado",
+      "desc": "El rescate de 26 mineros no termina con la emergencia, porque las crecidas de ríos golpearon principalmente a los municipios de Irupana, La Asunta y sectores de Palos Blancos.",
+      "link": "https://eldeber.com.bo/pais/rescataron-26-mineros-riadas-dejaron-norte-paceno-aislado-golpeado_1798219316",
+      "date": "2026-12-25T17:21:56Z"
     },
     {
       "source": "El Deber",
-      "title": "Identifican a un uruguayo como presunto autor del robo de más de Bs 2 millones en la ‘boda del año’",
-      "desc": "Las cámaras de seguridad instaladas en la vivienda de Maguiver Choque permitieron avanzar en la investigación. La Fiscalía confirmó que el sospechoso es un extranjero que obtuvo la ciudadanía bolivian…",
-      "link": "https://eldeber.com.bo/potosi/identifican-uruguayo-presunto-autor-robo-bs-2-millones-boda-ano_1798153086",
-      "date": "2026-12-24T22:58:06Z"
+      "title": "FAB mantiene operativos y lleva ayuda a comunidades del norte paceño, mientras centra rescate en la búsqueda de una menor",
+      "desc": "Tras las riadas y el rescate de los trabajadores mineros en Sorata, las operaciones continúan en Tipuani, Mapiri y otras poblaciones golpeadas por las inundaciones. Las comunidades enfrentan dificulta…",
+      "link": "https://eldeber.com.bo/pais/fab-mantiene-operativos-lleva-ayuda-comunidades-norte-paceno-mientras-centra-rescate-busqueda-menor_1798218398",
+      "date": "2026-12-25T17:06:38Z"
     },
     {
       "source": "La Razón",
-      "title": "Jueza Áñez es enviada a Palmasola por 30 días",
-      "desc": "La jueza Carla Lorena Áñez fue enviada con detención preventiva por 30 días al penal de Palmasola, en Santa Cruz, por determinación del Juzgado Sexto de Instrucción en lo Penal, dentro de la investiga…",
-      "link": "https://larazon.bo/nacional/2026/12/24/jueza-anez-es-enviada-a-palmasola-por-30-dias/",
-      "date": "2026-12-24T22:47:50Z"
+      "title": "Allanan inmuebles en La Paz por el caso Roma y buscan nuevos indicios",
+      "desc": "Los operativos se realizaron en la zona Sur de la ciudad. De manera preliminar, uno de los inmuebles intervenidos estaría vinculado con el exfiscal superior Martín Irusta, uno de los procesados.\nThe p…",
+      "link": "https://larazon.bo/nacional/2026/12/25/allanan-inmuebles-en-la-paz-por-el-caso-roma-y-buscan-nuevos-indicios/",
+      "date": "2026-12-25T16:52:39Z"
+    },
+    {
+      "source": "El Deber",
+      "title": "Embarrancamiento de una cisterna en la ruta a Caranavi enciende la alarma en los Yungas",
+      "desc": "Ese accidente genera preocupación por los riesgos que implica en una carretera estratégica para el norte paceño, en medio de las dificultades del tránsito provocadas por las lluvias. Hasta el momento …",
+      "link": "https://eldeber.com.bo/pais/embarrancamiento-cisterna-ruta-caranavi-enciende-alarma-yungas_1798216888",
+      "date": "2026-12-25T16:41:28Z"
     },
     {
       "source": "La Razón",
-      "title": "Paz llama a celebrar la Navidad con fe y unidad familiar",
-      "desc": "El Presidente envió un mensaje a las familias bolivianas y recordó a las víctimas de los desastres en La Paz y el rescate de 26 mineros en Sorata.\nThe post Paz llama a celebrar la Navidad con fe y uni…",
-      "link": "https://larazon.bo/sociedad/2026/12/24/paz-llama-a-celebrar-la-navidad-con-fe-y-unidad-familiar/",
-      "date": "2026-12-24T22:38:50Z"
+      "title": "Morales prevé que la situación económica se agravará en los próximos meses",
+      "desc": "El expresidente cuestionó la falta de un plan para reactivar el aparato productivo y afirmó que el crecimiento económico requiere trabajo e inversión, no solo créditos\nThe post Morales prevé que la si…",
+      "link": "https://larazon.bo/nacional/2026/12/25/morales-preve-que-la-situacion-economica-se-agravara-en-los-proximos-meses/",
+      "date": "2026-12-25T16:39:10Z"
+    },
+    {
+      "source": "La Razón",
+      "title": "Caneb proyecta exportaciones mineras por casi $us 14.000 MM al cierre de 2026",
+      "desc": "La minería ya supera los $us 7.000 millones en ventas externas y se consolida como uno de los principales motores de la balanza comercial boliviana\nThe post Caneb proyecta exportaciones mineras por ca…",
+      "link": "https://larazon.bo/economia-y-empresa/2026/12/25/caneb-proyecta-exportaciones-mineras-por-casi-us-14-000-mm-al-cierre-de-2026/",
+      "date": "2026-12-25T16:39:09Z"
+    },
+    {
+      "source": "La Razón",
+      "title": "YPFB refuerza despachos de combustibles para garantizar el abastecimiento",
+      "desc": "a ANH instruyó a la petrolera estatal asegurar el suministro de gasolina, diésel y GLP durante los feriados\nThe post YPFB refuerza despachos de combustibles para garantizar el abastecimiento appeared …",
+      "link": "https://larazon.bo/economia-y-empresa/2026/12/25/ypfb-refuerza-despachos-de-combustibles-para-garantizar-el-abastecimiento/",
+      "date": "2026-12-25T16:31:30Z"
+    },
+    {
+      "source": "La Razón",
+      "title": "Récord: la minería argentina supera $us 8.000 MM en exportaciones",
+      "desc": "El sector registró ventas externas sin precedentes entre enero y noviembre de 2026, al impulso del oro y el crecimiento del litio\nThe post Récord: la minería argentina supera $us 8.000 MM en exportaci…",
+      "link": "https://larazon.bo/economia-y-empresa/2026/12/25/record-la-mineria-argentina-supera-us-8-000-mm-en-exportaciones/",
+      "date": "2026-12-25T16:15:23Z"
     },
     {
       "source": "El Deber",
-      "title": "La televisión estatal china retira 'Dune' de su parrilla en plena polémica por 'Dune 3'",
-      "desc": "El cambio se produce después de que numerosas salas de cine del país cancelaran el pasado fin de semana los pases anticipados de 'Dune: Parte tres' y de que la cuenta oficial de la película en la red …",
-      "link": "https://eldeber.com.bo/cultura-y-entretenimiento/television-estatal-china-retira-dune-parrilla-plena-polemica-dune-3_1798151127",
-      "date": "2026-12-24T22:25:32Z"
+      "title": "ANH ordena aumentar los despachos de combustibles y GLP para las fiestas de fin de año",
+      "desc": "La estatal petrolera deberá reforzar la distribución y mantener reservas suficientes para cubrir la demanda de Navidad y Año Nuevo. La entidad reguladora anunció controles en los nueve departamentos.",
+      "link": "https://eldeber.com.bo/economia/anh-ordena-aumentar-despachos-combustibles-glp-fiestas-fin-ano_1798213648",
+      "date": "2026-12-25T15:47:28Z"
     },
     {
-      "source": "El Deber",
-      "title": "La NASA comparte una exclusiva imagen del cúmulo estelar \"Árbol de Navidad\" en vísperas de las fiestas",
-      "desc": "Esta formación cósmica está compuesta de gas y polvo interestelar en la región NGC 2264, también conocida como el Cúmulo Estelar del Árbol de Navidad, en la constelación de Monoceros o El Unicornio, q…",
-      "link": "https://eldeber.com.bo/bbc/nasa-comparte-exclusiva-imagen-cumulo-estelar-arbol-navidad-visperas-fiestas_1798150486",
-      "date": "2026-12-24T22:14:46Z"
+      "source": "Google — BCB reservas",
+      "title": "Bolivia — Reservas internacionales suben a $us 4.126 millones - Prensa Mercosur",
+      "desc": "Bolivia — Reservas internacionales suben a $us 4.126 millones&nbsp;&nbsp;Prensa Mercosur",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMDV2U25oV3RBeUlpblB0RzEwUkNGeUw1alE1SW1yNW9EaE4yaWtaOUhJMXVoSHF3RU4tcGppTlF0U0ZXVDF2aHpxa1FEdzZsTVRHSTZkSW9qWGRLNjZ5Q1d2Z1JEY0Y1NG1oTnpTTi1vdzJzNG9DdHg5ckdhRVBWWnV0aV9TS3NqbmdaTEI5LWxxbW1Hc2pobWlDZ2FkUQ?oc=5",
+      "date": "2026-12-25T08:05:27Z"
     },
     {
-      "source": "El Deber",
-      "title": "Jueza Áñez va a Palmasola por 30 días por presunto consorcio judicial",
-      "desc": "El juez Helver Cabrera dispuso la detención preventiva de Carla Lorena Áñez, aunque la Fiscalía había solicitado 180 días. La jueza es investigada por presuntos acuerdos con Álvaro Gutiérrez para favo…",
-      "link": "https://eldeber.com.bo/santa-cruz/jueza-anez-va-palmasola-30-dias-presunto-consorcio-judicial_1798148238",
-      "date": "2026-12-24T21:37:18Z"
+      "source": "Google — Dólar Bolivia",
+      "title": "Banco Central de Bolivia vende $us 35 millones a bancos a un tipo de cambio inferior al de la cotización diaria - ANF Agencia de Noticias Fides Bolivia",
+      "desc": "Banco Central de Bolivia vende $us 35 millones a bancos a un tipo de cambio inferior al de la cotización diaria&nbsp;&nbsp;ANF Agencia de Noticias Fides Bolivia",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQ2JTRVUzMjh5MDQ5UEpCakdyX2QzYTZseTREQUZCRW1kdEM0LUFENUtjRGZJTmo2YjVWOGt4eGFha19Hekc5dWc3RHdHZWQ3TmZoMUtMbGI2VmFTQUN2MkZZTFJleEtyWkNFWmtwM2ttZVJVaG9GR2JkeENkdGxGbXFnWHl6Y2d2Z1Y2TkNqTUJnMDdGSGhHNzBOR0hfejh4d2NNb21GUjB5c2lHNC1XaTJ0NGctVTJwYUxrUktad0FUUUV5eUxCRDhvRVZDdURnY3hHTS1VOXZ6X1ZiT2RrcjFQRQ?oc=5",
+      "date": "2026-12-24T07:31:27Z"
     },
     {
-      "source": "El Deber",
-      "title": "Clint Eastwood ya tiene su cruz en el cementerio Sad Hill: inscripción, poncho y sombrero",
-      "desc": "La Asociación Cultural Sad Hill, impulsora de la revitalización del camposanto, colocó una lápida dedicada a al actor y director de cine estadounidense. Una cruz de madera con la inscripción con su no…",
-      "link": "https://eldeber.com.bo/cultura-y-entretenimiento/clint-eastwood-tiene-cruz-cementerio-sad-hill-inscripcion-poncho-sombrero_1798146914",
-      "date": "2026-12-24T21:15:14Z"
+      "source": "Google — BCB reservas",
+      "title": "Reservas: el BCB suma todo; el FMI resta el oro que no se puede vender y lo que se debe - elpost.com.bo",
+      "desc": "Reservas: el BCB suma todo; el FMI resta el oro que no se puede vender y lo que se debe&nbsp;&nbsp;elpost.com.bo",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVEVCQ28yc2dQckF6ZGpWZHlsRmtyLWJkUWtoWFVrSTNscXY5WFhCd1FZWVM0RUZVNlpoSVEtREF0S21HY1hwdl93UnY4ZzdRcUREdjNQOWw4MF8waVdIdy1LdGhUYVozQzIxU2xRakZPNHV0VjQ0aVg5UmFPUUtCa0N0c2ZYbXdXWms5R3R4aFptblJNaUhyRHctRmVXRDFob0tVcV83UEhUS3BOOFZrOGlhVE9NUUFtZnln?oc=5",
+      "date": "2026-12-24T05:05:00Z"
+    },
+    {
+      "source": "Google — FMI Bolivia",
+      "title": "PDES y SAF-FMI 2026-2030 - ANF Agencia de Noticias Fides Bolivia",
+      "desc": "PDES y SAF-FMI 2026-2030&nbsp;&nbsp;ANF Agencia de Noticias Fides Bolivia",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BV19rT3VFYU5NaHZnSFRLWWthTEZyY1o3NFhsNTN3dkpPV2Q0MXhfT0x2X0x2ZU5sMmhuUmNkdElHcWpXTktMZzRqOHNaQ25oVlZDS2E2UXZmRkdKYndmT2plYUtVNjAzNDFubHplR29fdjNTeVdXV3Fmd0g0SDA?oc=5",
+      "date": "2026-12-23T13:16:31Z"
+    },
+    {
+      "source": "Google — Dólar Bolivia",
+      "title": "Precio del dólar hoy en Bolivia: cotización de apertura del 23 de diciembre - Infobae",
+      "desc": "Precio del dólar hoy en Bolivia: cotización de apertura del 23 de diciembre&nbsp;&nbsp;Infobae",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRWFQQk96MEoyNUVpOW5BNjlFQUFFWDRqT0hZcWRLNTA4Ujl4Qm9QUlAxR3NNSFZlblVYNFIwZldoT181WlRHWFJlZmdPQ2RXek9qU0lvYlpTVjFQdGpLZjVvRlhBT0p3c0FQdXhlelgxUW84cW02c0twNGJGUVdJRjRxWVBOTlctRGlDMlFOSDNtdEVXeG5uVjNIS0dnYjFUX1NxUGNWNUJrNXBxeGQ2VFFnZlZteG9fSC1V0gHWAUFVX3lxTE5paTJmVnpiTjYzTjZWWFJDbTFKZ0lRc2VfLS02ZHB2N1hYU2pBUmRyY0RvSzh4akdVNDdCaEV1NmhadGc4UWpsekc2S3hsQjNUQWhIUFVxbERjMWpTc1RGcl9XT1dyM09na25MdkhqdWF6NFhLUDRlT0pMR1AwMmt1U05BdFVXeUxEUHN3cW9EN2hYeXRvWVdyREcta0JCOGcycWdmVkdvb2VQMDFqZjcyQjB2VFJRaWZTRjZVTzBNa0ZYRWhpcm1kYTZEdzB4MTAyZGw3amc?oc=5",
+      "date": "2026-12-23T12:17:00Z"
+    },
+    {
+      "source": "Google — Dólar Bolivia",
+      "title": "El dólar vuelve a bajar en Bolivia: estos son los valores para este 23 de diciembre - Red Uno",
+      "desc": "El dólar vuelve a bajar en Bolivia: estos son los valores para este 23 de diciembre&nbsp;&nbsp;Red Uno",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQb1JSSi1zT0NyOTlrdkVHSHFvdUJLWGhQOHpJRWExUVhFb0lDNmk2ZU9EbGVPdGw5a1BGaHNMR1l1dm11Y1ZCamVuay1tT2tHUEdmUW8tQm81OHZsaXdHMDZtVXlQa090N09ZSHpCZENTRlo3Ri1ZNklISEppaFhBa2NsZFFUQ0g1UGNEUGFjWlNfaVVBYXZBU1prV19aREw4SGU1d0xPZVJaN1dmSUtkREJXRUotelpudEhUdTRrQjdGZ184WmpWWXVPVS0?oc=5",
+      "date": "2026-12-23T11:02:49Z"
+    },
+    {
+      "source": "Google — FMI Bolivia",
+      "title": "Reservas internacionales de Bolivia llegan a 4.126 millones de dólares con apoyo del FMI - Red Uno",
+      "desc": "Reservas internacionales de Bolivia llegan a 4.126 millones de dólares con apoyo del FMI&nbsp;&nbsp;Red Uno",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaVdBOUdZSXRFU1dVWXpBWk9sSzhrakRYUlNDVjI3bTRLMTh0TkI1ckN2M3laSDhvODkwRWtEajdXUjZnNk9EOXhnOW44bWs4M3JFYkJWX3NuYUpCQzZEQ2V1Y01TTDFtWVhzMFJhdHZzT3d4NE5CcnhQc01KcXk1RklZTmVQWG1DV2l3Z2l1NFZUVHZiVU5WcXh2UF9zTHRzZjR2bExxOW1Gcmc5dG12ZU1zV2FpVGdad0kzWHVCZkN6OHBBcWw1S2NOaTY3dG1CX0xWZw?oc=5",
+      "date": "2026-12-23T10:22:49Z"
+    },
+    {
+      "source": "Google — BCB reservas",
+      "title": "Reservas internacionales suben a $us 4.126 millones - Correo del Sur",
+      "desc": "Reservas internacionales suben a $us 4.126 millones&nbsp;&nbsp;Correo del Sur",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbUdxNlEzYVFxZnNuVXhKQlUxRzdpTU1DXy1qeDlZVzlsZldLOUl1NmNZSzlvRGFIazhMZzRpMlBXMDFMdnJYT1RhTWF4R2tkQ0d3VGhqYUNhQ1h6YkZzWml1b0oxbm44ZUdFeEE2YU96TlhfZjBmSUlaUXMwakRQSHlEZUxiRnl6LUgxSlBOTGx2Sk1jSXhweE5pQkxrSG8?oc=5",
+      "date": "2026-12-23T05:29:00Z"
+    },
+    {
+      "source": "Google — BCB reservas",
+      "title": "¡Llegó el segundo desembolso!: el FMI transfiere $us 207,2 millones al BCB - Bolivia.com",
+      "desc": "¡Llegó el segundo desembolso!: el FMI transfiere $us 207,2 millones al BCB&nbsp;&nbsp;Bolivia.com",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZTNPeWpwNlJ5UWpwR1ZielBKamxtOHRoVDF1TXhGOHViSXVxMzhmeWxMdTZMYlRLamJmTU1qQzBWUWptY2RSRGw1SDdnRG01TzVmQVlJaHo2bWRIM1lzVHo1MFpjX3VwV1FkOUVXNDlvTWFpeWs1dlRYVTN6d2UwVDA2amZQd0NBUDU1Y2RlblIxUEZSbVFQVW56TGhyemlJQVI4aUtGTXJvMzR1ZmdNNWZIZXllaXFNa2NyZEE0OEs?oc=5",
+      "date": "2026-12-22T17:26:33Z"
+    },
+    {
+      "source": "Google — FMI Bolivia",
+      "title": "El BCB recibe desembolso del FMI por $us 207, 2 millones; el dinero fortalecerá las reservas - Brújula Digital",
+      "desc": "El BCB recibe desembolso del FMI por $us 207, 2 millones; el dinero fortalecerá las reservas&nbsp;&nbsp;Brújula Digital",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONV9PSlBVT01nSTZWbDlXeS02RFJycDFkOU5iQ09ZNUNHX0REdlBuNFZkcHlYaEpDMmMxODRCQlJ3RWs4TXFuYmZGN0s2NGVjSThMU0hSOWFyb0lRY3lMeVcySUoyRTkzZWpmTng3NzBlQzdyM3FJYzNKaUhKaTJqamlEeVFRQ2hSdE93VzhWN0tnV1FyU3lzcE1IdGVXVmxrRGtQcWZGdHhUWW5SS2Y5UWJ2TXlSUXBBTGlhZW0zdHN4c0dTTGpCM1l6a3k5TXZSZy1iVXJGM2ZEci01WWw4?oc=5",
+      "date": "2026-12-22T14:41:00Z"
+    },
+    {
+      "source": "Google — Dólar Bolivia",
+      "title": "El dólar oficial vuelve a bajar en Bolivia: así evoluciona el tipo de cambio del BCB - Bolivia.com",
+      "desc": "El dólar oficial vuelve a bajar en Bolivia: así evoluciona el tipo de cambio del BCB&nbsp;&nbsp;Bolivia.com",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSTZ2eGZsWlpSd0RHSERTak5ET2ZveEFWOENJb0x2dEJDR3lsbDBsdDk4ZUlLUEluODFWYzN6M2ZqOEFSZXRhZVFFS3RNZDB1MGlzWnpxaFpGdXhxc2dhaFk5RDdwM3ZMRHhBS0RodmgzSHF2dDZsU01jblBQYXpsUkdMRlM4d1RQRFVsbXZXZTB6Y1BtdWlaRy1aSFRKNjI4RUxVSGZGU2dHNWJCYVUyQUdwN2hqUDJub05MNHl5SQ?oc=5",
+      "date": "2026-12-22T14:31:05Z"
+    },
+    {
+      "source": "Google — FMI Bolivia",
+      "title": "¿El FMI salva a Rodrigo Paz? - eju.tv",
+      "desc": "¿El FMI salva a Rodrigo Paz?&nbsp;&nbsp;eju.tv",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZSTNsNTY1VFB1U2dvYzRaTjFGa0ZjNFlHbHFvWThsdS1FYUJLejVac3prcG9kdXJ4WEZQUGRJV05ENDkwTGNyNHZLSnQ2OU81emFPTGg3UWktZmRaUUVF?oc=5",
+      "date": "2026-12-22T13:44:47Z"
+    },
+    {
+      "source": "Google — Economía Bolivia",
+      "title": "Ranking Cepal: Bolivia tendrá el menor crecimiento económico de Latinoamérica y El Caribe en este 2026 - Economy Bolivia",
+      "desc": "Ranking Cepal: Bolivia tendrá el menor crecimiento económico de Latinoamérica y El Caribe en este 2026&nbsp;&nbsp;Economy Bolivia",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE91NGFneW5nSHJFR2lyUDdybDhmV0lvT09UaWNrU3l3NnlXU2JialR1WGVYemx2MVcxMTB1S1RXUDQ2eXV1YzF4cHVyWXZYc1Z4d1l3aFluaHc?oc=5",
+      "date": "2026-12-21T14:35:23Z"
+    },
+    {
+      "source": "Google — FMI Bolivia",
+      "title": "FMI concluye revisión de programa de crédito para Bolivia y desembolsa USD 214 millones - DW.com",
+      "desc": "FMI concluye revisión de programa de crédito para Bolivia y desembolsa USD 214 millones&nbsp;&nbsp;DW.com",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcVRzXzNuYWRBZEplajV1RHh2bUFmbUVqYVA5MWhHNXJBSWJ5a2laTkFHejl2R3M0anNOYWhHeTZEM04zTWNyeUpiOE9la2toWkI3anpjSnU5SGtTUWRGRGNOZm5QYzZyU2w5YzhiVEV2X2RGVDNJUUxWbHJDcmh3U2RfbWQwTk1RZm9DSy1TR1JhMXBRVTV3YUhKMElwSXdnRXMwdUpzcEpIWlnSAasBQVVfeXFMTzg5VkoxQkFmV3VOWDk5WFp3M3VSNVlXMU5uS0pmQ0dsNUFWU2lXaV9rb0tUYk9jOGJxSjNmTlpZTk5FUFd6clNvcUFBRF9Kb3paMVZfRDUxXzVJR2pJMTNQLXVPV19PRXI5ZEFUaFVjTTNGOGR6bjJQcWExVVVzVDJmbm9KUklZaGFaNmNnTkhXZXJLNDdidHNQdEZXb0xCTWpFMEliWVVYamdn?oc=5",
+      "date": "2026-12-18T04:07:56Z"
+    },
+    {
+      "source": "Google — USDT Bolivia",
+      "title": "El Dorado y Tala lanzan préstamos en USDT sin colateral en Bolivia - CriptoNoticias",
+      "desc": "El Dorado y Tala lanzan préstamos en USDT sin colateral en Bolivia&nbsp;&nbsp;CriptoNoticias",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYWhBVEpSLUhqcUdRYzc2VHNDZWhFUFRhYlNPMkd2WmdvM2xwSW4wTnhqUUJzN3lNZUdJM3pvYXBtc3BFTC1LSmxkMTAzUUQtblV0bWw5bzlTUTZuVVVZVVcxcXVTektlVV9aZG1GdTlRTi0yUWx4alRzd2RIb0VlamlZbkc1QmZyOW1ZM0xtQWl2ejg?oc=5",
+      "date": "2026-12-17T20:29:06Z"
+    },
+    {
+      "source": "Google — INE inflación",
+      "title": "El INE informa que cómo está la inflación hasta noviembre: revisa las cifras - Bolivia.com",
+      "desc": "El INE informa que cómo está la inflación hasta noviembre: revisa las cifras&nbsp;&nbsp;Bolivia.com",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa0ljaEpobVB4Vkhac29jTkJaYlVlRjFwNlp5MTFWQjRQSEJ5dkRpZm94bnRyZE1EdDFQUFdTcFNpeEpVUS1YMUR4UUV0NThEQVRNQVVPRHBFS25sajRXV3FnbjFuTF9CQ2dSNmM5TmN2VlQtbktDZG1iR3l5SEk5U2FISGlkS2RvTm5WMklUN09CQkRYdWJ5UDBiSV9wcW0xVW93QjNQUWx0X0g4Qm9yUXRldXZPT1Bw?oc=5",
+      "date": "2026-12-08T19:35:42Z"
     }
   ],
   "prediction": {
-    "buyTomorrow": 11.73,
-    "sellTomorrow": 11.77,
-    "changeBuy": -0.04,
-    "changeSell": -0.05,
+    "buyTomorrow": 11.74,
+    "sellTomorrow": 11.78,
+    "changeBuy": -0.06,
+    "changeSell": -0.07,
     "trend": "baja",
     "confidence": "alta",
     "basedOnDays": 7
@@ -4409,8 +4514,8 @@
     },
     {
       "date": "2026-12-25",
-      "buy": 11.77,
-      "sell": 11.82
+      "buy": 11.8,
+      "sell": 11.85
     }
   ]
 }
