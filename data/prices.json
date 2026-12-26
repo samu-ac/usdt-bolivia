@@ -1,57 +1,57 @@
 {
-  "lastUpdated": "2026-12-25T23:38:04Z",
-  "displayDate": "viernes 25 de diciembre, 2026",
+  "lastUpdated": "2026-12-26T04:49:42Z",
+  "displayDate": "sabado 26 de diciembre, 2026",
   "binance": {
-    "buy": 11.82,
-    "sell": 11.87,
+    "buy": 11.84,
+    "sell": 11.91,
     "available": true,
     "source": "binance_p2p"
   },
   "eldorado": {
-    "buy": 11.82,
+    "buy": 11.86,
     "sell": 11.71,
     "available": true,
     "source": "api_dbb_eldorado"
   },
   "takenos": {
     "buy": 12.09,
-    "sell": 11.7,
+    "sell": 11.73,
     "available": true,
     "source": "api_dbb_takenos"
   },
   "wallbit": {
-    "buy": 12.02,
-    "sell": 11.67,
+    "buy": 12.05,
+    "sell": 11.7,
     "available": true,
     "source": "api_dbb_wallbit"
   },
   "airtm": {
-    "buy": 12.03,
-    "sell": 11.44,
+    "buy": 12.06,
+    "sell": 11.47,
     "available": true,
     "source": "api_dbb_airtm"
   },
   "bybit": {
-    "buy": 11.83,
+    "buy": 11.88,
     "sell": 11.81,
     "available": true,
     "source": "api_dbb_bybit"
   },
   "saldoar": {
-    "buy": 11.93,
-    "sell": 11.67,
+    "buy": 11.95,
+    "sell": 11.66,
     "available": true,
     "source": "api_dbb_saldoar"
   },
   "bcb": {
     "officialBuy": 11.68,
     "officialSell": 11.68,
-    "referentialBuy": 11.82,
-    "referentialSell": 11.87,
+    "referentialBuy": 11.84,
+    "referentialSell": 11.91,
     "vrdBuy": 9.79,
     "vrdSell": 10.0,
     "source": "api_dbb_officialRate",
-    "fetchedAt": "2026-12-25T23:37:59Z"
+    "fetchedAt": "2026-12-26T04:49:36Z"
   },
   "banks": [
     {
@@ -108,6 +108,27 @@
   "news": [
     {
       "source": "El Deber",
+      "title": "Incendio en un inmueble de la calle Ayacucho preocupa a vecinos del centro de la ciudad",
+      "desc": "Las llamas consumen la segunda planta de un edificio a escasas cuadras de la plaza 24 de Septiembre. Vecinos alerta por el riesgo de que el fuego se expanda a otras viviendas",
+      "link": "https://eldeber.com.bo/santa-cruz/incendio-inmueble-calle-ayacucho-preocupa-vecinos-centro-ciudad_1798249178",
+      "date": "2026-12-26T02:15:07Z"
+    },
+    {
+      "source": "El Deber",
+      "title": "Encuentran avioneta boliviana con droga en Argentina e involucran a ex deportista olímpico",
+      "desc": "Dos pilotos bolivianos estaban a cargo de la aeronave que transportaba 480 kilos de droga. Un total de siete personas fueron detenidas en el operativo.",
+      "link": "https://eldeber.com.bo/mundo/encuentran-avioneta-boliviana-droga-argentina-involucran-ex-deportista-olimpico_1798244431",
+      "date": "2026-12-26T00:20:31Z"
+    },
+    {
+      "source": "El Deber",
+      "title": "Feriado de Navidad: Cientos de personas abarrotan el Zoológico Municipal cruceño",
+      "desc": "Familias cruceñas y visitantes de otros departamentos aprovecharon la jornada festiva para compartir un paseo y observar a los animales. Las largas filas marcaron la jornada y varias personas esperaro…",
+      "link": "https://eldeber.com.bo/santa-cruz/feriado-navidad-cientos-personas-abarrotan-zoologico-municipal-cruceno_1798242090",
+      "date": "2026-12-25T23:41:30Z"
+    },
+    {
+      "source": "El Deber",
       "title": "Iberia e Ikea se suman a la oleada de ciberataques contra empresas en España",
       "desc": "Esta oleada de ciberataques ha afectado igualmente a organismos públicos como la Agencia Tributaria, que sufrió entre el 4 y el 9 de diciembre \"consultas masivas no autorizadas\" que permitieron accede…",
       "link": "https://eldeber.com.bo/mundo/iberia-ikea-suman-oleada-ciberataques-empresas-espana_1798232785",
@@ -121,46 +142,11 @@
       "date": "2026-12-25T20:45:44Z"
     },
     {
-      "source": "El Deber",
-      "title": "YPFB programa más de 2,8 millones de litros de gasolina para el feriado y el fin de semana en Santa Cruz",
-      "desc": "La estatal prevé despachar un volumen similar este sábado para atender la demanda hasta el domingo. Desde el lunes retomará la programación habitual.",
-      "link": "https://eldeber.com.bo/economia/ypfb-programa-2-8-millones-litros-gasolina-feriado-fin-semana-santa-cruz_1798228926",
-      "date": "2026-12-25T20:02:06Z"
-    },
-    {
       "source": "La Razón",
       "title": "Retienen dos horas a comisión de AJAM que investigaba minería ilegal en Pocoata",
       "desc": "La intervención oficial no se concretó debido a la resistencia de las personas que se encontraban en el lugar \nThe post Retienen dos horas a comisión de AJAM que investigaba minería ilegal en Pocoata …",
       "link": "https://larazon.bo/economia-y-empresa/2026/12/25/retienen-dos-horas-a-comision-de-ajam-que-investigaba-mineria-ilegal-en-pocoata/",
       "date": "2026-12-25T19:32:47Z"
-    },
-    {
-      "source": "El Deber",
-      "title": "Hoteles prevén cerrar 2026 con una ocupación de hasta el 55% y operan al límite de sus costos",
-      "desc": "El sector atribuye el resultado a los bloqueos, la falta de conectividad aérea y la incertidumbre económica. Aunque los feriados largos generaron movimiento turístico, las pérdidas de la gestión frena…",
-      "link": "https://eldeber.com.bo/economia/hoteles-preven-cerrar-2026-ocupacion-55-operan-limite-costos_1798226726",
-      "date": "2026-12-25T19:25:26Z"
-    },
-    {
-      "source": "La Razón",
-      "title": "Milei pronostica el ‘inevitable final’ de la inflación en Argentina",
-      "desc": "Al inicio de su mandato en 2023, devaluó la moneda y luego redujo lentamente la inflación del 211% a cerca del 32% anual con un drástico ajuste fiscal.\nThe post Milei pronostica el &#8216;inevitable f…",
-      "link": "https://larazon.bo/mundo/2026/12/25/milei-pronostica-el-inevitable-final-de-la-inflacion-en-argentina/",
-      "date": "2026-12-25T19:17:23Z"
-    },
-    {
-      "source": "El Deber",
-      "title": "Retienen a funcionarios de AJAM durante inspección a minería ilegal en Chayanta",
-      "desc": "Las autoridades originarias manifestaron que no permitirían el ingreso de personas para futuras actuaciones investigativas sin una previa coordinación y comunicación con sus representantes.",
-      "link": "https://eldeber.com.bo/pais/retienen-funcionarios-ajam-inspeccion-mineria-ilegal-chayanta_1798225012",
-      "date": "2026-12-25T18:56:52Z"
-    },
-    {
-      "source": "El Deber",
-      "title": "Caso Mariaca: encuentran más pruebas durante un allanamiento en Següencoma",
-      "desc": "Las acciones investigativas han supuesto el registro de más de 30 allanamientos a escala nacional, el secuestro de casi medio centenar de vehículos y la incautación de sumas millonarias de dinero en e…",
-      "link": "https://eldeber.com.bo/pais/caso-mariaca-encuentran-pruebas-allanamiento-seguencoma_1798223111",
-      "date": "2026-12-25T18:25:11Z"
     },
     {
       "source": "Google — BCB reservas",
@@ -185,6 +171,20 @@
     },
     {
       "source": "Google — Dólar Bolivia",
+      "title": "¿A cuánto se cotiza el dólar paralelo en Bolivia? Estas son las referencias - Red Uno",
+      "desc": "¿A cuánto se cotiza el dólar paralelo en Bolivia? Estas son las referencias&nbsp;&nbsp;Red Uno",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVUdLenBDVkhDbG9FTjNya0NsdDRFbEVnTWczcHhyelY1ZVp2ZzV4RHZneklZSXdHYzlqVTlKSzhWUUY3MmlfRF9HRTVfQ293OEM0VDk2azlybjJsYVc4TGtZQ3VMeWdfUnpkaVYxZVdSaER3bmJ2cm5feWN2ZEhGM2VaWXFzenhnT3VRQ1dFbEN5ejI5eDJIdkdhVFVkZzZ3ZUdKemFISGRuTEtUSFpwZHc4UE5kdGl3SWlqbGpaM1k?oc=5",
+      "date": "2026-12-23T20:27:07Z"
+    },
+    {
+      "source": "Google — FMI Bolivia",
+      "title": "PDES y SAF-FMI 2026-2030 - ANF Agencia de Noticias Fides Bolivia",
+      "desc": "PDES y SAF-FMI 2026-2030&nbsp;&nbsp;ANF Agencia de Noticias Fides Bolivia",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BV19rT3VFYU5NaHZnSFRLWWthTEZyY1o3NFhsNTN3dkpPV2Q0MXhfT0x2X0x2ZU5sMmhuUmNkdElHcWpXTktMZzRqOHNaQ25oVlZDS2E2UXZmRkdKYndmT2plYUtVNjAzNDFubHplR29fdjNTeVdXV3Fmd0g0SDA?oc=5",
+      "date": "2026-12-23T13:16:31Z"
+    },
+    {
+      "source": "Google — Dólar Bolivia",
       "title": "Precio del dólar hoy en Bolivia: cotización de apertura del 23 de diciembre - Infobae",
       "desc": "Precio del dólar hoy en Bolivia: cotización de apertura del 23 de diciembre&nbsp;&nbsp;Infobae",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRWFQQk96MEoyNUVpOW5BNjlFQUFFWDRqT0hZcWRLNTA4Ujl4Qm9QUlAxR3NNSFZlblVYNFIwZldoT181WlRHWFJlZmdPQ2RXek9qU0lvYlpTVjFQdGpLZjVvRlhBT0p3c0FQdXhlelgxUW84cW02c0twNGJGUVdJRjRxWVBOTlctRGlDMlFOSDNtdEVXeG5uVjNIS0dnYjFUX1NxUGNWNUJrNXBxeGQ2VFFnZlZteG9fSC1V0gHWAUFVX3lxTE5paTJmVnpiTjYzTjZWWFJDbTFKZ0lRc2VfLS02ZHB2N1hYU2pBUmRyY0RvSzh4akdVNDdCaEV1NmhadGc4UWpsekc2S3hsQjNUQWhIUFVxbERjMWpTc1RGcl9XT1dyM09na25MdkhqdWF6NFhLUDRlT0pMR1AwMmt1U05BdFVXeUxEUHN3cW9EN2hYeXRvWVdyREcta0JCOGcycWdmVkdvb2VQMDFqZjcyQjB2VFJRaWZTRjZVTzBNa0ZYRWhpcm1kYTZEdzB4MTAyZGw3amc?oc=5",
@@ -198,7 +198,7 @@
       "date": "2026-12-23T11:02:49Z"
     },
     {
-      "source": "Google — BCB reservas",
+      "source": "Google — FMI Bolivia",
       "title": "Reservas internacionales de Bolivia llegan a 4.126 millones de dólares con apoyo del FMI - Red Uno",
       "desc": "Reservas internacionales de Bolivia llegan a 4.126 millones de dólares con apoyo del FMI&nbsp;&nbsp;Red Uno",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaVdBOUdZSXRFU1dVWXpBWk9sSzhrakRYUlNDVjI3bTRLMTh0TkI1ckN2M3laSDhvODkwRWtEajdXUjZnNk9EOXhnOW44bWs4M3JFYkJWX3NuYUpCQzZEQ2V1Y01TTDFtWVhzMFJhdHZzT3d4NE5CcnhQc01KcXk1RklZTmVQWG1DV2l3Z2l1NFZUVHZiVU5WcXh2UF9zTHRzZjR2bExxOW1Gcmc5dG12ZU1zV2FpVGdad0kzWHVCZkN6OHBBcWw1S2NOaTY3dG1CX0xWZw?oc=5",
@@ -219,11 +219,39 @@
       "date": "2026-12-22T17:26:33Z"
     },
     {
+      "source": "Google — FMI Bolivia",
+      "title": "El BCB recibe desembolso del FMI por $us 207, 2 millones; el dinero fortalecerá las reservas - Brújula Digital",
+      "desc": "El BCB recibe desembolso del FMI por $us 207, 2 millones; el dinero fortalecerá las reservas&nbsp;&nbsp;Brújula Digital",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONV9PSlBVT01nSTZWbDlXeS02RFJycDFkOU5iQ09ZNUNHX0REdlBuNFZkcHlYaEpDMmMxODRCQlJ3RWs4TXFuYmZGN0s2NGVjSThMU0hSOWFyb0lRY3lMeVcySUoyRTkzZWpmTng3NzBlQzdyM3FJYzNKaUhKaTJqamlEeVFRQ2hSdE93VzhWN0tnV1FyU3lzcE1IdGVXVmxrRGtQcWZGdHhUWW5SS2Y5UWJ2TXlSUXBBTGlhZW0zdHN4c0dTTGpCM1l6a3k5TXZSZy1iVXJGM2ZEci01WWw4?oc=5",
+      "date": "2026-12-22T14:41:00Z"
+    },
+    {
       "source": "Google — Dólar Bolivia",
       "title": "El dólar oficial vuelve a bajar en Bolivia: así evoluciona el tipo de cambio del BCB - Bolivia.com",
       "desc": "El dólar oficial vuelve a bajar en Bolivia: así evoluciona el tipo de cambio del BCB&nbsp;&nbsp;Bolivia.com",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSTZ2eGZsWlpSd0RHSERTak5ET2ZveEFWOENJb0x2dEJDR3lsbDBsdDk4ZUlLUEluODFWYzN6M2ZqOEFSZXRhZVFFS3RNZDB1MGlzWnpxaFpGdXhxc2dhaFk5RDdwM3ZMRHhBS0RodmgzSHF2dDZsU01jblBQYXpsUkdMRlM4d1RQRFVsbXZXZTB6Y1BtdWlaRy1aSFRKNjI4RUxVSGZGU2dHNWJCYVUyQUdwN2hqUDJub05MNHl5SQ?oc=5",
       "date": "2026-12-22T14:31:05Z"
+    },
+    {
+      "source": "Google — FMI Bolivia",
+      "title": "¿El FMI salva a Rodrigo Paz? - eju.tv",
+      "desc": "¿El FMI salva a Rodrigo Paz?&nbsp;&nbsp;eju.tv",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZSTNsNTY1VFB1U2dvYzRaTjFGa0ZjNFlHbHFvWThsdS1FYUJLejVac3prcG9kdXJ4WEZQUGRJV05ENDkwTGNyNHZLSnQ2OU81emFPTGg3UWktZmRaUUVF?oc=5",
+      "date": "2026-12-22T13:44:47Z"
+    },
+    {
+      "source": "Google — Economía Bolivia",
+      "title": "Ranking Cepal: Bolivia tendrá el menor crecimiento económico de Latinoamérica y El Caribe en este 2026 - Economy Bolivia",
+      "desc": "Ranking Cepal: Bolivia tendrá el menor crecimiento económico de Latinoamérica y El Caribe en este 2026&nbsp;&nbsp;Economy Bolivia",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE91NGFneW5nSHJFR2lyUDdybDhmV0lvT09UaWNrU3l3NnlXU2JialR1WGVYemx2MVcxMTB1S1RXUDQ2eXV1YzF4cHVyWXZYc1Z4d1l3aFluaHc?oc=5",
+      "date": "2026-12-21T14:35:23Z"
+    },
+    {
+      "source": "Google — FMI Bolivia",
+      "title": "FMI concluye revisión de programa de crédito para Bolivia y desembolsa USD 214 millones - DW.com",
+      "desc": "FMI concluye revisión de programa de crédito para Bolivia y desembolsa USD 214 millones&nbsp;&nbsp;DW.com",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcVRzXzNuYWRBZEplajV1RHh2bUFmbUVqYVA5MWhHNXJBSWJ5a2laTkFHejl2R3M0anNOYWhHeTZEM04zTWNyeUpiOE9la2toWkI3anpjSnU5SGtTUWRGRGNOZm5QYzZyU2w5YzhiVEV2X2RGVDNJUUxWbHJDcmh3U2RfbWQwTk1RZm9DSy1TR1JhMXBRVTV3YUhKMElwSXdnRXMwdUpzcEpIWlnSAasBQVVfeXFMTzg5VkoxQkFmV3VOWDk5WFp3M3VSNVlXMU5uS0pmQ0dsNUFWU2lXaV9rb0tUYk9jOGJxSjNmTlpZTk5FUFd6clNvcUFBRF9Kb3paMVZfRDUxXzVJR2pJMTNQLXVPV19PRXI5ZEFUaFVjTTNGOGR6bjJQcWExVVVzVDJmbm9KUklZaGFaNmNnTkhXZXJLNDdidHNQdEZXb0xCTWpFMEliWVVYamdn?oc=5",
+      "date": "2026-12-18T04:07:56Z"
     },
     {
       "source": "Google — USDT Bolivia",
@@ -247,46 +275,18 @@
       "date": "2026-12-03T08:00:00Z"
     },
     {
-      "source": "Google — INE inflación",
-      "title": "Según el INE, Bolivia tuvo una inflación de 0,85% en septiembre y la acumulada llega a 3,88% - Oxígeno Digital",
-      "desc": "Según el INE, Bolivia tuvo una inflación de 0,85% en septiembre y la acumulada llega a 3,88%&nbsp;&nbsp;Oxígeno Digital",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLVU4d09yN2xsTDU4LUVGYjM3MGF3WkUtWWFNNGR2dlVObmVveEc3MXFCd2g4enRUWWpTZGZLY1VlUDRZVnJReXMtX0FaV1JyQTgzZlNEYTRnX0U0Q3VCMjJYbGM0WWMzdllqTGx6SDJVZENhN0t6VnRjRnJYaEVnenAtUHV0YzUydE1sRWRYaENLRmVWSkszQ2VaTVRKak5DX3FFM04xZF9lSjA?oc=5",
-      "date": "2026-10-05T07:00:00Z"
-    },
-    {
-      "source": "Google — USDT Bolivia",
-      "title": "Bolivia promete al FMI una regulación cripto tras una grave advertencia - iProUP",
-      "desc": "Bolivia promete al FMI una regulación cripto tras una grave advertencia&nbsp;&nbsp;iProUP",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPU2dpSTFnWmVXZjV1Q0NqRnNORzlxNjd0bVFIVGF2RHh4UEhLTDlWSG9IVmkzMlhTY2NITWttTW83TmdERzFzcmlueXp3cDljY09zbk9OMGhfZDlzMHc5SUNGQkVrWGxKem82VlBLcFd3OGdqTDNuN0xQYTZDUkJYY05LODFRc3pGZUFNbmFZZnp3a3U3UEx4c1VidGFBRVhzbkE0YlJtVWQ4QdIBrwFBVV95cUxOZGg2Zk5Ga0xqNjR3VzVEMm9NbnhjbWJZQjlNXzJDUkJGQmI4cE4xRVdnSXFMLUs3WWx3TTdHR2dvLThRWHp0NHl5WDhfRXl4Z2owWHU1aXEtdGZ2WWpmUnpYUlkwVV92ZkJzU1hmYTdWVVp0VzRfRGVKeVFrTmVZTm9SRFJ4TDlXa1RTd0MzR01HNG41Y19vb25tLUFiUTdvLV9ieEx1TnNKWHljd2R3?oc=5",
-      "date": "2026-09-21T07:00:00Z"
-    },
-    {
-      "source": "Google — INE inflación",
-      "title": "EL ÍNDICE DE PRECIOS AL CONSUMIDOR (IPC) PRESENTÓ UNA VARIACIÓN POSITIVA DE 1,10% EN AGOSTO DE 2026 - Ine.gob.bo",
-      "desc": "EL ÍNDICE DE PRECIOS AL CONSUMIDOR (IPC) PRESENTÓ UNA VARIACIÓN POSITIVA DE 1,10% EN AGOSTO DE 2026&nbsp;&nbsp;Ine.gob.bo",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdnBkQk5zczY5ekNqYkFYSlpQYW5ZR2VBbFhDMktHcGZfQndSUWMtTHFFSjB6bW1mMExpT2V0LVUyLTI5MWhrTV9HRFpsc01NR1p5eEo4RTNhQXdSVDVYcXh6dFBUZmZkam81Umpsall0RzRuT1lsM1FzSHRyazlBeFRXMWlvZHI5QmhwbmdFcElwcm5SLVNETWVsTU1qeHJEV0NpZDdUTHJoVGtrSktKMFBraEVvdC13c3RnZWtsQmFNMGstdms1MA?oc=5",
-      "date": "2026-09-03T07:00:00Z"
-    },
-    {
-      "source": "Google — Dólar Bolivia",
-      "title": "Alivio en Bolivia por la apreciación de la moneda tras el anuncio de un préstamo del FMI - EL PAÍS",
-      "desc": "Alivio en Bolivia por la apreciación de la moneda tras el anuncio de un préstamo del FMI&nbsp;&nbsp;EL PAÍS",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVlpKalNHXzM0WFNLV3hNUjYxTlBROFZ2UHBRcjJwQlJKY3VHOEpfcDZoaWs3NFJza1YwSTIxTkdiSXFTMUtJSllRU0FOdngwMUtYbVBQcnlJWDR2WW5tbmJ6LXRKbnFHVEY2NTdzSVFjUzA5U19XSFVzYkluTTJQMm41T1lPRmNUWFJDX0FobExqMUd1R3ROdTRnM1VoTjJLSUhCc2FqanRKYmNlUmJRMlRCVlpXNmJMWjUtYkIyM2k5SkZPTzZuY1o3QdIB3wFBVV95cUxPd0ozamp5TVR2TzdDV0c2NUVCV1N0UE1qOTdUWEdTTnc0MXVVdHI4ZVdJeGw5Ry0tVmQybF9pelZZLUtLVUowa1dKUWdaLW4wWm5rYmozWmFlb1ExYW5vMTdoRUlVbjlSbE5XQ0FjSDc0QXdJNVBzYnF2T2tNV001OWNuWWN6RXZhN2pFeG44aXJOTXdDRk5tUHRoM0hiMTlNTGQ0Z1lHSTJQSWItUnA3U2Q4Tmd3aWhHVHVXeUotZ0hTZDJWaWpyUGxQaHVLQVNTQjNoYlJLcDdUMC1EZFNr?oc=5",
-      "date": "2026-08-17T07:00:00Z"
-    },
-    {
-      "source": "Google — USDT Bolivia",
-      "title": "Bolivia considera agregar el USDT de Tether a su sistema nacional de pagos - CoinDesk",
-      "desc": "Bolivia considera agregar el USDT de Tether a su sistema nacional de pagos&nbsp;&nbsp;CoinDesk",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORHJicnJLbzU4b0dIOUxlZGRtUG1tVEhhT2dJNlc0SVR0cDZabFVTU1VlUF9UbGlpWER5VU4zMXBDdEFmbmZxX1FfSjlfYnRUaDd2U0p2RDNiTjhkZXhzOWRlbm1CdlBlbmFkWmpGWDdDUkVCMW5BLWZzcVpmYmZZOFE1MlUtaUFmT1ltNmFMRUxUcV9SY1QtZGV0ZHEwbmx1THRvSlp4QTk5aEFXSnNDVUxQVVpUdw?oc=5",
-      "date": "2026-07-13T07:00:00Z"
+      "source": "Google — Economía Bolivia",
+      "title": "Bolivia reduce su riesgo país más de 58% y busca inversiones - Rumbo Minero",
+      "desc": "Bolivia reduce su riesgo país más de 58% y busca inversiones&nbsp;&nbsp;Rumbo Minero",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcXB1bEc0Q0h3YkpQZ1BIRklWTllsTGlRcGh2SG5HUUdJSlpMU2xyZXM0Tlc2ODZNTlNMVzJUaDU5NFIwVlBGbUdSVGJVVnA2R3FvNVc5cmM4TzF3eE43SmVvR0pGOEt0X3ZEdmtxM3pqRXhRZF9STWFpMEJzamJUTWU2RnUtWkpWaV9xczNTQ1BJcE9adlFodi1xeUM?oc=5",
+      "date": "2026-11-23T08:00:00Z"
     }
   ],
   "prediction": {
-    "buyTomorrow": 11.75,
-    "sellTomorrow": 11.8,
-    "changeBuy": -0.07,
-    "changeSell": -0.07,
+    "buyTomorrow": 11.8,
+    "sellTomorrow": 11.85,
+    "changeBuy": -0.04,
+    "changeSell": -0.06,
     "trend": "baja",
     "confidence": "alta",
     "basedOnDays": 7
@@ -4516,6 +4516,11 @@
       "date": "2026-12-25",
       "buy": 11.82,
       "sell": 11.87
+    },
+    {
+      "date": "2026-12-26",
+      "buy": 11.84,
+      "sell": 11.91
     }
   ]
 }
