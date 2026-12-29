@@ -1,57 +1,57 @@
 {
-  "lastUpdated": "2026-12-28T21:49:16Z",
-  "displayDate": "lunes 28 de diciembre, 2026",
+  "lastUpdated": "2026-12-29T04:04:08Z",
+  "displayDate": "martes 29 de diciembre, 2026",
   "binance": {
-    "buy": 11.92,
-    "sell": 11.97,
+    "buy": 11.91,
+    "sell": 11.96,
     "available": true,
     "source": "binance_p2p"
   },
   "eldorado": {
-    "buy": 11.92,
-    "sell": 11.77,
+    "buy": 11.94,
+    "sell": 11.8,
     "available": true,
     "source": "api_dbb_eldorado"
   },
   "takenos": {
-    "buy": 12.21,
-    "sell": 11.81,
+    "buy": 12.19,
+    "sell": 11.8,
     "available": true,
     "source": "api_dbb_takenos"
   },
   "wallbit": {
-    "buy": 12.13,
-    "sell": 11.78,
+    "buy": 12.12,
+    "sell": 11.77,
     "available": true,
     "source": "api_dbb_wallbit"
   },
   "airtm": {
-    "buy": 12.15,
-    "sell": 11.55,
+    "buy": 12.13,
+    "sell": 11.53,
     "available": true,
     "source": "api_dbb_airtm"
   },
   "bybit": {
-    "buy": 11.96,
-    "sell": 11.94,
+    "buy": 11.94,
+    "sell": 11.9,
     "available": true,
     "source": "api_dbb_bybit"
   },
   "saldoar": {
     "buy": 12.1,
-    "sell": 11.72,
+    "sell": 11.75,
     "available": true,
     "source": "api_dbb_saldoar"
   },
   "bcb": {
-    "officialBuy": 11.68,
-    "officialSell": 11.68,
-    "referentialBuy": 11.92,
-    "referentialSell": 11.97,
+    "officialBuy": 11.69,
+    "officialSell": 11.69,
+    "referentialBuy": 11.91,
+    "referentialSell": 11.96,
     "vrdBuy": 9.79,
     "vrdSell": 10.0,
     "source": "api_dbb_officialRate",
-    "fetchedAt": "2026-12-28T21:49:10Z"
+    "fetchedAt": "2026-12-29T04:04:03Z"
   },
   "banks": [
     {
@@ -107,60 +107,60 @@
   ],
   "news": [
     {
+      "source": "El Deber",
+      "title": "Van 125 municipios declarados en emergencia por el fenómeno de El Niño",
+      "desc": "El presidente del Estado, Rodrigo Paz, sostuvo nueva reunión con su Gabinete de ministros, para tratar con especial atención los principales temas relacionados a las afectaciones por las lluvias que h…",
+      "link": "https://eldeber.com.bo/pais/reportan-125-municipios-declarados-emergencia-fenomeno-nino_1798510581",
+      "date": "2026-12-29T02:16:21Z"
+    },
+    {
+      "source": "El Deber",
+      "title": "Paz se reúne con su Gabinete para tratar respuestas a las emergencias por el Fenómeno de El Niño",
+      "desc": "El encuentro permitió evaluar las respuestas que se está dando a las zonas afectadas, así como los posibles escenarios que se puedan tener más adelante por este fenómeno.",
+      "link": "https://eldeber.com.bo/pais/paz-reune-gabinete-tratar-respuestas-emergencias-fenomeno-nino_1798509111",
+      "date": "2026-12-29T01:51:51Z"
+    },
+    {
+      "source": "El Deber",
+      "title": "Despliegan puente aéreo para llevar alimentos a comunidades incomunicadas del norte de La Paz",
+      "desc": "El helicóptero FAB-003 arribó aproximadamente a las 14.50 de este lunes a la población de Ocara, donde realizó el reabastecimiento de combustible para continuar con las operaciones de transporte de ví…",
+      "link": "https://eldeber.com.bo/pais/despliegan-puente-aereo-llevar-alimentos-comunidades-incomunicadas-norte-paz_1798507110",
+      "date": "2026-12-29T01:18:30Z"
+    },
+    {
+      "source": "El Deber",
+      "title": "Los desastres climáticos más caros le cuestan al mundo 136.000 millones de dólares en 2026",
+      "desc": "El estudio, elaborado a partir de datos de la correduría de seguros Aon, identifica los fenómenos meteorológicos influidos por el cambio climático \"con mayores daños directos a activos físicos del pla…",
+      "link": "https://eldeber.com.bo/mundo/desastres-climaticos-caros-le-cuestan-mundo-136-000-millones-dolares-2026_1798505463",
+      "date": "2026-12-29T00:51:03Z"
+    },
+    {
+      "source": "El Deber",
+      "title": "Cuatro cazas, bombas pequeñas y mal tiempo: así fue el \"meticuloso\" ataque de EEUU a Cuba",
+      "desc": "Durante una rueda de prensa -junto al mandatario Donald Trump- sobre la breve ofensiva que dejó un herido, según la isla, Caine reveló los detalles de la operación militar, la primera de Washington co…",
+      "link": "https://eldeber.com.bo/mundo/cuatro-cazas-bombas-pequenas-mal-tiempo-asi-fue-meticuloso-ataque-eeuu-cuba_1798505066",
+      "date": "2026-12-29T00:44:26Z"
+    },
+    {
       "source": "La Razón",
-      "title": "La Biblioteca del Bicentenario publica una antología sobre la historia del periodismo",
-      "desc": "Los textos abarcan distintos temas, desde los primeros antecedentes del periodismo boliviano hasta los debates sobre nuevas tecnologías.\nThe post La Biblioteca del Bicentenario publica una antología s…",
-      "link": "https://larazon.bo/sociedad/2026/12/28/la-biblioteca-del-bicentenario-publica-una-antologia-sobre-la-historia-del-periodismo/",
-      "date": "2026-12-28T21:38:00Z"
-    },
-    {
-      "source": "El Deber",
-      "title": "YPFB asegura suministro regular pese a las filas y reporta sobredemanda \"inusual\" de gasolina",
-      "desc": "Un recorrido realizado por EL DEBER constató que no se está comercializando el carburante en algunas estaciones de servicios",
-      "link": "https://eldeber.com.bo/economia/ypfb-asegura-suministro-regular-pese-filas-reporta-sobredemanda-inusual-gasolina_1798493867",
-      "date": "2026-12-28T21:37:47Z"
+      "title": "Economía desmiente descuento del 5% de salarios para financiar bono a desempleados",
+      "desc": "La cartera de Estado salió al paso de la versión que plantea aplicar ese descuento salarial y negó que exista una medida de esas características\nThe post Economía desmiente descuento del 5% de salario…",
+      "link": "https://larazon.bo/economia-y-empresa/2026/12/28/economia-desmiente-descuento-del-5-de-salarios-para-financiar-bono-a-desempleados/",
+      "date": "2026-12-28T23:03:45Z"
     },
     {
       "source": "La Razón",
-      "title": "Choferes pedirán autorización para importar diésel de forma directa",
-      "desc": "La propuesta surge del desacuerdo con la respuesta del Ejecutivo durante la reunión realizada en Cochabamba\nThe post Choferes pedirán autorización para importar diésel de forma directa appeared first …",
-      "link": "https://larazon.bo/economia-y-empresa/2026/12/28/choferes-plantearan-autorizacion-para-importar-diesel/",
-      "date": "2026-12-28T21:34:03Z"
+      "title": "Santa Cruz reporta sobredemanda de gasolina por rumores de alza de precios",
+      "desc": "La Distrital Comercial Oriente asegura que mantiene sin cambios los despachos y programó 2,8 millones de litros para este lunes\nThe post Santa Cruz reporta sobredemanda de gasolina por rumores de alza…",
+      "link": "https://larazon.bo/economia-y-empresa/2026/12/28/santa-cruz-reporta-sobredemanda-de-gasolina-por-rumores-de-alza-de-precios/",
+      "date": "2026-12-28T22:28:24Z"
     },
     {
-      "source": "El Deber",
-      "title": "Riberalta: investigan asesinato de un joven con arma blanca",
-      "desc": "Dos personas son investigadas por este hecho tipificado como asesinato. La Fiscalía toma declaración de los testigos y busca esclarecer las circunstancias del crimen",
-      "link": "https://eldeber.com.bo/beni/riberalta-investigan-asesinato-joven-arma-blanca_1798493374",
-      "date": "2026-12-28T21:29:34Z"
-    },
-    {
-      "source": "La Razón",
-      "title": "ANH verifica condiciones para reanudar transporte de gas por gasoducto dañado",
-      "desc": "La entidad realiza controles técnicos en Barros Negros, en El Sillar, mientras YPFB Transporte ejecuta los trabajos de reparación del gasoducto\nThe post ANH verifica condiciones para reanudar transpor…",
-      "link": "https://larazon.bo/economia-y-empresa/2026/12/28/anh-verifica-condiciones-para-reanudar-transporte-de-gas-por-gasoducto-danado/",
-      "date": "2026-12-28T21:23:42Z"
-    },
-    {
-      "source": "El Deber",
-      "title": "Argentina otorga incentivos a proyecto de nuevo oleoducto desde Vaca Muerta",
-      "desc": "Según informó el ministro de Economía argentino, Luis Caputo, el comité evaluador del RIGI aprobó el proyecto Duplicar Norte, de Oldelval, que implica una inversión de 382 millones de dólares",
-      "link": "https://eldeber.com.bo/mundo/argentina-otorga-incentivos-proyecto-nuevo-oleoducto-vaca-muerta_1798491561",
-      "date": "2026-12-28T20:59:21Z"
-    },
-    {
-      "source": "El Deber",
-      "title": "El brent baja 0,72 %, hasta 90,15 dólares, entre dudas sobre el diálogo entre EEUU e Irán",
-      "desc": "El crudo del mar del Norte, de referencia en Europa, perdió 0,65 dólares respecto al cierre del pasado 24 de diciembre en el ICE londinense, cuando terminó en 90,80 dólares",
-      "link": "https://eldeber.com.bo/mundo/brent-baja-0-72-90-15-dolares-dudas-dialogo-eeuu-iran_1798491217",
-      "date": "2026-12-28T20:53:37Z"
-    },
-    {
-      "source": "El Deber",
-      "title": "YPFB Refinación aclara que las filas de cisternas no tienen relación con sus operaciones",
-      "desc": "La empresa precisó que la actividad de YPFB Refinación S.A. está orientada al procesamiento de petróleo crudo y la producción de combustibles, y que el despacho de estos productos para su distribución…",
-      "link": "https://eldeber.com.bo/economia/ypfb-refinacion-aclara-filas-cisternas-no-tienen-relacion-operaciones_1798491018",
-      "date": "2026-12-28T20:50:18Z"
+      "source": "Google — Dólar Bolivia",
+      "title": "Precio del dólar hoy en Bolivia: cotización de cierre del 28 de diciembre - Infobae",
+      "desc": "Precio del dólar hoy en Bolivia: cotización de cierre del 28 de diciembre&nbsp;&nbsp;Infobae",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUlFRajhaQVVpR3d0dlNGZjNVRV9PdVdHXzItWGlVWS12RWxfb05QRGUwR2EwUnlWZlNVVnNwdnFNZzFUS3RFVVRKRGUzWUhSOFNxV2pFbFJlVjRNU09WUXFrT1ZucnFtRkw2azYwc1pQMl93NHIwOXNYOFRWOU8yakk3bXJOTFRSODVzZXdZWW9zUFZBTm4zLTdnRjEyTWZlak1Zb3BzZDFUYmU1M3cxVkVKQ2g2cmZC0gHTAUFVX3lxTE5kUXBuZXk4TmVBV0g2N2JpR1RVMUVFdkt4eGlqODF0UVR3dmFMb0pPTzc5WWU1ZFJ2dVE0NDlReFNpT3ZqdmZmTDdYZ0NaeVhsQkdGX0hmMVNNczd3TjR0cktUSzRGVzhKdzNTQVJOZ3lZTGd3aFY0WEtUZ2tIeGJfaVZYbld1eGttS0MzQjd0RVBaVmVFaWFDelhHVEFMQmpCS3N2N2U5bC1jc1BVbXNqVm0xd3FVT1g3NVdzenlvMkFOeGpVREFWUjh3S2EwaVIwV3M?oc=5",
+      "date": "2026-12-28T19:16:00Z"
     },
     {
       "source": "Google — FMI Bolivia",
@@ -227,6 +227,20 @@
     },
     {
       "source": "Google — FMI Bolivia",
+      "title": "El BCB recibe desembolso del FMI por $us 207, 2 millones; el dinero fortalecerá las reservas - Brújula Digital",
+      "desc": "El BCB recibe desembolso del FMI por $us 207, 2 millones; el dinero fortalecerá las reservas&nbsp;&nbsp;Brújula Digital",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONV9PSlBVT01nSTZWbDlXeS02RFJycDFkOU5iQ09ZNUNHX0REdlBuNFZkcHlYaEpDMmMxODRCQlJ3RWs4TXFuYmZGN0s2NGVjSThMU0hSOWFyb0lRY3lMeVcySUoyRTkzZWpmTng3NzBlQzdyM3FJYzNKaUhKaTJqamlEeVFRQ2hSdE93VzhWN0tnV1FyU3lzcE1IdGVXVmxrRGtQcWZGdHhUWW5SS2Y5UWJ2TXlSUXBBTGlhZW0zdHN4c0dTTGpCM1l6a3k5TXZSZy1iVXJGM2ZEci01WWw4?oc=5",
+      "date": "2026-12-22T14:41:00Z"
+    },
+    {
+      "source": "Google — FMI Bolivia",
+      "title": "¿El FMI salva a Rodrigo Paz? - eju.tv",
+      "desc": "¿El FMI salva a Rodrigo Paz?&nbsp;&nbsp;eju.tv",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZSTNsNTY1VFB1U2dvYzRaTjFGa0ZjNFlHbHFvWThsdS1FYUJLejVac3prcG9kdXJ4WEZQUGRJV05ENDkwTGNyNHZLSnQ2OU81emFPTGg3UWktZmRaUUVF?oc=5",
+      "date": "2026-12-22T13:44:47Z"
+    },
+    {
+      "source": "Google — FMI Bolivia",
       "title": "FMI concluye revisión de programa de crédito para Bolivia y desembolsa USD 214 millones - DW.com",
       "desc": "FMI concluye revisión de programa de crédito para Bolivia y desembolsa USD 214 millones&nbsp;&nbsp;DW.com",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcVRzXzNuYWRBZEplajV1RHh2bUFmbUVqYVA5MWhHNXJBSWJ5a2laTkFHejl2R3M0anNOYWhHeTZEM04zTWNyeUpiOE9la2toWkI3anpjSnU5SGtTUWRGRGNOZm5QYzZyU2w5YzhiVEV2X2RGVDNJUUxWbHJDcmh3U2RfbWQwTk1RZm9DSy1TR1JhMXBRVTV3YUhKMElwSXdnRXMwdUpzcEpIWlnSAasBQVVfeXFMTzg5VkoxQkFmV3VOWDk5WFp3M3VSNVlXMU5uS0pmQ0dsNUFWU2lXaV9rb0tUYk9jOGJxSjNmTlpZTk5FUFd6clNvcUFBRF9Kb3paMVZfRDUxXzVJR2pJMTNQLXVPV19PRXI5ZEFUaFVjTTNGOGR6bjJQcWExVVVzVDJmbm9KUklZaGFaNmNnTkhXZXJLNDdidHNQdEZXb0xCTWpFMEliWVVYamdn?oc=5",
@@ -238,13 +252,6 @@
       "desc": "El Dorado y Tala lanzan préstamos en USDT sin colateral en Bolivia&nbsp;&nbsp;CriptoNoticias",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYWhBVEpSLUhqcUdRYzc2VHNDZWhFUFRhYlNPMkd2WmdvM2xwSW4wTnhqUUJzN3lNZUdJM3pvYXBtc3BFTC1LSmxkMTAzUUQtblV0bWw5bzlTUTZuVVVZVVcxcXVTektlVV9aZG1GdTlRTi0yUWx4alRzd2RIb0VlamlZbkc1QmZyOW1ZM0xtQWl2ejg?oc=5",
       "date": "2026-12-17T08:00:00Z"
-    },
-    {
-      "source": "Google — Dólar Bolivia",
-      "title": "Precio del dólar hoy en Bolivia: cotización de cierre del 11 de diciembre - Infobae",
-      "desc": "Precio del dólar hoy en Bolivia: cotización de cierre del 11 de diciembre&nbsp;&nbsp;Infobae",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT0JQa0d6Wm84TkhkVHhFc1BZNUswazhWN1FMMDF5aGpHUFFXT2tsNjl1b2RqV2ZJTFBHSXMyRW1rdTkyeGtMTXpaQjJoM0xkY1dSWTlXdFAtM2JoYTBxM09nSHVwWXlIaUE5VWEzMHFGMm01enpfZFBqVEpVMm95a1JUYzJCXzBaMVNidkFvbDN6Z0k3UUY3V1JpQXlMLWZKd1ZXSks0dlF6czJydnNMRFBudnV2elpJ0gHTAUFVX3lxTE5GR0kxVV9SZlJkdUgwX2xmOTE1S0JxTHY1Z1NsVmwwNTFLNmpiQXJZNExKUHZuNkIzaTR6aEV6blpsQjN6MHFQNGN2ZFhFdDRVRnBIdkNrSWtVZVM3bXZKeW1BN05TVEhNSDBoYjZnQ213MDlSY01UaWtMSUFlc1JETjlMUWlhdXJ2NWZRNFBkSGxRY19kR0lRSGZWZXlVUUdJRkw2NGQxb0doekxVTW9XUWluXzY4MU1nUHdHcy1RanBuaVJQYTFNcW93YU45eWJOeDA?oc=5",
-      "date": "2026-12-11T08:00:00Z"
     },
     {
       "source": "Google — INE inflación",
@@ -269,13 +276,6 @@
     },
     {
       "source": "Google — Economía Bolivia",
-      "title": "Latinoamérica alcanza su mayor crecimiento en inclusión financiera: ¿Bolivia? - Bolivia.com",
-      "desc": "Latinoamérica alcanza su mayor crecimiento en inclusión financiera: ¿Bolivia?&nbsp;&nbsp;Bolivia.com",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQOG9jR3Zpd2wxN0ZLMjEyc2kzdC1CR1cxWTJGTFVDelFQVTJPOTNtSzJtTlF0MmFwMUF2d244c093YjkwRmdFLXNGN3NIMF9wXzFmeFRFN3hEdVhaRzNTLWthczdQT2dWdGI3ajdpQUlDa2J5RXJJeDVZLXR2bmdFVmFNaTB6OEJZMzg4eWp3YzYtal8xQjdqWW9GR0NkcTFKZDJyNDRWLTFGaHlkeDNsTzhqdHd4eVFBeU9kNDgxaFcxbGVmYTRZRWxqSGJ2aVVFVWcxd3ZuVQ?oc=5",
-      "date": "2026-10-20T07:00:00Z"
-    },
-    {
-      "source": "Google — FMI Bolivia",
       "title": "El FMI prevé que Bolivia será la única economía de la región que se contraerá en 2026 y 2027 - Infobae",
       "desc": "El FMI prevé que Bolivia será la única economía de la región que se contraerá en 2026 y 2027&nbsp;&nbsp;Infobae",
       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONHBCeFRyU29Tb3ZVZXNkeUlEVUJ0bnZWWEtNSTZMVnBxQk1JYU13Z1N6cGEwRHlHbEo3MWZiYjduaHJUYktjdEYtcDNaLTJtdFpvc1lidGhUUFBBRVQtOVhUT0puMGgxMkk2eGhJT1hwTE43QTEyV1VEcGR4ZmJtZHBaelotS1hZbWNXTXA2Tm1TaFVQVy01Z05Dc2pZa0lqMnhLN0w0ai1iWWZWdGxEMmpEXzZlSlZkSHVFYzZUSkxLelViMDd6ZjhUNjZNY1VhNGJtbWhpYTFBam1HRXRlMEpaUzFPUdIBgAJBVV95cUxNelplYkFHeVlXWGhYTU5ScnRvbXM3bUVPMHAyR0ViU1FkZ09RTGdSU05uWEx6X2puNGRHYzR0TVBVeThfR2JzRHBKSElWU19vRmNrMHhsZ0FNQWM5dWM3NWN4dzUxU1FhT2YtM3hDY2xfMGhkaUt5R0laR0s4eGhTYVREa3luSndpcjdodFFFWE0wYWtlTzJkbGZndFI5c08zTURXb09BZUlOcGtySElERTYyc0d6QW54dC1FLS12eHg2TWhJOXFkMGNyQVpDTEx1TVZmeDJQVXZwcDNtLURFUElLUFNURGQtd0NxLXBRZnJUN3dKOUtlWTZXWDdpWFdw?oc=5",
@@ -283,11 +283,11 @@
     }
   ],
   "prediction": {
-    "buyTomorrow": 11.89,
-    "sellTomorrow": 11.94,
-    "changeBuy": -0.03,
-    "changeSell": -0.03,
-    "trend": "baja",
+    "buyTomorrow": 11.94,
+    "sellTomorrow": 12.0,
+    "changeBuy": 0.03,
+    "changeSell": 0.04,
+    "trend": "alza",
     "confidence": "alta",
     "basedOnDays": 7
   },
@@ -4526,6 +4526,11 @@
       "date": "2026-12-28",
       "buy": 11.92,
       "sell": 11.97
+    },
+    {
+      "date": "2026-12-29",
+      "buy": 11.91,
+      "sell": 11.96
     }
   ]
 }
