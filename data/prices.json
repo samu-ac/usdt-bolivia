@@ -1,45 +1,45 @@
 {
-  "lastUpdated": "2026-12-29T19:24:12Z",
+  "lastUpdated": "2026-12-30T01:00:15Z",
   "displayDate": "martes 29 de diciembre, 2026",
   "binance": {
     "buy": 12.0,
-    "sell": 12.03,
+    "sell": 12.04,
     "available": true,
     "source": "binance_p2p"
   },
   "eldorado": {
-    "buy": 11.95,
-    "sell": 11.91,
+    "buy": 12.03,
+    "sell": 11.96,
     "available": true,
     "source": "api_dbb_eldorado"
   },
   "takenos": {
-    "buy": 12.27,
-    "sell": 11.89,
+    "buy": 12.28,
+    "sell": 11.88,
     "available": true,
     "source": "api_dbb_takenos"
   },
   "wallbit": {
-    "buy": 12.21,
-    "sell": 11.86,
+    "buy": 12.2,
+    "sell": 11.85,
     "available": true,
     "source": "api_dbb_wallbit"
   },
   "airtm": {
-    "buy": 12.21,
-    "sell": 11.61,
+    "buy": 12.2,
+    "sell": 11.6,
     "available": true,
     "source": "api_dbb_airtm"
   },
   "bybit": {
-    "buy": 12.0,
-    "sell": 11.98,
+    "buy": 12.02,
+    "sell": 12.02,
     "available": true,
     "source": "api_dbb_bybit"
   },
   "saldoar": {
-    "buy": 12.17,
-    "sell": 11.78,
+    "buy": 12.19,
+    "sell": 11.87,
     "available": true,
     "source": "api_dbb_saldoar"
   },
@@ -47,11 +47,11 @@
     "officialBuy": 11.69,
     "officialSell": 11.69,
     "referentialBuy": 12.0,
-    "referentialSell": 12.03,
+    "referentialSell": 12.04,
     "vrdBuy": 9.79,
     "vrdSell": 10.0,
     "source": "api_dbb_officialRate",
-    "fetchedAt": "2026-12-29T19:24:07Z"
+    "fetchedAt": "2026-12-30T01:00:08Z"
   },
   "banks": [
     {
@@ -80,14 +80,14 @@
       "sell": 12.01
     },
     {
-      "name": "Banco Unión",
+      "name": "Banco Económico",
       "buy": 10.69,
       "sell": 11.99
     },
     {
-      "name": "Banco Económico",
-      "buy": 10.68,
-      "sell": 11.98
+      "name": "Banco Unión",
+      "buy": 10.69,
+      "sell": 11.99
     },
     {
       "name": "Mercantil Santa Cruz",
@@ -107,39 +107,32 @@
   ],
   "news": [
     {
-      "source": "La Razón",
-      "title": "Inundaciones en Paraguay frenan carga de diésel y generan preocupación entre cisterneros bolivianos",
-      "desc": "El dirigente de los cisterneros, Sergio Kosky, alertó que la situación también podría comprometer la carga de gasolina\nThe post Inundaciones en Paraguay frenan carga de diésel y generan preocupación e…",
-      "link": "https://larazon.bo/economia-y-empresa/2026/12/29/inundaciones-en-paraguay-frenan-carga-de-diesel-y-generan-preocupacion-entre-cisterneros-bolivianos/",
-      "date": "2026-12-29T18:34:44Z"
+      "source": "El Deber",
+      "title": "Acusan de complicidad a la pareja del colombiano por el asesinato de su padre y su hermano",
+      "desc": "El comandante general de la Policía, Adrián Álvarez, informó que la aprehendida tenía conocimiento de la deuda de $us 21.000 que su pareja reclamaba a sus familiares, así como de las amenazas y los co…",
+      "link": "https://eldeber.com.bo/santa-cruz/acusan-complicidad-pareja-colombiano-asesinato-padre-hermano_1798589020",
+      "date": "2026-12-30T00:03:40Z"
+    },
+    {
+      "source": "El Deber",
+      "title": "Oriente Petrolero, condicionado por tres prohibiciones de la FIFA para inscribir jugadores",
+      "desc": "El conjunto refinero registra tres prohibiciones de inscripción de jugadores ante la FIFA, arrastra deudas salariales y todavía no define la continuidad de Gustavo Florentín, a pocas semanas del inici…",
+      "link": "https://eldeber.com.bo/deportes/oriente-petrolero-condicionado-tres-prohibiciones-fifa-inscribir-jugadores_1798583624",
+      "date": "2026-12-29T22:33:44Z"
     },
     {
       "source": "La Razón",
-      "title": "YPFB y ANH activan controles contra el agio y acopio ilegal de carburantes",
-      "desc": "Según las entidades, dichos controles permitieron verificar que las estaciones de servicio cuentan con combustible y que las plantas mantienen sus despachos habituales\nThe post YPFB y ANH activan cont…",
-      "link": "https://larazon.bo/economia-y-empresa/2026/12/29/ypfb-y-anh-activan-controles-contra-el-agio-y-acopio-ilegal-de-carburantes/",
-      "date": "2026-12-29T18:25:28Z"
+      "title": "Porongo tendrá una planta procesadora de achachairú de Bs 2,3 MM",
+      "desc": "El municipio cruceño de Porongo avanza en la instalación de una planta procesadora de cítricos y pulpa de achachairú. Un proyecto que demandará una inversión superior a Bs 2,3 millones y busca dar val…",
+      "link": "https://larazon.bo/economia-y-empresa/2026/12/29/porongo-tendra-una-planta-procesadora-de-achachairu-de-bs-23-mm/",
+      "date": "2026-12-29T22:16:45Z"
     },
     {
-      "source": "La Razón",
-      "title": "AJAM identifica bocaminas y respiraderos vinculados a minería ilegal en Oruro",
-      "desc": "La entidad informó que la intervención busca frenar la explotación ilegal de recursos minerales y proteger este espacio natural\nThe post AJAM identifica bocaminas y respiraderos vinculados a minería i…",
-      "link": "https://larazon.bo/economia-y-empresa/2026/12/29/ajam-identifica-bocaminas-y-respiraderos-vinculados-a-mineria-ilegal-en-oruro/",
-      "date": "2026-12-29T18:18:04Z"
-    },
-    {
-      "source": "La Razón",
-      "title": "Presentan a mujer cómplice de doble asesinato en Santa Cruz",
-      "desc": "La mujer tenía conocimiento de la deuda que su padre y hermano mantenían con su pareja\nThe post Presentan a mujer cómplice de doble asesinato en Santa Cruz appeared first on La Razón.",
-      "link": "https://larazon.bo/ciudades/2026/12/29/presentan-a-mujer-complice-de-doble-asesinato-en-santa-cruz/",
-      "date": "2026-12-29T18:12:31Z"
-    },
-    {
-      "source": "Google — BCB reservas",
-      "title": "Reservas Internacionales de Bolivia trepan a $us 5.000 millones y las divisas superan los $us 2.000 millones - eju.tv",
-      "desc": "Reservas Internacionales de Bolivia trepan a $us 5.000 millones y las divisas superan los $us 2.000 millones&nbsp;&nbsp;eju.tv",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWnBOLVZva1hhRWIzLVlpRlhjbHMwR0g1b3F6dWpiUzRQQXNkelkwOWpySzg4WVFhcTBUMzFYemRmWUtCYmlmRlk1QklMeGNOYmlvNzl6TlUtMXlST0liejJsQzl0NlA3dnVGRmJ3ZDZqaFNJZW90UXQwRFFyUWUtcHgxLVBIa2J2amlnZFV6WkEtSlM1UFV6eFk4RDN5UW4yc2xJUlZlblViRlVVLXN1Ni1HTEduQXJ4TTA3LXBuZnZ0eC16ME9seFl3?oc=5",
-      "date": "2026-12-29T17:27:18Z"
+      "source": "El Deber",
+      "title": "Tres meses de salarios y un premio de 60.000 dólares: las deudas que reclaman los jugadores de Blooming",
+      "desc": "Jugadores del conjunto celeste reclaman el pago de tres meses de salarios y un premio de 60.000 dólares, mientras la dirigencia continúa incorporando refuerzos para la temporada 2027.",
+      "link": "https://eldeber.com.bo/deportes/malestar-blooming-deudas-salariales-pleno-mercado-pases_1798581352",
+      "date": "2026-12-29T21:55:52Z"
     },
     {
       "source": "Google — Dólar Bolivia",
@@ -147,34 +140,6 @@
       "desc": "Tipo de cambio oficial del BCB sube a Bs 11,69 hoy&nbsp;&nbsp;La Patria Bolivia",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ194eUtuYWpGTnk0SWJNOEwyVGVKTHhkV2gtR1QtZmY2TXhiY2pGT3Zlb3c4bUNSX1dBMTlPcmFLRkc2NlNyb3A4SkVvbGZ5UUFQbEJpSmtaSG9GZVBybHdDRzk1elhYd1FQN1ZpMldWNm9FdkFNdlBiVVZaWDJVT243aWtfcnl5?oc=5",
       "date": "2026-12-29T16:54:10Z"
-    },
-    {
-      "source": "El Deber",
-      "title": "El comandante Ernesto Alfaro, el marino que volvió a bucear para rescatar a 26 mineros",
-      "desc": "Llevaba más de 25 años sin bucear. Una hora antes del rescate aún no sabía que sería el primero en entrar al agua. Se trata del Comandante en jefe de las FF.AA. Hoy conversó con el grupo de EL DEBER.",
-      "link": "https://eldeber.com.bo/pais/comandante-ernesto-alfaro-marino-volvio-bucear-rescatar-26-mineros_1798560592",
-      "date": "2026-12-29T16:09:52Z"
-    },
-    {
-      "source": "El Deber",
-      "title": "Gobierno descarta subir el precio de la gasolina y asegura que se mantiene en Bs 6,96",
-      "desc": "Ante los rumores de un posible \"gasolinazo\" y las largas filas en algunos surtidores, el vocero presidencial aseguró que el Gobierno no subirá el precio de la gasolina. Atribuyó la falta de combustibl…",
-      "link": "https://eldeber.com.bo/economia/gobierno-descarta-subir-precio-gasolina-asegura-mantiene-bs-6-96_1798559841",
-      "date": "2026-12-29T15:57:21Z"
-    },
-    {
-      "source": "El Deber",
-      "title": "Gobierno recibe $us 35 millones del BID para enfrentar la sequía",
-      "desc": "El Gobierno reportó que los recursos del organismo internacional ya fueron depositados y se trabaja en su ejecución. También confirmó asistencia extranjera en combustible, vituallas y equipamiento par…",
-      "link": "https://eldeber.com.bo/pais/gobierno-recibe-us-35-millones-bid-enfrentar-sequia-reporta-bs-117-8-millones-ejecutados-emergencias_1798559793",
-      "date": "2026-12-29T15:56:33Z"
-    },
-    {
-      "source": "El Deber",
-      "title": "Abisab rompió el silencio y contó cuánto le debe Blooming",
-      "desc": "El mediocampista uruguayo conversó con DIEZ y reveló que el club celeste mantiene varias deudas pendientes con él, entre ellas un monto correspondiente a 2025, tres meses de salario de la última tempo…",
-      "link": "https://eldeber.com.bo/deportes/abisab-rompio-silencio-conto-cuanto-le-debe-blooming_1798551804",
-      "date": "2026-12-29T13:43:24Z"
     },
     {
       "source": "Google — Dólar Bolivia",
@@ -212,13 +177,6 @@
       "date": "2026-12-27T13:47:54Z"
     },
     {
-      "source": "Google — BCB reservas",
-      "title": "Bolivia — Reservas internacionales suben a $us 4.126 millones - Prensa Mercosur",
-      "desc": "Bolivia — Reservas internacionales suben a $us 4.126 millones&nbsp;&nbsp;Prensa Mercosur",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMDV2U25oV3RBeUlpblB0RzEwUkNGeUw1alE1SW1yNW9EaE4yaWtaOUhJMXVoSHF3RU4tcGppTlF0U0ZXVDF2aHpxa1FEdzZsTVRHSTZkSW9qWGRLNjZ5Q1d2Z1JEY0Y1NG1oTnpTTi1vdzJzNG9DdHg5ckdhRVBWWnV0aV9TS3NqbmdaTEI5LWxxbW1Hc2pobWlDZ2FkUQ?oc=5",
-      "date": "2026-12-25T08:05:27Z"
-    },
-    {
       "source": "Google — FMI Bolivia",
       "title": "Reservas internacionales de Bolivia llegan a 4.126 millones de dólares con apoyo del FMI - Red Uno",
       "desc": "Reservas internacionales de Bolivia llegan a 4.126 millones de dólares con apoyo del FMI&nbsp;&nbsp;Red Uno",
@@ -226,16 +184,16 @@
       "date": "2026-12-23T10:22:49Z"
     },
     {
-      "source": "Google — BCB reservas",
-      "title": "Reservas internacionales suben a $us 4.126 millones - Correo del Sur",
-      "desc": "Reservas internacionales suben a $us 4.126 millones&nbsp;&nbsp;Correo del Sur",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbUdxNlEzYVFxZnNuVXhKQlUxRzdpTU1DXy1qeDlZVzlsZldLOUl1NmNZSzlvRGFIazhMZzRpMlBXMDFMdnJYT1RhTWF4R2tkQ0d3VGhqYUNhQ1h6YkZzWml1b0oxbm44ZUdFeEE2YU96TlhfZjBmSUlaUXMwakRQSHlEZUxiRnl6LUgxSlBOTGx2Sk1jSXhweE5pQkxrSG8?oc=5",
-      "date": "2026-12-23T05:29:00Z"
+      "source": "Google — FMI Bolivia",
+      "title": "El BCB recibe desembolso del FMI por $us 207, 2 millones; el dinero fortalecerá las reservas - Brújula Digital",
+      "desc": "El BCB recibe desembolso del FMI por $us 207, 2 millones; el dinero fortalecerá las reservas&nbsp;&nbsp;Brújula Digital",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONV9PSlBVT01nSTZWbDlXeS02RFJycDFkOU5iQ09ZNUNHX0REdlBuNFZkcHlYaEpDMmMxODRCQlJ3RWs4TXFuYmZGN0s2NGVjSThMU0hSOWFyb0lRY3lMeVcySUoyRTkzZWpmTng3NzBlQzdyM3FJYzNKaUhKaTJqamlEeVFRQ2hSdE93VzhWN0tnV1FyU3lzcE1IdGVXVmxrRGtQcWZGdHhUWW5SS2Y5UWJ2TXlSUXBBTGlhZW0zdHN4c0dTTGpCM1l6a3k5TXZSZy1iVXJGM2ZEci01WWw4?oc=5",
+      "date": "2026-12-22T14:41:00Z"
     },
     {
       "source": "Google — FMI Bolivia",
-      "title": "FMI concluye revisión de programa de crédito para Bolivia y desembolsa USD 214 millones - DW.com",
-      "desc": "FMI concluye revisión de programa de crédito para Bolivia y desembolsa USD 214 millones&nbsp;&nbsp;DW.com",
+      "title": "FMI concluye revisión de programa de crédito para Bolivia y desembolsa USD 214 millones - dw.com",
+      "desc": "FMI concluye revisión de programa de crédito para Bolivia y desembolsa USD 214 millones&nbsp;&nbsp;dw.com",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcVRzXzNuYWRBZEplajV1RHh2bUFmbUVqYVA5MWhHNXJBSWJ5a2laTkFHejl2R3M0anNOYWhHeTZEM04zTWNyeUpiOE9la2toWkI3anpjSnU5SGtTUWRGRGNOZm5QYzZyU2w5YzhiVEV2X2RGVDNJUUxWbHJDcmh3U2RfbWQwTk1RZm9DSy1TR1JhMXBRVTV3YUhKMElwSXdnRXMwdUpzcEpIWlnSAasBQVVfeXFMTzg5VkoxQkFmV3VOWDk5WFp3M3VSNVlXMU5uS0pmQ0dsNUFWU2lXaV9rb0tUYk9jOGJxSjNmTlpZTk5FUFd6clNvcUFBRF9Kb3paMVZfRDUxXzVJR2pJMTNQLXVPV19PRXI5ZEFUaFVjTTNGOGR6bjJQcWExVVVzVDJmbm9KUklZaGFaNmNnTkhXZXJLNDdidHNQdEZXb0xCTWpFMEliWVVYamdn?oc=5",
       "date": "2026-12-18T08:00:00Z"
     },
@@ -268,6 +226,13 @@
       "date": "2026-11-20T08:00:00Z"
     },
     {
+      "source": "Google — Economía Bolivia",
+      "title": "Latinoamérica alcanza su mayor crecimiento en inclusión financiera: ¿Bolivia? - Bolivia.com",
+      "desc": "Latinoamérica alcanza su mayor crecimiento en inclusión financiera: ¿Bolivia?&nbsp;&nbsp;Bolivia.com",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQOG9jR3Zpd2wxN0ZLMjEyc2kzdC1CR1cxWTJGTFVDelFQVTJPOTNtSzJtTlF0MmFwMUF2d244c093YjkwRmdFLXNGN3NIMF9wXzFmeFRFN3hEdVhaRzNTLWthczdQT2dWdGI3ajdpQUlDa2J5RXJJeDVZLXR2bmdFVmFNaTB6OEJZMzg4eWp3YzYtal8xQjdqWW9GR0NkcTFKZDJyNDRWLTFGaHlkeDNsTzhqdHd4eVFBeU9kNDgxaFcxbGVmYTRZRWxqSGJ2aVVFVWcxd3ZuVQ?oc=5",
+      "date": "2026-10-20T07:00:00Z"
+    },
+    {
       "source": "Google — FMI Bolivia",
       "title": "El FMI prevé que Bolivia será la única economía de la región que se contraerá en 2026 y 2027 - Infobae",
       "desc": "El FMI prevé que Bolivia será la única economía de la región que se contraerá en 2026 y 2027&nbsp;&nbsp;Infobae",
@@ -279,15 +244,50 @@
       "title": "Según el INE, Bolivia tuvo una inflación de 0,85% en septiembre y la acumulada llega a 3,88% - Oxígeno Digital",
       "desc": "Según el INE, Bolivia tuvo una inflación de 0,85% en septiembre y la acumulada llega a 3,88%&nbsp;&nbsp;Oxígeno Digital",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLVU4d09yN2xsTDU4LUVGYjM3MGF3WkUtWWFNNGR2dlVObmVveEc3MXFCd2g4enRUWWpTZGZLY1VlUDRZVnJReXMtX0FaV1JyQTgzZlNEYTRnX0U0Q3VCMjJYbGM0WWMzdllqTGx6SDJVZENhN0t6VnRjRnJYaEVnenAtUHV0YzUydE1sRWRYaENLRmVWSkszQ2VaTVRKak5DX3FFM04xZF9lSjA?oc=5",
-      "date": "2026-10-05T21:29:14Z"
+      "date": "2026-10-05T07:00:00Z"
+    },
+    {
+      "source": "Google — INE inflación",
+      "title": "INE reporta inflación de 0,85% en septiembre; acumulada alcanza 3,88% - Red Uno",
+      "desc": "INE reporta inflación de 0,85% en septiembre; acumulada alcanza 3,88%&nbsp;&nbsp;Red Uno",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNM2tmcFRWSV9JUThxUk8yc3dqUmVNZWNWTGhQcEZQdjhBQ0liOEhJMnlWUU9mbUx0WldsdTkzbEp5NmtYdXVqNkkxbXFvM2tqOUEycG4xY2pGeFVoSzJlYTdHM1NNY0ZpT3JFSnpBZHNsRGh0YnJRRU95SlRHcGNRYXJtWUVZa0hKZ0c3MzJveXB5QXhFUElHamNUd3dFZFBYVWpCSnUtaDFVTDZSN0N1RThLUXY?oc=5",
+      "date": "2026-10-05T07:00:00Z"
+    },
+    {
+      "source": "Google — USDT Bolivia",
+      "title": "Bolivia promete al FMI una regulación cripto tras una grave advertencia - iProUP",
+      "desc": "Bolivia promete al FMI una regulación cripto tras una grave advertencia&nbsp;&nbsp;iProUP",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPU2dpSTFnWmVXZjV1Q0NqRnNORzlxNjd0bVFIVGF2RHh4UEhLTDlWSG9IVmkzMlhTY2NITWttTW83TmdERzFzcmlueXp3cDljY09zbk9OMGhfZDlzMHc5SUNGQkVrWGxKem82VlBLcFd3OGdqTDNuN0xQYTZDUkJYY05LODFRc3pGZUFNbmFZZnp3a3U3UEx4c1VidGFBRVhzbkE0YlJtVWQ4QdIBrwFBVV95cUxOZGg2Zk5Ga0xqNjR3VzVEMm9NbnhjbWJZQjlNXzJDUkJGQmI4cE4xRVdnSXFMLUs3WWx3TTdHR2dvLThRWHp0NHl5WDhfRXl4Z2owWHU1aXEtdGZ2WWpmUnpYUlkwVV92ZkJzU1hmYTdWVVp0VzRfRGVKeVFrTmVZTm9SRFJ4TDlXa1RTd0MzR01HNG41Y19vb25tLUFiUTdvLV9ieEx1TnNKWHljd2R3?oc=5",
+      "date": "2026-09-21T07:00:00Z"
+    },
+    {
+      "source": "Google — INE inflación",
+      "title": "EL ÍNDICE DE PRECIOS AL CONSUMIDOR (IPC) PRESENTÓ UNA VARIACIÓN POSITIVA DE 1,10% EN AGOSTO DE 2026 - Ine.gob.bo",
+      "desc": "EL ÍNDICE DE PRECIOS AL CONSUMIDOR (IPC) PRESENTÓ UNA VARIACIÓN POSITIVA DE 1,10% EN AGOSTO DE 2026&nbsp;&nbsp;Ine.gob.bo",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdnBkQk5zczY5ekNqYkFYSlpQYW5ZR2VBbFhDMktHcGZfQndSUWMtTHFFSjB6bW1mMExpT2V0LVUyLTI5MWhrTV9HRFpsc01NR1p5eEo4RTNhQXdSVDVYcXh6dFBUZmZkam81Umpsall0RzRuT1lsM1FzSHRyazlBeFRXMWlvZHI5QmhwbmdFcElwcm5SLVNETWVsTU1qeHJEV0NpZDdUTHJoVGtrSktKMFBraEVvdC13c3RnZWtsQmFNMGstdms1MA?oc=5",
+      "date": "2026-09-03T07:00:00Z"
+    },
+    {
+      "source": "Google — Economía Bolivia",
+      "title": "🔵⚪ El ministro de Economía y Finanzas, Elmer Cuba, presentó las primeras medidas que impulsará desde el MEF, anunciando acciones que podrían impactar a trabajadores, empresas y las finanzas públicas, además de definir las prioridades económicas d - Instagram",
+      "desc": "🔵⚪ El ministro de Economía y Finanzas, Elmer Cuba, presentó las primeras medidas que impulsará desde el MEF, anunciando acciones que podrían impactar a trabajadores, empresas y las finanzas públicas, …",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KekNFaGROV3c4ak5ia2lNMW1jLUVwd0lwSEFNS2tTdVExck9IMnR2NWR1Q2dQWVotVG85czdhOU5MX2Vhd0lXS29Eekp6QmRScEE?oc=5",
+      "date": "2026-08-07T07:00:00Z"
+    },
+    {
+      "source": "Google — USDT Bolivia",
+      "title": "Bolivia considera añadir el USDT de Tether a su sistema nacional de pagos - CoinDesk",
+      "desc": "Bolivia considera añadir el USDT de Tether a su sistema nacional de pagos&nbsp;&nbsp;CoinDesk",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORHJicnJLbzU4b0dIOUxlZGRtUG1tVEhhT2dJNlc0SVR0cDZabFVTU1VlUF9UbGlpWER5VU4zMXBDdEFmbmZxX1FfSjlfYnRUaDd2U0p2RDNiTjhkZXhzOWRlbm1CdlBlbmFkWmpGWDdDUkVCMW5BLWZzcVpmYmZZOFE1MlUtaUFmT1ltNmFMRUxUcV9SY1QtZGV0ZHEwbmx1THRvSlp4QTk5aEFXSnNDVUxQVVpUdw?oc=5",
+      "date": "2026-07-13T07:00:00Z"
     }
   ],
   "prediction": {
     "buyTomorrow": 11.99,
     "sellTomorrow": 12.04,
     "changeBuy": -0.01,
-    "changeSell": 0.01,
-    "trend": "baja",
+    "changeSell": 0.0,
+    "trend": "estable",
     "confidence": "alta",
     "basedOnDays": 7
   },
@@ -4530,7 +4530,7 @@
     {
       "date": "2026-12-29",
       "buy": 12.0,
-      "sell": 12.03
+      "sell": 12.04
     }
   ]
 }
