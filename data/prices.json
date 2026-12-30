@@ -1,103 +1,103 @@
 {
-  "lastUpdated": "2026-12-30T05:12:52Z",
+  "lastUpdated": "2026-12-30T18:52:17Z",
   "displayDate": "miercoles 30 de diciembre, 2026",
   "binance": {
-    "buy": 11.99,
-    "sell": 12.05,
+    "buy": 11.98,
+    "sell": 12.03,
     "available": true,
     "source": "binance_p2p"
   },
   "eldorado": {
-    "buy": 12.11,
-    "sell": 11.97,
+    "buy": 12.08,
+    "sell": 11.9,
     "available": true,
     "source": "api_dbb_eldorado"
   },
   "takenos": {
-    "buy": 12.29,
-    "sell": 11.88,
+    "buy": 12.26,
+    "sell": 11.87,
     "available": true,
     "source": "api_dbb_takenos"
   },
   "wallbit": {
-    "buy": 12.2,
-    "sell": 11.85,
+    "buy": 12.19,
+    "sell": 11.84,
     "available": true,
     "source": "api_dbb_wallbit"
   },
   "airtm": {
-    "buy": 12.22,
-    "sell": 11.62,
+    "buy": 12.2,
+    "sell": 11.6,
     "available": true,
     "source": "api_dbb_airtm"
   },
   "bybit": {
-    "buy": 12.04,
-    "sell": 12.01,
+    "buy": 12.02,
+    "sell": 11.98,
     "available": true,
     "source": "api_dbb_bybit"
   },
   "saldoar": {
     "buy": 12.19,
-    "sell": 11.89,
+    "sell": 11.95,
     "available": true,
     "source": "api_dbb_saldoar"
   },
   "bcb": {
     "officialBuy": 11.8,
     "officialSell": 11.8,
-    "referentialBuy": 11.99,
-    "referentialSell": 12.05,
+    "referentialBuy": 11.98,
+    "referentialSell": 12.03,
     "vrdBuy": 9.79,
     "vrdSell": 10.0,
     "source": "api_dbb_officialRate",
-    "fetchedAt": "2026-12-30T05:12:45Z"
+    "fetchedAt": "2026-12-30T18:52:11Z"
   },
   "banks": [
     {
       "name": "Banco Fortaleza",
-      "buy": 11.39,
-      "sell": 11.99
+      "buy": 11.5,
+      "sell": 12.1
     },
     {
       "name": "BCP",
-      "buy": 11.19,
-      "sell": 11.99
+      "buy": 11.3,
+      "sell": 12.1
     },
     {
       "name": "Banco Bisa",
-      "buy": 10.99,
-      "sell": 11.97
+      "buy": 11.1,
+      "sell": 12.08
     },
     {
       "name": "BNB",
-      "buy": 10.89,
-      "sell": 11.99
+      "buy": 11.0,
+      "sell": 12.1
+    },
+    {
+      "name": "Banco Económico",
+      "buy": 10.8,
+      "sell": 12.1
+    },
+    {
+      "name": "Banco Unión",
+      "buy": 10.8,
+      "sell": 12.1
     },
     {
       "name": "Banco Ganadero",
       "buy": 10.8,
-      "sell": 12.01
-    },
-    {
-      "name": "Banco Económico",
-      "buy": 10.69,
-      "sell": 11.99
-    },
-    {
-      "name": "Banco Unión",
-      "buy": 10.69,
-      "sell": 11.99
+      "sell": 12.12
     },
     {
       "name": "Mercantil Santa Cruz",
-      "buy": 10.68,
-      "sell": 11.99
+      "buy": 10.79,
+      "sell": 12.1
     },
     {
       "name": "BancoSol",
-      "buy": 10.52,
-      "sell": 11.94
+      "buy": 10.62,
+      "sell": 12.15
     },
     {
       "name": "Banco FIE",
@@ -108,52 +108,122 @@
   "news": [
     {
       "source": "La Razón",
-      "title": "Para entender a Bolivia en 2027 habrá que mirar afuera",
-      "desc": "Durante dos décadas, analizar la economía boliviana consistía principalmente en mirar hacia adentro: el gasto público, la inversión estatal, el crédito o los conflictos políticos. El tipo de cambio, e…",
-      "link": "https://larazon.bo/voces/2026/12/30/para-entender-a-bolivia-en-2027-habra-que-mirar-afuera/",
-      "date": "2026-12-30T04:26:38Z"
+      "title": "El chileno Rodrigo Venegas es el DT de Wilster para el retorno",
+      "desc": "El entrenador fue nominado con su nuevo cuerpo técnico para encarar la siguiente temporada, con el objetivo de ganar la Copa Simón Bolívar\nThe post El chileno Rodrigo Venegas es el DT de Wilster para …",
+      "link": "https://larazon.bo/marcas/2026/12/30/el-chileno-rodrigo-venegas-es-el-dt-de-wilster-para-el-retorno/",
+      "date": "2026-12-30T18:39:49Z"
     },
     {
       "source": "La Razón",
-      "title": "Gobierno vincula erradicación de coca con proyectos productivos en Chapare y Yungas",
-      "desc": "Autoridades de distintas áreas coordinaron acciones para acompañar la reducción de cultivos con alternativas económicas. \nThe post Gobierno vincula erradicación de coca con proyectos productivos en Ch…",
-      "link": "https://larazon.bo/nacional/2026/12/30/gobierno-vincula-erradicacion-de-coca-con-proyectos-productivos-en-chapare-y-yungas/",
-      "date": "2026-12-30T04:20:19Z"
+      "title": "Defensoría verifica deficiente atención migratoria en Puerto Quijarro",
+      "desc": "Se verificó largas filas y precarias condiciones para los trámites migratorios\nThe post Defensoría verifica deficiente atención migratoria en Puerto Quijarro appeared first on La Razón.",
+      "link": "https://larazon.bo/ciudades/2026/12/30/defensoria-verifica-deficiente-atencion-migratoria-en-puerto-quijarro/",
+      "date": "2026-12-30T18:37:18Z"
     },
     {
       "source": "La Razón",
-      "title": "2026",
-      "desc": "El calendario tiene la cualidad inexorable de su continuidad, sin posibilidad de modificarse y con la magia de los segundos que continúan la marcha. Sin embargo, existen fechas que adquieren cualidade…",
-      "link": "https://larazon.bo/opinion/columnistas/2026/12/30/2026/",
-      "date": "2026-12-30T04:17:49Z"
+      "title": "Alza del diésel golpea costos agrícolas y deja caña sin cosechar, advierte la CAO",
+      "desc": "El expresidente de la Cámara Agropecuaria del Oriente (CAO), José Luis Farah, señaló que el incremento y la variación diaria del precio del combustible generan incertidumbre en el sector productivo\nTh…",
+      "link": "https://larazon.bo/economia-y-empresa/2026/12/30/alza-del-diesel-golpea-costos-agricolas-y-deja-cana-sin-cosechar-advierte-la-cao/",
+      "date": "2026-12-30T18:22:43Z"
     },
     {
       "source": "La Razón",
-      "title": "Por fin",
-      "desc": "Hay una palabra que en Bolivia decimos con los hombros encogidos: igual. ¿Cómo va el negocio? Igual. ¿Y el país? Igual. Suena a cansancio, a costumbre, a quien dejó de esperar. En 2026, la gente le ca…",
-      "link": "https://larazon.bo/opinion/columnistas/2026/12/30/por-fin/",
-      "date": "2026-12-30T04:15:25Z"
+      "title": "Cainco pide al Estado un ajuste del gasto público como el que asumieron las familias en 2026",
+      "desc": "Antelo también instó a la Asamblea a priorizar leyes económicas y a los actores políticos a alcanzar acuerdos para 2027\nThe post Cainco pide al Estado un ajuste del gasto público como el que asumieron…",
+      "link": "https://larazon.bo/economia-y-empresa/2026/12/30/cainco-pide-al-estado-un-ajuste-del-gasto-publico-como-el-que-asumieron-las-familias-en-2026/",
+      "date": "2026-12-30T18:08:28Z"
     },
     {
       "source": "La Razón",
-      "title": "Oscar Villegas: ‘No me preocupa ninguna sanción’",
-      "desc": "El DT de Bolivia se suma a los entrenamientos de la Sub-20 y no teme alguna suspensión. Dijo que negocian la llegada de Paniagua \nThe post Oscar Villegas: ‘No me preocupa ninguna sanción’ appeared fir…",
-      "link": "https://larazon.bo/marcas/2026/12/30/oscar-villegas-no-me-preocupa-ninguna-sancion/",
-      "date": "2026-12-30T04:11:25Z"
+      "title": "Empresarios preparan acciones para exigir resarcimiento por el daño al sector maderero en Chile",
+      "desc": "Representantes de Cadexco, CAMEX y la CNI consideran que la retención de cargamentos bolivianos de madera ocasionó pérdidas económicas y afectó la imagen del sector\nThe post Empresarios preparan accio…",
+      "link": "https://larazon.bo/economia-y-empresa/2026/12/30/empresarios-preparan-acciones-para-exigir-resarcimiento-por-el-dano-al-sector-maderero-en-chile/",
+      "date": "2026-12-30T18:02:18Z"
     },
     {
       "source": "El Deber",
-      "title": "\"Tuvimos jueces, fiscales e instituciones tomadas por el narcoterrorismo\", admite el presidente boliviano",
-      "desc": "El presidente está en una cena trabajo en Florida, Estados Unidos, para participando del encuentro de líderes del denominado Escudo de las Américas",
-      "link": "https://eldeber.com.bo/pais/tuvimos-jueces-fiscales-instituciones-tomadas-narcoterrorismo-admite-presidente-boliviano_1798594213",
-      "date": "2026-12-30T01:30:13Z"
+      "title": "Wydad demanda a Paniagua y complica su salida del fútbol marroquí",
+      "desc": "El club marroquí llevó el caso del futbolista boliviano ante el Tribunal de Disciplina de la Liga de Marruecos, argumentando que retuvo sus salarios por su presunta falta de compromiso en las práctica…",
+      "link": "https://eldeber.com.bo/deportes/wydad-demanda-paniagua-complica-salida-futbol-marroqui_1798653095",
+      "date": "2026-12-30T17:51:35Z"
     },
     {
       "source": "El Deber",
-      "title": "Acusan de complicidad a la pareja del colombiano por el asesinato de su padre y su hermano",
-      "desc": "El comandante general de la Policía, Adrián Álvarez, informó que la aprehendida tenía conocimiento de la deuda de $us 21.000 que su pareja reclamaba a sus familiares, así como de las amenazas y los co…",
-      "link": "https://eldeber.com.bo/santa-cruz/acusan-complicidad-pareja-colombiano-asesinato-padre-hermano_1798589020",
-      "date": "2026-12-30T00:03:40Z"
+      "title": "Por qué la moneda de Bolivia fue la que más se depreció en el mundo en 2026 (y qué revela sobre la economía del país)",
+      "desc": "La moneda boliviana perdió el 41,53% de su valor frente al dólar en los primeros once meses de 2026, según datos de Bloomberg, que la situó en noviembre como la que más se depreció del mundo este año.",
+      "link": "https://eldeber.com.bo/bbc/moneda-bolivia-fue-deprecio-mundo-2026-revela-economia-pais_1798651854",
+      "date": "2026-12-30T17:30:54Z"
+    },
+    {
+      "source": "El Deber",
+      "title": "El jefe de IA de Meta se disculpa tras llamar \"retrasados\" a los humanos",
+      "desc": "\"Todos reconoceremos que obviamente la IA va a ser mejor para ganar dinero que nosotros\", afirmó entonces, antes de añadir: \"Somos muy retrasados. Los humanos son muy estúpidos. En definitiva, la IA v…",
+      "link": "https://eldeber.com.bo/mundo/jefe-ia-meta-disculpa-llamar-retrasados-humanos_1798651706",
+      "date": "2026-12-30T17:28:26Z"
+    },
+    {
+      "source": "El Deber",
+      "title": "Privados cambian de estrategia para seguir vigentes en el mercado inmobiliario",
+      "desc": "A pesar de la caída de la inversión pública, las empresas apuestan por un mercado alejado del Estado",
+      "link": "https://eldeber.com.bo/dinero/privados-cambian-estrategia-seguir-vigentes-mercado-inmobiliario_1798649477",
+      "date": "2026-12-30T16:51:17Z"
+    },
+    {
+      "source": "Google — BCB reservas",
+      "title": "El BCB reporta $us 2.529 millones en reservas y proyecta una inflación del 9% para 2026 - Oxígeno Digital",
+      "desc": "El BCB reporta $us 2.529 millones en reservas y proyecta una inflación del 9% para 2026&nbsp;&nbsp;Oxígeno Digital",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTzhJUTRwUVJibjlhcnZCWlZfTE5scTdaMzFFdXB0WVJwYkEzZ2htdHFMelFoc1FXc3NqY2FEWWdZaVBleTY3S09ncHlHa3N2MExSN1cya1RQOERNUUU2b1lzTnNaXzNXZmRDdmQzeHRMNWY2QzZvNExPa2ZHeHBBWGtiOHRxSHBRMjVzNFBNT2NnVUYtQ19QZXIyTU5JMU9pQzhtRlJHblQ?oc=5",
+      "date": "2026-12-30T16:38:02Z"
+    },
+    {
+      "source": "El Deber",
+      "title": "Fiscalía cita como testigo a Laura Rojas en investigación contra ex fiscal general Róger Mariaca",
+      "desc": "La exdiputada fue citada a declarar como testigo en una investigación por presunto tráfico de sustancias controladas y organización criminal. Rojas afirma que lleva un año privada de libertad y acusa …",
+      "link": "https://eldeber.com.bo/pais/fiscalia-cita-testigo-laura-rojas-investigacion-ex-fiscal-general-roger-mariaca_1798648488",
+      "date": "2026-12-30T16:34:48Z"
+    },
+    {
+      "source": "Google — BCB reservas",
+      "title": "BCB reporta $us 2.529 millones en reservas y proyecta una inflación del 9% para 2026 - Red Uno",
+      "desc": "BCB reporta $us 2.529 millones en reservas y proyecta una inflación del 9% para 2026&nbsp;&nbsp;Red Uno",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOR3RhUHA5THBNN0ZJaGU5X24zMUdvNXN1b3ZIZDg2a1ZqenRjNmI4a1JxZ1JzZ3pFRS1xeUh0OGpobzRkUk5TTnhCZmMzUHVNdmhZYjFvTk5pZ1NNT0RPbzNUOXloWUZRMlU0cVczMlNhTDZjN0c5Vnd6Q0d0QWZqOVhKRWFpRF83Qm8zSmgwQmNyZ2F3NDk3N1Z5ejdmNDJjNWJNV0FLNU1ieFM1eFNOcTUweTFDQ1R5RWk3d2p6UVZlSTBWajZyeW5ucVM?oc=5",
+      "date": "2026-12-30T16:03:14Z"
+    },
+    {
+      "source": "Google — BCB reservas",
+      "title": "BCB proyecta cerrar 2026 con una inflación cerca del 9% y reservas de $us 2.529 millones - Brújula Digital",
+      "desc": "BCB proyecta cerrar 2026 con una inflación cerca del 9% y reservas de $us 2.529 millones&nbsp;&nbsp;Brújula Digital",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNlhLNkRtZ1ZBdWFobEFCX3IyUGJaRW9WczIzZGwzZ0RpQVFhSDlVZ3FpMmZtNVdaNHdSSGtZaG1BeE51TlpPR0pMVVdyYnp0SXd4QWw2a2pldVJBdVBPaVJ0TjJiSUVvVUJ3c3FJZTJ5UFF6M1VqT004TUE1TWp4YVBjS3JFRXB2REo1QWxpMUJBcVkzalFUQnVBRFdpbVhkYko3Vk5sb0FPMzduR1NseWVGcXNNcWNDcFBqdmU3aExEa3UzMkR1dWtyLWFHVWMzQS1ndg?oc=5",
+      "date": "2026-12-30T15:58:00Z"
+    },
+    {
+      "source": "Google — BCB reservas",
+      "title": "BCB destaca reservas en divisas por $us 2.529 millones e inflación inferior al 10% al cierre de 2026 - eju.tv",
+      "desc": "BCB destaca reservas en divisas por $us 2.529 millones e inflación inferior al 10% al cierre de 2026&nbsp;&nbsp;eju.tv",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdHJvSlBKdzd0OVp3WlZvbzZBMFdxb29RMGNRZU40eERMb2EtNWd6bHpVZUQ3QXduTHlCQ1RZQ1dfdXk5VFZqcjhGRldrNEE2UzVUOGhIN2U0ZHBxSUlwdE5NZi0tdXNNNE40VmhVYmNHWlRBVmR5U1ZWMkQ1ek4xTU10MjZyc05sSURsa2RzaV8yTnBOdDVlSG4taG9rb1FaN05KMWowN3JHVWVCVi1oSUNvUk41QVF6MnVnUTVyOA?oc=5",
+      "date": "2026-12-30T15:54:00Z"
+    },
+    {
+      "source": "Google — BCB reservas",
+      "title": "Diciembre se cerrará con $us 2.529 millones de reservas, anuncia el BCB - unitel.bo",
+      "desc": "Diciembre se cerrará con $us 2.529 millones de reservas, anuncia el BCB&nbsp;&nbsp;unitel.bo",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRVNSYUZqVXZ1WW04UTZ5X2dQVTZFS2pHOThCaW42cEMycXh3TGtHeHEtRFd6anhpRWdRWG9PakxHSm9DMDJYQXE5XzY2SDhjYTE4c0Y5RXRoTW5McVZwRUhxbFo2TU5Qb0JxMFdzMmRTZENsT1gtVlVRSjYzRm8zRER6c3VhMXBNX00zUG5uUEhvblotRlR5RDRSOEpKNlJsbDhnNUZXTUl4bnpSdUlrRVhBUzVsUQ?oc=5",
+      "date": "2026-12-30T15:10:04Z"
+    },
+    {
+      "source": "Google — Dólar Bolivia",
+      "title": "Dólar en Bolivia: el tipo de cambio oficial aumenta y el paralelo registra una nueva cotización - Red Uno",
+      "desc": "Dólar en Bolivia: el tipo de cambio oficial aumenta y el paralelo registra una nueva cotización&nbsp;&nbsp;Red Uno",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNWjU1U3FxVDdCdlgzODNVMm8xWFB5Mnl3Q0JIRlFhYjVaSVFPRDVCX0JyNS1zS01tei16WWhWa3h5YmxYek9nZjVJRGZpbHRLRHhQOTI2YS1FclBSWXRUa185ZW1FSDJNSlRRbzFYQXF2Q0pkSW5MTkNLM0lqZm9xQkI0SGxlak4xVXo3eU1mXzMwLThITjVaRkhjMHVoTnEtQzNYbzFGNGdjMXRKZlBRaW1ONTRUVWZ4WTB4aTJsRThmTVVDUWZXejlpOWhCSlZMb2R0TU9rbkpJS1lN?oc=5",
+      "date": "2026-12-30T11:13:07Z"
+    },
+    {
+      "source": "Google — Dólar Bolivia",
+      "title": "Banco Central de Bolivia vende $us 35 millones a bancos a un tipo de cambio inferior al de la cotización diaria - ANF Agencia de Noticias Fides Bolivia",
+      "desc": "Banco Central de Bolivia vende $us 35 millones a bancos a un tipo de cambio inferior al de la cotización diaria&nbsp;&nbsp;ANF Agencia de Noticias Fides Bolivia",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQ2JTRVUzMjh5MDQ5UEpCakdyX2QzYTZseTREQUZCRW1kdEM0LUFENUtjRGZJTmo2YjVWOGt4eGFha19Hekc5dWc3RHdHZWQ3TmZoMUtMbGI2VmFTQUN2MkZZTFJleEtyWkNFWmtwM2ttZVJVaG9GR2JkeENkdGxGbXFnWHl6Y2d2Z1Y2TkNqTUJnMDdGSGhHNzBOR0hfejh4d2NNb21GUjB5c2lHNC1XaTJ0NGctVTJwYUxrUktad0FUUUV5eUxCRDhvRVZDdURnY3hHTS1VOXZ6X1ZiT2RrcjFQRQ?oc=5",
+      "date": "2026-12-30T09:54:59Z"
     },
     {
       "source": "Google — Dólar Bolivia",
@@ -161,27 +231,6 @@
       "desc": "Precio del dólar hoy en Bolivia: cotización de cierre del 29 de diciembre&nbsp;&nbsp;Infobae",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVkl2NVFFTzJsSWFSSVAwSWRFazN3eDQzRFlEQUNGQy12aEd1YkJUTmplaUN4YzRyS19FbjlSbVJqNkxSVW9ORHNlMEhmWVl5c2lxR0ZuU005Und5OThEYlJkeGI3dnRnR1hRN3Vhbkw0Wk5JVEE1LUxnSXlYTjFDbFd4V0x3QkttLUF3UGx5b3dZTkI2dThGcGxncnVwUUdQSXRIdEZ5cjVOd3JSby03bmhIZ1Ruemxk0gHTAUFVX3lxTE9TZng0d0FMZkJTWnFERVhuXzNsd1U1a2JNTHkzeVAzaVcweUROcXdqSEZvNUY5WWVvZk94dzBmYTFIZlFQeW5YMWpkUU1hVll3T2FMV3VMVk0wVXp4M3RjMFd1ZmEwODhLTUJ4UElwbWoyMzhOZ21EckRXSjJfUFZhZzItNlVWWXNOQ1FqLVJkMmdOWFRjWE5mSGRNc1EyNllzb1FtdVRwLW9CVWFoSVJpR25MeUQ2dXplQ1hTeHdUcTluaTg3VWtwOUdqSHpiSEVwXzA?oc=5",
       "date": "2026-12-29T19:16:00Z"
-    },
-    {
-      "source": "Google — BCB reservas",
-      "title": "Reservas Internacionales de Bolivia trepan a $us 5.000 millones y las divisas superan los $us 2.000 millones - eju.tv",
-      "desc": "Reservas Internacionales de Bolivia trepan a $us 5.000 millones y las divisas superan los $us 2.000 millones&nbsp;&nbsp;eju.tv",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWnBOLVZva1hhRWIzLVlpRlhjbHMwR0g1b3F6dWpiUzRQQXNkelkwOWpySzg4WVFhcTBUMzFYemRmWUtCYmlmRlk1QklMeGNOYmlvNzl6TlUtMXlST0liejJsQzl0NlA3dnVGRmJ3ZDZqaFNJZW90UXQwRFFyUWUtcHgxLVBIa2J2amlnZFV6WkEtSlM1UFV6eFk4RDN5UW4yc2xJUlZlblViRlVVLXN1Ni1HTEduQXJ4TTA3LXBuZnZ0eC16ME9seFl3?oc=5",
-      "date": "2026-12-29T17:27:18Z"
-    },
-    {
-      "source": "Google — Dólar Bolivia",
-      "title": "Tipo de cambio oficial del BCB sube a Bs 11,69 hoy - La Patria Bolivia",
-      "desc": "Tipo de cambio oficial del BCB sube a Bs 11,69 hoy&nbsp;&nbsp;La Patria Bolivia",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ194eUtuYWpGTnk0SWJNOEwyVGVKTHhkV2gtR1QtZmY2TXhiY2pGT3Zlb3c4bUNSX1dBMTlPcmFLRkc2NlNyb3A4SkVvbGZ5UUFQbEJpSmtaSG9GZVBybHdDRzk1elhYd1FQN1ZpMldWNm9FdkFNdlBiVVZaWDJVT243aWtfcnl5?oc=5",
-      "date": "2026-12-29T16:54:10Z"
-    },
-    {
-      "source": "Google — Dólar Bolivia",
-      "title": "El dólar oficial volvió a subir: así se cotiza este martes en Bolivia - Red Uno",
-      "desc": "El dólar oficial volvió a subir: así se cotiza este martes en Bolivia&nbsp;&nbsp;Red Uno",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeWVrV2xDT3JqdS00N1AzZVE2ZVRqNDRjS0IwNHlLd1gtejd1VFJYdEhONVhxOFBfbEQwN2J4MVRFaDZMZ1RKVW9zSmxqM1pzZnVGUXVsSi1xbUlzSnV4dEE2RjFBLTNwSmVqd1lkZXlMTFJ3Z2RhZDFCOTdDODVhajkzeUFSQW9YS1dsTHVlQ3dLVnR6bXBPRU02NnpldHBpS05oNE9lRGhNRFg3cV9mbHJCNGJFUkVRZ0E?oc=5",
-      "date": "2026-12-29T10:58:06Z"
     },
     {
       "source": "Google — FMI Bolivia",
@@ -205,25 +254,11 @@
       "date": "2026-12-27T13:47:54Z"
     },
     {
-      "source": "Google — BCB reservas",
-      "title": "Bolivia — Reservas internacionales suben a $us 4.126 millones - Prensa Mercosur",
-      "desc": "Bolivia — Reservas internacionales suben a $us 4.126 millones&nbsp;&nbsp;Prensa Mercosur",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMDV2U25oV3RBeUlpblB0RzEwUkNGeUw1alE1SW1yNW9EaE4yaWtaOUhJMXVoSHF3RU4tcGppTlF0U0ZXVDF2aHpxa1FEdzZsTVRHSTZkSW9qWGRLNjZ5Q1d2Z1JEY0Y1NG1oTnpTTi1vdzJzNG9DdHg5ckdhRVBWWnV0aV9TS3NqbmdaTEI5LWxxbW1Hc2pobWlDZ2FkUQ?oc=5",
-      "date": "2026-12-25T08:05:27Z"
-    },
-    {
       "source": "Google — FMI Bolivia",
       "title": "Reservas internacionales de Bolivia llegan a 4.126 millones de dólares con apoyo del FMI - Red Uno",
       "desc": "Reservas internacionales de Bolivia llegan a 4.126 millones de dólares con apoyo del FMI&nbsp;&nbsp;Red Uno",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaVdBOUdZSXRFU1dVWXpBWk9sSzhrakRYUlNDVjI3bTRLMTh0TkI1ckN2M3laSDhvODkwRWtEajdXUjZnNk9EOXhnOW44bWs4M3JFYkJWX3NuYUpCQzZEQ2V1Y01TTDFtWVhzMFJhdHZzT3d4NE5CcnhQc01KcXk1RklZTmVQWG1DV2l3Z2l1NFZUVHZiVU5WcXh2UF9zTHRzZjR2bExxOW1Gcmc5dG12ZU1zV2FpVGdad0kzWHVCZkN6OHBBcWw1S2NOaTY3dG1CX0xWZw?oc=5",
       "date": "2026-12-23T10:22:49Z"
-    },
-    {
-      "source": "Google — BCB reservas",
-      "title": "Reservas internacionales suben a $us 4.126 millones - Correo del Sur",
-      "desc": "Reservas internacionales suben a $us 4.126 millones&nbsp;&nbsp;Correo del Sur",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbUdxNlEzYVFxZnNuVXhKQlUxRzdpTU1DXy1qeDlZVzlsZldLOUl1NmNZSzlvRGFIazhMZzRpMlBXMDFMdnJYT1RhTWF4R2tkQ0d3VGhqYUNhQ1h6YkZzWml1b0oxbm44ZUdFeEE2YU96TlhfZjBmSUlaUXMwakRQSHlEZUxiRnl6LUgxSlBOTGx2Sk1jSXhweE5pQkxrSG8?oc=5",
-      "date": "2026-12-23T05:29:00Z"
     },
     {
       "source": "Google — FMI Bolivia",
@@ -234,8 +269,8 @@
     },
     {
       "source": "Google — FMI Bolivia",
-      "title": "FMI concluye revisión de programa de crédito para Bolivia y desembolsa USD 214 millones - dw.com",
-      "desc": "FMI concluye revisión de programa de crédito para Bolivia y desembolsa USD 214 millones&nbsp;&nbsp;dw.com",
+      "title": "FMI concluye revisión de programa de crédito para Bolivia y desembolsa USD 214 millones - DW.com",
+      "desc": "FMI concluye revisión de programa de crédito para Bolivia y desembolsa USD 214 millones&nbsp;&nbsp;DW.com",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcVRzXzNuYWRBZEplajV1RHh2bUFmbUVqYVA5MWhHNXJBSWJ5a2laTkFHejl2R3M0anNOYWhHeTZEM04zTWNyeUpiOE9la2toWkI3anpjSnU5SGtTUWRGRGNOZm5QYzZyU2w5YzhiVEV2X2RGVDNJUUxWbHJDcmh3U2RfbWQwTk1RZm9DSy1TR1JhMXBRVTV3YUhKMElwSXdnRXMwdUpzcEpIWlnSAasBQVVfeXFMTzg5VkoxQkFmV3VOWDk5WFp3M3VSNVlXMU5uS0pmQ0dsNUFWU2lXaV9rb0tUYk9jOGJxSjNmTlpZTk5FUFd6clNvcUFBRF9Kb3paMVZfRDUxXzVJR2pJMTNQLXVPV19PRXI5ZEFUaFVjTTNGOGR6bjJQcWExVVVzVDJmbm9KUklZaGFaNmNnTkhXZXJLNDdidHNQdEZXb0xCTWpFMEliWVVYamdn?oc=5",
       "date": "2026-12-18T08:00:00Z"
     },
@@ -245,48 +280,13 @@
       "desc": "El Dorado y Tala lanzan préstamos en USDT sin colateral en Bolivia&nbsp;&nbsp;CriptoNoticias",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYWhBVEpSLUhqcUdRYzc2VHNDZWhFUFRhYlNPMkd2WmdvM2xwSW4wTnhqUUJzN3lNZUdJM3pvYXBtc3BFTC1LSmxkMTAzUUQtblV0bWw5bzlTUTZuVVVZVVcxcXVTektlVV9aZG1GdTlRTi0yUWx4alRzd2RIb0VlamlZbkc1QmZyOW1ZM0xtQWl2ejg?oc=5",
       "date": "2026-12-17T08:00:00Z"
-    },
-    {
-      "source": "Google — INE inflación",
-      "title": "El INE informa que cómo está la inflación hasta noviembre: revisa las cifras - Bolivia.com",
-      "desc": "El INE informa que cómo está la inflación hasta noviembre: revisa las cifras&nbsp;&nbsp;Bolivia.com",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa0ljaEpobVB4Vkhac29jTkJaYlVlRjFwNlp5MTFWQjRQSEJ5dkRpZm94bnRyZE1EdDFQUFdTcFNpeEpVUS1YMUR4UUV0NThEQVRNQVVPRHBFS25sajRXV3FnbjFuTF9CQ2dSNmM5TmN2VlQtbktDZG1iR3l5SEk5U2FISGlkS2RvTm5WMklUN09CQkRYdWJ5UDBiSV9wcW0xVW93QjNQUWx0X0g4Qm9yUXRldXZPT1Bw?oc=5",
-      "date": "2026-12-08T08:00:00Z"
-    },
-    {
-      "source": "Google — Economía Bolivia",
-      "title": "Bolivia reduce su riesgo país más de 58% y busca inversiones - Rumbo Minero",
-      "desc": "Bolivia reduce su riesgo país más de 58% y busca inversiones&nbsp;&nbsp;Rumbo Minero",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcXB1bEc0Q0h3YkpQZ1BIRklWTllsTGlRcGh2SG5HUUdJSlpMU2xyZXM0Tlc2ODZNTlNMVzJUaDU5NFIwVlBGbUdSVGJVVnA2R3FvNVc5cmM4TzF3eE43SmVvR0pGOEt0X3ZEdmtxM3pqRXhRZF9STWFpMEJzamJUTWU2RnUtWkpWaV9xczNTQ1BJcE9adlFodi1xeUM?oc=5",
-      "date": "2026-11-23T08:00:00Z"
-    },
-    {
-      "source": "Google — Economía Bolivia",
-      "title": "BOLIVIA REDUCE LA INFLACIÓN, MULTIPLICA SUS RESERVAS Y RECUPERA CONFIANZA INTERNACIONAL EN EL PRIMER AÑO DEL GOBIERNO DE RODRIGO PAZ - MEFP",
-      "desc": "BOLIVIA REDUCE LA INFLACIÓN, MULTIPLICA SUS RESERVAS Y RECUPERA CONFIANZA INTERNACIONAL EN EL PRIMER AÑO DEL GOBIERNO DE RODRIGO PAZ&nbsp;&nbsp;MEFP",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwZEVWZmRzVERvUzZKTzFGZUlIS0swOU5URHVUV3dLOHNPOVhDWWlfQ3lYZjM0c1dmUHNVcjNHQURUSjVpZ2E2d1V4R1N5ZWFNOUZsRDBfdmVsc3M?oc=5",
-      "date": "2026-11-20T08:00:00Z"
-    },
-    {
-      "source": "Google — Economía Bolivia",
-      "title": "Latinoamérica alcanza su mayor crecimiento en inclusión financiera: ¿Bolivia? - Bolivia.com",
-      "desc": "Latinoamérica alcanza su mayor crecimiento en inclusión financiera: ¿Bolivia?&nbsp;&nbsp;Bolivia.com",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQOG9jR3Zpd2wxN0ZLMjEyc2kzdC1CR1cxWTJGTFVDelFQVTJPOTNtSzJtTlF0MmFwMUF2d244c093YjkwRmdFLXNGN3NIMF9wXzFmeFRFN3hEdVhaRzNTLWthczdQT2dWdGI3ajdpQUlDa2J5RXJJeDVZLXR2bmdFVmFNaTB6OEJZMzg4eWp3YzYtal8xQjdqWW9GR0NkcTFKZDJyNDRWLTFGaHlkeDNsTzhqdHd4eVFBeU9kNDgxaFcxbGVmYTRZRWxqSGJ2aVVFVWcxd3ZuVQ?oc=5",
-      "date": "2026-10-20T07:00:00Z"
-    },
-    {
-      "source": "Google — FMI Bolivia",
-      "title": "El FMI prevé que Bolivia será la única economía de la región que se contraerá en 2026 y 2027 - Infobae",
-      "desc": "El FMI prevé que Bolivia será la única economía de la región que se contraerá en 2026 y 2027&nbsp;&nbsp;Infobae",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONHBCeFRyU29Tb3ZVZXNkeUlEVUJ0bnZWWEtNSTZMVnBxQk1JYU13Z1N6cGEwRHlHbEo3MWZiYjduaHJUYktjdEYtcDNaLTJtdFpvc1lidGhUUFBBRVQtOVhUT0puMGgxMkk2eGhJT1hwTE43QTEyV1VEcGR4ZmJtZHBaelotS1hZbWNXTXA2Tm1TaFVQVy01Z05Dc2pZa0lqMnhLN0w0ai1iWWZWdGxEMmpEXzZlSlZkSHVFYzZUSkxLelViMDd6ZjhUNjZNY1VhNGJtbWhpYTFBam1HRXRlMEpaUzFPUdIBgAJBVV95cUxNelplYkFHeVlXWGhYTU5ScnRvbXM3bUVPMHAyR0ViU1FkZ09RTGdSU05uWEx6X2puNGRHYzR0TVBVeThfR2JzRHBKSElWU19vRmNrMHhsZ0FNQWM5dWM3NWN4dzUxU1FhT2YtM3hDY2xfMGhkaUt5R0laR0s4eGhTYVREa3luSndpcjdodFFFWE0wYWtlTzJkbGZndFI5c08zTURXb09BZUlOcGtySElERTYyc0d6QW54dC1FLS12eHg2TWhJOXFkMGNyQVpDTEx1TVZmeDJQVXZwcDNtLURFUElLUFNURGQtd0NxLXBRZnJUN3dKOUtlWTZXWDdpWFdw?oc=5",
-      "date": "2026-10-14T07:00:00Z"
     }
   ],
   "prediction": {
-    "buyTomorrow": 12.05,
-    "sellTomorrow": 12.1,
+    "buyTomorrow": 12.04,
+    "sellTomorrow": 12.09,
     "changeBuy": 0.06,
-    "changeSell": 0.05,
+    "changeSell": 0.06,
     "trend": "alza",
     "confidence": "alta",
     "basedOnDays": 7
@@ -4534,8 +4534,8 @@
     },
     {
       "date": "2026-12-30",
-      "buy": 11.99,
-      "sell": 12.05
+      "buy": 11.98,
+      "sell": 12.03
     }
   ]
 }
