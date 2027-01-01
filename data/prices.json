@@ -1,68 +1,68 @@
 {
-  "lastUpdated": "2027-01-01T05:39:20Z",
+  "lastUpdated": "2027-01-01T19:14:20Z",
   "displayDate": "viernes 1 de enero, 2027",
   "binance": {
-    "buy": 11.94,
+    "buy": 11.96,
     "sell": 12.02,
     "available": true,
     "source": "binance_p2p"
   },
   "eldorado": {
-    "buy": 12.04,
-    "sell": 11.89,
+    "buy": 12.03,
+    "sell": 11.92,
     "available": true,
     "source": "api_dbb_eldorado"
   },
   "takenos": {
     "buy": 12.25,
-    "sell": 11.83,
+    "sell": 11.85,
     "available": true,
     "source": "api_dbb_takenos"
   },
   "wallbit": {
-    "buy": 12.15,
-    "sell": 11.8,
+    "buy": 12.17,
+    "sell": 11.82,
     "available": true,
     "source": "api_dbb_wallbit"
   },
   "airtm": {
-    "buy": 12.18,
-    "sell": 11.58,
+    "buy": 12.19,
+    "sell": 11.59,
     "available": true,
     "source": "api_dbb_airtm"
   },
   "bybit": {
-    "buy": 11.99,
-    "sell": 11.96,
+    "buy": 12.0,
+    "sell": 11.97,
     "available": true,
     "source": "api_dbb_bybit"
   },
   "saldoar": {
-    "buy": 12.1,
-    "sell": 11.75,
+    "buy": 12.11,
+    "sell": 11.8,
     "available": true,
     "source": "api_dbb_saldoar"
   },
   "bcb": {
     "officialBuy": 11.9,
     "officialSell": 11.9,
-    "referentialBuy": 11.94,
+    "referentialBuy": 11.96,
     "referentialSell": 12.02,
     "vrdBuy": 9.79,
     "vrdSell": 10.0,
     "source": "api_dbb_officialRate",
-    "fetchedAt": "2027-01-01T05:39:13Z"
+    "fetchedAt": "2027-01-01T19:14:13Z"
   },
   "banks": [
     {
       "name": "Banco Fortaleza",
-      "buy": 11.56,
-      "sell": 12.16
+      "buy": 11.6,
+      "sell": 12.2
     },
     {
       "name": "BCP",
-      "buy": 11.36,
-      "sell": 12.16
+      "buy": 11.4,
+      "sell": 12.2
     },
     {
       "name": "Banco Bisa",
@@ -71,27 +71,27 @@
     },
     {
       "name": "BNB",
-      "buy": 11.06,
-      "sell": 12.16
+      "buy": 11.1,
+      "sell": 12.2
+    },
+    {
+      "name": "Banco Económico",
+      "buy": 10.9,
+      "sell": 12.2
     },
     {
       "name": "Banco Ganadero",
       "buy": 10.9,
-      "sell": 12.18
+      "sell": 12.22
     },
     {
-      "name": "Banco Económico",
-      "buy": 10.86,
-      "sell": 12.16
+      "name": "Mercantil Santa Cruz",
+      "buy": 10.89,
+      "sell": 12.2
     },
     {
       "name": "Banco Unión",
       "buy": 10.86,
-      "sell": 12.16
-    },
-    {
-      "name": "Mercantil Santa Cruz",
-      "buy": 10.85,
       "sell": 12.16
     },
     {
@@ -107,81 +107,74 @@
   ],
   "news": [
     {
-      "source": "La Razón",
-      "title": "Bolivia para el año 2027 en la encrucijada del poder",
-      "desc": "El final del ciclo político del Movimiento Al Socialismo (MAS), por sabotajes internos, externos, nacionales e internacionales, seguido de proscripciones contra el movimiento popular campesino represe…",
-      "link": "https://larazon.bo/opinion/columnistas/2027/01/01/bolivia-para-el-ano-2027-en-la-encrucijada-del-poder/",
-      "date": "2027-01-01T04:10:43Z"
-    },
-    {
-      "source": "La Razón",
-      "title": "Daroca: Hay gasolina suficiente para cubrir la demanda nacional",
-      "desc": "El titular de YPFB indicó que Bolivia cuenta con una autonomía de entre siete y diez días de diésel.\nThe post Daroca: Hay gasolina suficiente para cubrir la demanda nacional appeared first on La Razón…",
-      "link": "https://larazon.bo/economia-y-empresa/2026/12/31/daroca-hay-gasolina-suficiente-para-cubrir-la-demanda-nacional/",
-      "date": "2027-01-01T02:10:59Z"
+      "source": "El Deber",
+      "title": "La banca cuestiona la orden de la ASFI de capitalizar el 100% de sus ganancias de 2026",
+      "desc": "Asoban advierte que la medida puede desincentivar la inversión privada y debilitar la confianza en las reglas del país, mientras que Asofin cuestiona que se aplique por igual a todos los bancos y que …",
+      "link": "https://eldeber.com.bo/economia/banca-cuestiona-orden-asfi-capitalizar-100-ganancias-2026_1798827585",
+      "date": "2027-01-01T18:19:45Z"
     },
     {
       "source": "La Razón",
-      "title": "EEUU anuncia nuevas inversiones comerciales para Bolivia en 2027",
-      "desc": "La diplomática destacó los avances alcanzados este año y valoró los cambios impulsados en Bolivia.\nThe post EEUU anuncia nuevas inversiones comerciales para Bolivia en 2027 appeared first on La Razón.",
-      "link": "https://larazon.bo/nacional/2026/12/31/eeuu-anuncia-nuevas-inversiones-comerciales-para-bolivia-en-2027/",
-      "date": "2027-01-01T02:02:49Z"
-    },
-    {
-      "source": "El Deber",
-      "title": "\"El 2027 será un año donde empezaremos a crecer\" afirma el presidente Paz",
-      "desc": "Asimismo, el primer mandatario reconoció que \"tendremos retos varios, seguir ordenando, dando la estabilidad económica y la reactivación de la economía\"",
-      "link": "https://eldeber.com.bo/pais/2027-sera-ano-donde-empezaremos-crecer-afirma-presidente-paz_1798765699",
-      "date": "2027-01-01T01:08:19Z"
+      "title": "Potosí: Ecoparque Encantado de Tupiza bajo amenaza de la minería aurífera",
+      "desc": "En el municipio se habrían identificado ocho empresas dedicadas a la explotación aurífera, dos presentarían observaciones.\nThe post Potosí: Ecoparque Encantado de Tupiza bajo amenaza de la minería aur…",
+      "link": "https://larazon.bo/sociedad/2027/01/01/potosi-ecoparque-encantado-de-tupiza-bajo-amenaza-de-la-mineria-aurifera/",
+      "date": "2027-01-01T18:15:18Z"
     },
     {
       "source": "La Razón",
-      "title": "Empresarios rechazan capitalización total de utilidades bancarias",
-      "desc": "Los empresarios consideran que la instrucción contradice los principios de la nueva Ley de Inversiones.\nThe post Empresarios rechazan capitalización total de utilidades bancarias appeared first on La …",
-      "link": "https://larazon.bo/economia-y-empresa/2026/12/31/empresarios-rechazan-capitalizacion-total-de-utilidades-bancarias/",
-      "date": "2027-01-01T00:36:07Z"
+      "title": "Fiscalía activa búsqueda de exfiscal Guzmán por el caso Maletas",
+      "desc": "El Ministerio Público instruyó a la Policía ejecutar acciones para dar con su paradero. La exfuncionaria es investigada por su presunta vinculación con el ingreso irregular de 32 maletas al país.\nThe …",
+      "link": "https://larazon.bo/nacional/2027/01/01/fiscalia-activa-busqueda-de-exfiscal-guzman-por-el-caso-maletas/",
+      "date": "2027-01-01T18:08:02Z"
     },
     {
       "source": "El Deber",
-      "title": "Banco Central apuesta por la estabilidad cambiaria y la recuperación económica en Bolivia",
-      "desc": "El Banco Central respondió al artículo de BBC Mundo que situó a la moneda boliviana como la más depreciada del mundo en 2026. Sostiene que el cálculo parte del tipo de cambio oficial de Bs 6,96 y no c…",
-      "link": "https://eldeber.com.bo/economia/banco-central-apuesta-estabilidad-cambiaria-recuperacion-economica-bolivia_1798763185",
-      "date": "2027-01-01T00:26:25Z"
+      "title": "Ministerio Público requiere dar con el paradero de la exfiscal Delmy Guzmán vinculada al caso maletas",
+      "desc": "Es buscada tras la caída del ex fiscal general Roger Mariaca",
+      "link": "https://eldeber.com.bo/santa-cruz/ministerio-publico-requiere-dar-paradero-exfiscal-delmy-guzman-vinculada-caso-maletas_1798823297",
+      "date": "2027-01-01T17:08:17Z"
+    },
+    {
+      "source": "La Razón",
+      "title": "Dockweiler: Arias fue aprehendido por el caso EDMME con un daño económico de Bs 65 MM",
+      "desc": "La autoridad explicó que durante la administración de Arias se hicieron contrataciones a terceros sin presupuesto, estudios ni proyectos.\nThe post Dockweiler: Arias fue aprehendido por el caso EDMME c…",
+      "link": "https://larazon.bo/ciudades/2027/01/01/dockweiler-arias-fue-aprehendido-por-el-caso-edmme-con-un-dano-economico-de-bs-65-mm/",
+      "date": "2027-01-01T16:53:25Z"
+    },
+    {
+      "source": "La Razón",
+      "title": "Comcipo convoca a consejo consultivo y plantea un paro en Potosí",
+      "desc": "El Comité Cívico Potosinista denuncia discriminación del Gobierno y exige atención a proyectos de infraestructura, agua y demandas vinculadas al litio y las regalías.\nThe post Comcipo convoca a consej…",
+      "link": "https://larazon.bo/nacional/2027/01/01/comcipo-convoca-a-consejo-consultivo-y-plantea-un-paro-en-potosi/",
+      "date": "2027-01-01T16:48:51Z"
     },
     {
       "source": "El Deber",
-      "title": "EEUU anuncia nuevas inversiones y más cooperación en seguridad para Bolivia en 2027",
-      "desc": "La encargada de Negocios de la Embajada estadounidense, Amanda Porter, anticipó donaciones de equipamiento, capacitación para las fuerzas de seguridad y apoyo ante desastres naturales. También anunció…",
-      "link": "https://eldeber.com.bo/pais/eeuu-anuncia-nuevas-inversiones-cooperacion-seguridad-bolivia-2027_1798758757",
-      "date": "2026-12-31T23:12:37Z"
+      "title": "Perú cierra el 2026 con una inflación de 7,10 %, la más alta desde 2022",
+      "desc": "De acuerdo a los datos difundidos este viernes por el Instituto Nacional de Estadística e Informática (INEI), la inflación en la capital Lima, donde vive un tercio de la población del país, fue todaví…",
+      "link": "https://eldeber.com.bo/mundo/peru-cierra-2026-inflacion-7-10-alta-2022_1798817922",
+      "date": "2027-01-01T15:38:42Z"
     },
     {
       "source": "El Deber",
-      "title": "Oriente se desarma: Lovera, Vaca y Berdecio ya tienen nuevos destinos",
-      "desc": "Los tres futbolistas fueron piezas importantes del conjunto refinero durante 2026. Mientras tanto, la dirigencia sigue sin oficializar refuerzos ni confirmar a su nuevo entrenador.",
-      "link": "https://eldeber.com.bo/deportes/oriente-desarma-lovera-vaca-berdecio-tienen-nuevos-destinos_1798758110",
-      "date": "2026-12-31T23:01:50Z"
-    },
-    {
-      "source": "El Deber",
-      "title": "Blooming oficializa a Gastón Rodríguez y renueva con Gustavo Almada",
-      "desc": "La Academia cruceña comienza a definir su portería para 2027 con la incorporación del arquero uruguayo, procedente de Montevideo City Torque. Por su parte, Gustavo Almada renovó su contrato con la ins…",
-      "link": "https://eldeber.com.bo/deportes/blooming-oficializa-gaston-rodriguez-renueva-gustavo-almada_1798754754",
-      "date": "2026-12-31T22:05:56Z"
+      "title": "Este sábado arranca la agenda carnavalera en el centro cruceño",
+      "desc": "El recorrido comenzará en la calle Ingavi, continuará por la calle 24 de Septiembre y concluirá en la plaza del Estudiante, donde se realizará una verbena popular y la proclamación oficial de Ana Fabi…",
+      "link": "https://eldeber.com.bo/santa-cruz/este-sabado-arranca-agenda-carnavalera-centro-cruceno_1798815223",
+      "date": "2027-01-01T14:53:43Z"
     },
     {
       "source": "Google — BCB reservas",
-      "title": "BCB certifica la totalidad de sus reservas de oro, que alcanzan 24,4 toneladas - eju.tv",
-      "desc": "BCB certifica la totalidad de sus reservas de oro, que alcanzan 24,4 toneladas&nbsp;&nbsp;eju.tv",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSzRlTTJ2SHB1aDdfbTAzdE1fMG1yTGoyZG9aai1yaHhLci01YVF6WTl3UXl1X3V5X3BMYVJHMnFncGt0OU51OXlsVTZ3RGVNc0RKam43Y2w2bVdpRTJINktabXhMaTVBb1o2eFhPMUliM2xmT3JDdUYyT3FEVklCVjZQNXVfQlZ5em4yal9ucWVQUkRiUVU1WHd3RnJHTUdSRnc?oc=5",
-      "date": "2026-12-31T20:33:18Z"
+      "title": "BCB: «La totalidad del oro está depositado e invertido en el exterior, en entidades financieras internacionales de reconocido prestigio - eju.tv",
+      "desc": "BCB: «La totalidad del oro está depositado e invertido en el exterior, en entidades financieras internacionales de reconocido prestigio&nbsp;&nbsp;eju.tv",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdm94Yk1OSmd0dEhTdFJ4OUFobWZ6SFAxaklXSnBMMEk4SEc0TXpBWklyMVVsTXRfb1kwamU1OTliX2Y3UHEwcVhqdmpabm5YQWVzQlU5ckpPSmozWERJZ1BEZzdRY0pSOU9RbWZ6QlRxNG4xOHVhTWVqcWtTYnFHVm84cEpiY0hwVXdsTzd3SFFUbUR5QmFQYTU5WGg0WTNCT0xrdWNVODc3ZXlCbExyRGxGb0V0SGhoZVBWdzJ4YndtMjc3QzRGVE5BVFpmZ3Q1T3ZkMlhtY1cyNzB0bWRlREljWVZ2SVpXWG9TOQ?oc=5",
+      "date": "2027-01-01T12:43:43Z"
     },
     {
-      "source": "Google — BCB reservas",
-      "title": "BCB certifica el 100% de sus reservas de oro y respalda 24,4 toneladas bajo estándares internacionales - El Deber",
-      "desc": "BCB certifica el 100% de sus reservas de oro y respalda 24,4 toneladas bajo estándares internacionales&nbsp;&nbsp;El Deber",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbG84SFFqQVBTa0FENTQya2dXVk5hRUUxVmo0Z05qYW9HVUZPd1FLRW9oaUpyTDh1N00zUzl5ZDFfOUdGNjlwRU5BenhOSVNlSHFXQzFPczZGZmw5Q0pDcG5VSVBSZm9NQ21nQmpsZExBdkI2UGJxb3lvTGd2X192SXB6UmxpbFlpU0thaWZYVnBFNE5MeFY4a2lmV2xITE1NVzhsMk1JTXNacTBsNkw1WFVZbkRDTmV4U3dnUDB4Zks3Zw?oc=5",
-      "date": "2026-12-31T18:54:54Z"
+      "source": "Google — Dólar Bolivia",
+      "title": "Dólar paralelo y oficial: así cotiza la divisa este viernes 1 de enero en Bolivia - Red Uno",
+      "desc": "Dólar paralelo y oficial: así cotiza la divisa este viernes 1 de enero en Bolivia&nbsp;&nbsp;Red Uno",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaXJiQmdIcnhNbnhoX2RBVkdxZU9LdGtvV0p6ZVpReFZFX2NZd3R3LTB2SmZrRmZLWFNnUzBPOTNpRWRjaGtEMFZaZlNQbkM1VEVyV2NkWFVKOFpoT1ExR3phVFlyOUZrS28tdFNQT1c1ZlB2QUZDR1RDUWhjRWIxekFCOFNfYUhJZFhjX3VBY2pENjViQ3hnNUlPQVNhR24zTmlfeTlOUEhaRFFuVl8wY2dZaUlENlVkRFhzNjF2eEVzM2JSWUlZUmd3?oc=5",
+      "date": "2027-01-01T12:08:27Z"
     },
     {
       "source": "Google — BCB reservas",
@@ -205,11 +198,11 @@
       "date": "2026-12-30T18:30:16Z"
     },
     {
-      "source": "Google — Dólar Bolivia",
-      "title": "Dólar en Bolivia: el tipo de cambio oficial aumenta y el paralelo registra una nueva cotización - Red Uno",
-      "desc": "Dólar en Bolivia: el tipo de cambio oficial aumenta y el paralelo registra una nueva cotización&nbsp;&nbsp;Red Uno",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNWjU1U3FxVDdCdlgzODNVMm8xWFB5Mnl3Q0JIRlFhYjVaSVFPRDVCX0JyNS1zS01tei16WWhWa3h5YmxYek9nZjVJRGZpbHRLRHhQOTI2YS1FclBSWXRUa185ZW1FSDJNSlRRbzFYQXF2Q0pkSW5MTkNLM0lqZm9xQkI0SGxlak4xVXo3eU1mXzMwLThITjVaRkhjMHVoTnEtQzNYbzFGNGdjMXRKZlBRaW1ONTRUVWZ4WTB4aTJsRThmTVVDUWZXejlpOWhCSlZMb2R0TU9rbkpJS1lN?oc=5",
-      "date": "2026-12-30T11:13:07Z"
+      "source": "Google — BCB reservas",
+      "title": "Bolivia proyecta elevar reservas en dólares a $us 4.525 millones en 2027 y superar tras seis años al oro - Visión 360",
+      "desc": "Bolivia proyecta elevar reservas en dólares a $us 4.525 millones en 2027 y superar tras seis años al oro&nbsp;&nbsp;Visión 360",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPYUJsbDNWRElpTEdGTzBtbHdBbkxQZUppZFZPU3ZpajFfN215WXJlZEtzUDdsbXA3Qml3NEcxREp4SndLS1FZYzhYcFp6SFdBLXJPVi0wbXo4VGh0cjIwM1otVWJPQWRIME1FVE1pSnFvVXk0YVk5ZzdleHl5VzVKUGozdzJiZFVBOU0ySFpzTjZydDlIRGYzWFZiNUFpZFE0YVBpWGctc0F3ZFExSHlHSi13Yms2YnhqSkFpYVNfb1F6X0dSdXVjSDBFazF6TGE4VXJxcExhT0FKY1pkWTJCR2QyR2tCd2V60gHuAUFVX3lxTE50Q1NVMmVPY0ZjWWFvdlFtX2pnbjFjWTY2RWt0N0pjYllqOTdMOFE2VUJhOTJjT0hvWEFOc3Z4bUhqMVNFUmJfaXFEeFFVV1ZDYmJ2cVFHbS1YWERWUjhuQVRlVDdyaDNrNDE1UGZBblJ5REswM2F2aS1Ma0thSHlmQkc2Q0VTQzZFMlRBYUpyNl9BUTZDaGlkc0xYdGRGU1JLelVZT2tkZXdpOTFFVC1PcklRVHY0Uk9PUkVveU5sX3VqZENPWXh1NWNieUp4cGxkd1IydTN1R0Zna2ZnWWNTRGZ3TXh6STN4RVlqZFE?oc=5",
+      "date": "2026-12-30T17:29:53Z"
     },
     {
       "source": "Google — Dólar Bolivia",
@@ -244,7 +237,7 @@
       "title": "El BCB recibe desembolso del FMI por $us 207, 2 millones; el dinero fortalecerá las reservas - Brújula Digital",
       "desc": "El BCB recibe desembolso del FMI por $us 207, 2 millones; el dinero fortalecerá las reservas&nbsp;&nbsp;Brújula Digital",
       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONV9PSlBVT01nSTZWbDlXeS02RFJycDFkOU5iQ09ZNUNHX0REdlBuNFZkcHlYaEpDMmMxODRCQlJ3RWs4TXFuYmZGN0s2NGVjSThMU0hSOWFyb0lRY3lMeVcySUoyRTkzZWpmTng3NzBlQzdyM3FJYzNKaUhKaTJqamlEeVFRQ2hSdE93VzhWN0tnV1FyU3lzcE1IdGVXVmxrRGtQcWZGdHhUWW5SS2Y5UWJ2TXlSUXBBTGlhZW0zdHN4c0dTTGpCM1l6a3k5TXZSZy1iVXJGM2ZEci01WWw4?oc=5",
-      "date": "2026-12-22T14:41:00Z"
+      "date": "2026-12-22T08:00:00Z"
     },
     {
       "source": "Google — FMI Bolivia",
@@ -280,10 +273,17 @@
       "desc": "El INE informa que cómo está la inflación hasta noviembre: revisa las cifras&nbsp;&nbsp;Bolivia.com",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa0ljaEpobVB4Vkhac29jTkJaYlVlRjFwNlp5MTFWQjRQSEJ5dkRpZm94bnRyZE1EdDFQUFdTcFNpeEpVUS1YMUR4UUV0NThEQVRNQVVPRHBFS25sajRXV3FnbjFuTF9CQ2dSNmM5TmN2VlQtbktDZG1iR3l5SEk5U2FISGlkS2RvTm5WMklUN09CQkRYdWJ5UDBiSV9wcW0xVW93QjNQUWx0X0g4Qm9yUXRldXZPT1Bw?oc=5",
       "date": "2026-12-08T08:00:00Z"
+    },
+    {
+      "source": "Google — Economía Bolivia",
+      "title": "Bolivia reduce su riesgo país más de 58% y busca inversiones - Rumbo Minero",
+      "desc": "Bolivia reduce su riesgo país más de 58% y busca inversiones&nbsp;&nbsp;Rumbo Minero",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcXB1bEc0Q0h3YkpQZ1BIRklWTllsTGlRcGh2SG5HUUdJSlpMU2xyZXM0Tlc2ODZNTlNMVzJUaDU5NFIwVlBGbUdSVGJVVnA2R3FvNVc5cmM4TzF3eE43SmVvR0pGOEt0X3ZEdmtxM3pqRXhRZF9STWFpMEJzamJUTWU2RnUtWkpWaV9xczNTQ1BJcE9adlFodi1xeUM?oc=5",
+      "date": "2026-11-23T08:00:00Z"
     }
   ],
   "prediction": {
-    "buyTomorrow": 12.01,
+    "buyTomorrow": 12.03,
     "sellTomorrow": 12.07,
     "changeBuy": 0.07,
     "changeSell": 0.05,
@@ -4544,7 +4544,7 @@
     },
     {
       "date": "2027-01-01",
-      "buy": 11.94,
+      "buy": 11.96,
       "sell": 12.02
     }
   ]
