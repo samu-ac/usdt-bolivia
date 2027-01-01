@@ -1,27 +1,27 @@
 {
-  "lastUpdated": "2027-01-01T01:01:03Z",
-  "displayDate": "jueves 31 de diciembre, 2026",
+  "lastUpdated": "2027-01-01T05:39:20Z",
+  "displayDate": "viernes 1 de enero, 2027",
   "binance": {
-    "buy": 11.96,
-    "sell": 12.01,
+    "buy": 11.94,
+    "sell": 12.02,
     "available": true,
     "source": "binance_p2p"
   },
   "eldorado": {
-    "buy": 12.02,
-    "sell": 11.91,
+    "buy": 12.04,
+    "sell": 11.89,
     "available": true,
     "source": "api_dbb_eldorado"
   },
   "takenos": {
     "buy": 12.25,
-    "sell": 11.85,
+    "sell": 11.83,
     "available": true,
     "source": "api_dbb_takenos"
   },
   "wallbit": {
-    "buy": 12.17,
-    "sell": 11.82,
+    "buy": 12.15,
+    "sell": 11.8,
     "available": true,
     "source": "api_dbb_wallbit"
   },
@@ -38,20 +38,20 @@
     "source": "api_dbb_bybit"
   },
   "saldoar": {
-    "buy": 12.12,
-    "sell": 11.79,
+    "buy": 12.1,
+    "sell": 11.75,
     "available": true,
     "source": "api_dbb_saldoar"
   },
   "bcb": {
-    "officialBuy": 11.86,
-    "officialSell": 11.86,
-    "referentialBuy": 11.96,
-    "referentialSell": 12.01,
+    "officialBuy": 11.9,
+    "officialSell": 11.9,
+    "referentialBuy": 11.94,
+    "referentialSell": 12.02,
     "vrdBuy": 9.79,
     "vrdSell": 10.0,
     "source": "api_dbb_officialRate",
-    "fetchedAt": "2027-01-01T01:00:57Z"
+    "fetchedAt": "2027-01-01T05:39:13Z"
   },
   "banks": [
     {
@@ -108,6 +108,34 @@
   "news": [
     {
       "source": "La Razón",
+      "title": "Bolivia para el año 2027 en la encrucijada del poder",
+      "desc": "El final del ciclo político del Movimiento Al Socialismo (MAS), por sabotajes internos, externos, nacionales e internacionales, seguido de proscripciones contra el movimiento popular campesino represe…",
+      "link": "https://larazon.bo/opinion/columnistas/2027/01/01/bolivia-para-el-ano-2027-en-la-encrucijada-del-poder/",
+      "date": "2027-01-01T04:10:43Z"
+    },
+    {
+      "source": "La Razón",
+      "title": "Daroca: Hay gasolina suficiente para cubrir la demanda nacional",
+      "desc": "El titular de YPFB indicó que Bolivia cuenta con una autonomía de entre siete y diez días de diésel.\nThe post Daroca: Hay gasolina suficiente para cubrir la demanda nacional appeared first on La Razón…",
+      "link": "https://larazon.bo/economia-y-empresa/2026/12/31/daroca-hay-gasolina-suficiente-para-cubrir-la-demanda-nacional/",
+      "date": "2027-01-01T02:10:59Z"
+    },
+    {
+      "source": "La Razón",
+      "title": "EEUU anuncia nuevas inversiones comerciales para Bolivia en 2027",
+      "desc": "La diplomática destacó los avances alcanzados este año y valoró los cambios impulsados en Bolivia.\nThe post EEUU anuncia nuevas inversiones comerciales para Bolivia en 2027 appeared first on La Razón.",
+      "link": "https://larazon.bo/nacional/2026/12/31/eeuu-anuncia-nuevas-inversiones-comerciales-para-bolivia-en-2027/",
+      "date": "2027-01-01T02:02:49Z"
+    },
+    {
+      "source": "El Deber",
+      "title": "\"El 2027 será un año donde empezaremos a crecer\" afirma el presidente Paz",
+      "desc": "Asimismo, el primer mandatario reconoció que \"tendremos retos varios, seguir ordenando, dando la estabilidad económica y la reactivación de la economía\"",
+      "link": "https://eldeber.com.bo/pais/2027-sera-ano-donde-empezaremos-crecer-afirma-presidente-paz_1798765699",
+      "date": "2027-01-01T01:08:19Z"
+    },
+    {
+      "source": "La Razón",
       "title": "Empresarios rechazan capitalización total de utilidades bancarias",
       "desc": "Los empresarios consideran que la instrucción contradice los principios de la nueva Ley de Inversiones.\nThe post Empresarios rechazan capitalización total de utilidades bancarias appeared first on La …",
       "link": "https://larazon.bo/economia-y-empresa/2026/12/31/empresarios-rechazan-capitalizacion-total-de-utilidades-bancarias/",
@@ -135,13 +163,6 @@
       "date": "2026-12-31T23:01:50Z"
     },
     {
-      "source": "La Razón",
-      "title": "EEUU anuncia inversiones y cooperación en seguridad para 2027",
-      "desc": "Amanda Porter destacó el trabajo conjunto con el gobierno de Rodrigo Paz y anticipó nuevas iniciativas comerciales, educativas y de asistencia ante desastres.\nThe post EEUU anuncia inversiones y coope…",
-      "link": "https://larazon.bo/nacional/2026/12/31/eeuu-anuncia-inversiones-y-cooperacion-en-seguridad-para-2027/",
-      "date": "2026-12-31T22:46:46Z"
-    },
-    {
       "source": "El Deber",
       "title": "Blooming oficializa a Gastón Rodríguez y renueva con Gustavo Almada",
       "desc": "La Academia cruceña comienza a definir su portería para 2027 con la incorporación del arquero uruguayo, procedente de Montevideo City Torque. Por su parte, Gustavo Almada renovó su contrato con la ins…",
@@ -149,11 +170,88 @@
       "date": "2026-12-31T22:05:56Z"
     },
     {
-      "source": "El Deber",
-      "title": "Oruro: caen 10 personas, entre extranjeros y bolivianos, implicados en préstamos “gota a gota”",
-      "desc": "El trabajo se desarrolló en coordinación entre la Fuerza Especial de Lucha Contra el Crimen y del Ministerio Público mediante allanamientos efectuados a cuatro domicilios de la ciudad de Oruro",
-      "link": "https://eldeber.com.bo/pais/oruro-caen-10-personas-extranjeros-bolivianos-implicados-prestamos-gota-gota_1798751064",
-      "date": "2026-12-31T21:04:24Z"
+      "source": "Google — BCB reservas",
+      "title": "BCB certifica la totalidad de sus reservas de oro, que alcanzan 24,4 toneladas - eju.tv",
+      "desc": "BCB certifica la totalidad de sus reservas de oro, que alcanzan 24,4 toneladas&nbsp;&nbsp;eju.tv",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSzRlTTJ2SHB1aDdfbTAzdE1fMG1yTGoyZG9aai1yaHhLci01YVF6WTl3UXl1X3V5X3BMYVJHMnFncGt0OU51OXlsVTZ3RGVNc0RKam43Y2w2bVdpRTJINktabXhMaTVBb1o2eFhPMUliM2xmT3JDdUYyT3FEVklCVjZQNXVfQlZ5em4yal9ucWVQUkRiUVU1WHd3RnJHTUdSRnc?oc=5",
+      "date": "2026-12-31T20:33:18Z"
+    },
+    {
+      "source": "Google — BCB reservas",
+      "title": "BCB certifica el 100% de sus reservas de oro y respalda 24,4 toneladas bajo estándares internacionales - El Deber",
+      "desc": "BCB certifica el 100% de sus reservas de oro y respalda 24,4 toneladas bajo estándares internacionales&nbsp;&nbsp;El Deber",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbG84SFFqQVBTa0FENTQya2dXVk5hRUUxVmo0Z05qYW9HVUZPd1FLRW9oaUpyTDh1N00zUzl5ZDFfOUdGNjlwRU5BenhOSVNlSHFXQzFPczZGZmw5Q0pDcG5VSVBSZm9NQ21nQmpsZExBdkI2UGJxb3lvTGd2X192SXB6UmxpbFlpU0thaWZYVnBFNE5MeFY4a2lmV2xITE1NVzhsMk1JTXNacTBsNkw1WFVZbkRDTmV4U3dnUDB4Zks3Zw?oc=5",
+      "date": "2026-12-31T18:54:54Z"
+    },
+    {
+      "source": "Google — BCB reservas",
+      "title": "BCB proyecta una inflación menor al 9% para el país durante este 2027 - Bolivia.com",
+      "desc": "BCB proyecta una inflación menor al 9% para el país durante este 2027&nbsp;&nbsp;Bolivia.com",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNGdwUWVrclEwZmpDSGNaOEVYX2dHYTlCQnh4elhzYVA2ck1RRHU4cDdWdHlTVU9UZzRsN0pobld4M2xqYVBwU0F4bzA4QlFGZUV0VGwyN1JvNGJFWXNGUnhxUUVYN2l3SGRPa0czU1pWOWRCNXUyTy1WS2NadkM2andlNGNLWV9wTndxdU1sNmpEQms1MnlXSmxDWG1UWkxOZmdpOGxrU2UyZGloZmtUTWlzcVRaV09NU29YNkRuVDVRd1VkQmRTVE1iZlBsTTY3eWdnM0dmbzJEdk1CMlhNajBna0NaNzBKc2lr?oc=5",
+      "date": "2026-12-31T17:39:16Z"
+    },
+    {
+      "source": "Google — BCB reservas",
+      "title": "Banco Central prevé que sus reservas internacionales lleguen a 7.235 millones de dólares en 2027 - Red Uno",
+      "desc": "Banco Central prevé que sus reservas internacionales lleguen a 7.235 millones de dólares en 2027&nbsp;&nbsp;Red Uno",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNVI0WVFjdmRoMzR5NGxDLW9QNUc1dHgzU3B0aWtwVFlqaV82bFBRdmh5MDRxUlJtQWxkUkwxb0IyQ2YweHBnZll1em9wTFRYd1lXZ3BlSzVpOUVPY2tCcERaNW1rR3JBbzZFTHBabVU4UjVIS05Ma211WDdCMHp3UjlBMkpQU0lOVHR4ajVsdmxiblJIUFY5VVktNnk0cm5mV2dHeUpaWTZRQ1lOaWJqSlhwRlVWZDFPS21QLU90Zk5VV3FUbGNpbG5hSVItRDVnX2toekRlVUprUlVmSFpV?oc=5",
+      "date": "2026-12-31T10:13:08Z"
+    },
+    {
+      "source": "Google — BCB reservas",
+      "title": "BCB fortalece las reservas internacionales hasta $us 2.529 millones y prevé inflación de un dígito para cerrar 2026 - Los Tiempos",
+      "desc": "BCB fortalece las reservas internacionales hasta $us 2.529 millones y prevé inflación de un dígito para cerrar 2026&nbsp;&nbsp;Los Tiempos",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUnBPU25jckM4bGVhZ2NjbmpwS1F1LTRxTFdJV21EY2hFd2pVaVdPOWdEQXFSS3REZmtzbUpLbktLWmdQZzdQelJ1eUFmczAtR0FlbjVKNHQzLXB6WWoyR1NPV2VXNnkzUC00aTJrODJsSEcteG9ZMVlGNDN2NnhHS0tZQU9HMDExY0VUWEJ0U2pzMjdONDFRaTE5cDNTMlAzYzk2NkgwT2JXYU9GVzNrOC1BVEh3dUlnWDVUc1ptczJzVGJMZ3c?oc=5",
+      "date": "2026-12-30T18:30:16Z"
+    },
+    {
+      "source": "Google — Dólar Bolivia",
+      "title": "Dólar en Bolivia: el tipo de cambio oficial aumenta y el paralelo registra una nueva cotización - Red Uno",
+      "desc": "Dólar en Bolivia: el tipo de cambio oficial aumenta y el paralelo registra una nueva cotización&nbsp;&nbsp;Red Uno",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNWjU1U3FxVDdCdlgzODNVMm8xWFB5Mnl3Q0JIRlFhYjVaSVFPRDVCX0JyNS1zS01tei16WWhWa3h5YmxYek9nZjVJRGZpbHRLRHhQOTI2YS1FclBSWXRUa185ZW1FSDJNSlRRbzFYQXF2Q0pkSW5MTkNLM0lqZm9xQkI0SGxlak4xVXo3eU1mXzMwLThITjVaRkhjMHVoTnEtQzNYbzFGNGdjMXRKZlBRaW1ONTRUVWZ4WTB4aTJsRThmTVVDUWZXejlpOWhCSlZMb2R0TU9rbkpJS1lN?oc=5",
+      "date": "2026-12-30T11:13:07Z"
+    },
+    {
+      "source": "Google — Dólar Bolivia",
+      "title": "Tipo de cambio oficial del BCB sube a Bs 11,69 hoy - La Patria Bolivia",
+      "desc": "Tipo de cambio oficial del BCB sube a Bs 11,69 hoy&nbsp;&nbsp;La Patria Bolivia",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ194eUtuYWpGTnk0SWJNOEwyVGVKTHhkV2gtR1QtZmY2TXhiY2pGT3Zlb3c4bUNSX1dBMTlPcmFLRkc2NlNyb3A4SkVvbGZ5UUFQbEJpSmtaSG9GZVBybHdDRzk1elhYd1FQN1ZpMldWNm9FdkFNdlBiVVZaWDJVT243aWtfcnl5?oc=5",
+      "date": "2026-12-29T16:54:10Z"
+    },
+    {
+      "source": "Google — FMI Bolivia",
+      "title": "FMI pide cautela a los bancos centrales ante decisiones futuras - Economy Bolivia",
+      "desc": "FMI pide cautela a los bancos centrales ante decisiones futuras&nbsp;&nbsp;Economy Bolivia",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcE1xd042aGhwLTNlTVlNUVFCRHlldjdwVlF1T0tIcUZuTzFmY0tuWnB1Q1BITW9FQWo2b3lvNTVjZEJSaWZlTkltQ3V4M3FJdlpHWU1UV2I5cmlFS011ZFlZTzMxcHltZ1dZM1dxNGJJVkNPdERBeW05eXNWZ0FKcDJTYk5tejdjME01NzVFeGE2dWJZam1HcVIyaw?oc=5",
+      "date": "2026-12-28T15:11:39Z"
+    },
+    {
+      "source": "Google — Dólar Bolivia",
+      "title": "¿Subió o bajó el dólar?: así está la cotización oficial para este lunes 28 de diciembre - Bolivia.com",
+      "desc": "¿Subió o bajó el dólar?: así está la cotización oficial para este lunes 28 de diciembre&nbsp;&nbsp;Bolivia.com",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNFNqZUhSZWFzX1ZPaEpBbG1QZVdiaUpUY2dEbl8wSVAza3N3ZXlzRWkySlhqUGNNcFlFTVRuLTVpbElvMy11STcwZGZGc2VlMk9QTF9PN25SYjJWamtCUlplS2RCZGNTUUpSTGxXWlV1aVk2X2FvWDNPT2Q2TjljMjVFYXo4R1c0RjZTZk9uVjNDempxbU1SX01MQ1JoMkQtTGtMcDRBcDJfY1R3NVZHeXFBbDJQeVFJa0tn?oc=5",
+      "date": "2026-12-28T15:00:15Z"
+    },
+    {
+      "source": "Google — Dólar Bolivia",
+      "title": "Dólar en Bolivia: así se cotiza este domingo el tipo de cambio oficial y paralelo - eju.tv",
+      "desc": "Dólar en Bolivia: así se cotiza este domingo el tipo de cambio oficial y paralelo&nbsp;&nbsp;eju.tv",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWDRHSXFUY0ZmUkFvaHBlWGE0c2dpcU9kUEw5bGZKaHZ1d1dIOG14UG90WnQ4OFFoT1J6dzA1OUFWV1hSZ0lwYUhObE54NmZlT01UWXNWQWxtSF8tSW1OMEFFWldrNTFDVEVTSDMtTEhmMVYtcUxxMjJJRWloUDByUzdRdW8wQVBLbGp4WFI2Q21jUEcwU3FuTm9LWXFOZ01oZTRBdGpWWQ?oc=5",
+      "date": "2026-12-27T13:47:54Z"
+    },
+    {
+      "source": "Google — FMI Bolivia",
+      "title": "El BCB recibe desembolso del FMI por $us 207, 2 millones; el dinero fortalecerá las reservas - Brújula Digital",
+      "desc": "El BCB recibe desembolso del FMI por $us 207, 2 millones; el dinero fortalecerá las reservas&nbsp;&nbsp;Brújula Digital",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONV9PSlBVT01nSTZWbDlXeS02RFJycDFkOU5iQ09ZNUNHX0REdlBuNFZkcHlYaEpDMmMxODRCQlJ3RWs4TXFuYmZGN0s2NGVjSThMU0hSOWFyb0lRY3lMeVcySUoyRTkzZWpmTng3NzBlQzdyM3FJYzNKaUhKaTJqamlEeVFRQ2hSdE93VzhWN0tnV1FyU3lzcE1IdGVXVmxrRGtQcWZGdHhUWW5SS2Y5UWJ2TXlSUXBBTGlhZW0zdHN4c0dTTGpCM1l6a3k5TXZSZy1iVXJGM2ZEci01WWw4?oc=5",
+      "date": "2026-12-22T14:41:00Z"
+    },
+    {
+      "source": "Google — FMI Bolivia",
+      "title": "FMI concluye revisión de programa de crédito para Bolivia y desembolsa USD 214 millones - DW.com",
+      "desc": "FMI concluye revisión de programa de crédito para Bolivia y desembolsa USD 214 millones&nbsp;&nbsp;DW.com",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcVRzXzNuYWRBZEplajV1RHh2bUFmbUVqYVA5MWhHNXJBSWJ5a2laTkFHejl2R3M0anNOYWhHeTZEM04zTWNyeUpiOE9la2toWkI3anpjSnU5SGtTUWRGRGNOZm5QYzZyU2w5YzhiVEV2X2RGVDNJUUxWbHJDcmh3U2RfbWQwTk1RZm9DSy1TR1JhMXBRVTV3YUhKMElwSXdnRXMwdUpzcEpIWlnSAasBQVVfeXFMTzg5VkoxQkFmV3VOWDk5WFp3M3VSNVlXMU5uS0pmQ0dsNUFWU2lXaV9rb0tUYk9jOGJxSjNmTlpZTk5FUFd6clNvcUFBRF9Kb3paMVZfRDUxXzVJR2pJMTNQLXVPV19PRXI5ZEFUaFVjTTNGOGR6bjJQcWExVVVzVDJmbm9KUklZaGFaNmNnTkhXZXJLNDdidHNQdEZXb0xCTWpFMEliWVVYamdn?oc=5",
+      "date": "2026-12-18T08:00:00Z"
     },
     {
       "source": "Google — USDT Bolivia",
@@ -163,39 +261,32 @@
       "date": "2026-12-17T08:00:00Z"
     },
     {
-      "source": "Google — USDT Bolivia",
-      "title": "Las 3 de criptomonedas para comprar en BOLIVIA hoy 🇧🇴 - Binance",
-      "desc": "Las 3 de criptomonedas para comprar en BOLIVIA hoy 🇧🇴&nbsp;&nbsp;Binance",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pQ2ltZ1lfcS1aalpMVE5kN1NZbUZ0Tk1RMUdLZUdieWVxZ3JTV0F0b2ZMSmhvODRwa3c1cDVYV2pHYmpxOFlDV092T0M1aWYtWUcxUmJHTUJQNnZjT0JSQ2htTFhRWkdh?oc=5",
-      "date": "2026-11-14T08:00:00Z"
+      "source": "Google — Dólar Bolivia",
+      "title": "Precio del dólar hoy en Bolivia: cotización de cierre del 11 de diciembre - Infobae",
+      "desc": "Precio del dólar hoy en Bolivia: cotización de cierre del 11 de diciembre&nbsp;&nbsp;Infobae",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT0JQa0d6Wm84TkhkVHhFc1BZNUswazhWN1FMMDF5aGpHUFFXT2tsNjl1b2RqV2ZJTFBHSXMyRW1rdTkyeGtMTXpaQjJoM0xkY1dSWTlXdFAtM2JoYTBxM09nSHVwWXlIaUE5VWEzMHFGMm01enpfZFBqVEpVMm95a1JUYzJCXzBaMVNidkFvbDN6Z0k3UUY3V1JpQXlMLWZKd1ZXSks0dlF6czJydnNMRFBudnV2elpJ0gHTAUFVX3lxTE5GR0kxVV9SZlJkdUgwX2xmOTE1S0JxTHY1Z1NsVmwwNTFLNmpiQXJZNExKUHZuNkIzaTR6aEV6blpsQjN6MHFQNGN2ZFhFdDRVRnBIdkNrSWtVZVM3bXZKeW1BN05TVEhNSDBoYjZnQ213MDlSY01UaWtMSUFlc1JETjlMUWlhdXJ2NWZRNFBkSGxRY19kR0lRSGZWZXlVUUdJRkw2NGQxb0doekxVTW9XUWluXzY4MU1nUHdHcy1RanBuaVJQYTFNcW93YU45eWJOeDA?oc=5",
+      "date": "2026-12-11T08:00:00Z"
     },
     {
-      "source": "Google — USDT Bolivia",
-      "title": "Bolivia considera añadir el USDT de Tether a su sistema nacional de pagos - CoinDesk",
-      "desc": "Bolivia considera añadir el USDT de Tether a su sistema nacional de pagos&nbsp;&nbsp;CoinDesk",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORHJicnJLbzU4b0dIOUxlZGRtUG1tVEhhT2dJNlc0SVR0cDZabFVTU1VlUF9UbGlpWER5VU4zMXBDdEFmbmZxX1FfSjlfYnRUaDd2U0p2RDNiTjhkZXhzOWRlbm1CdlBlbmFkWmpGWDdDUkVCMW5BLWZzcVpmYmZZOFE1MlUtaUFmT1ltNmFMRUxUcV9SY1QtZGV0ZHEwbmx1THRvSlp4QTk5aEFXSnNDVUxQVVpUdw?oc=5",
-      "date": "2026-07-13T07:00:00Z"
+      "source": "Google — FMI Bolivia",
+      "title": "El país recibirá nuevo desembolso del FMI entre diciembre y enero, según el BCB - La Razón Digital Bolivia",
+      "desc": "El país recibirá nuevo desembolso del FMI entre diciembre y enero, según el BCB&nbsp;&nbsp;La Razón Digital Bolivia",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObUVnUC1wYk1kZDgzdTJyOE1TMFZMMTBFMC05S2ZSNnEzR0dySkZubDNNR1VLRHlLa2haOWpMRS1jNHF6YnBIWnJXNnl5VXljYnJIZWpiTDVCSkxfVU8ydG41NGtzdS0wbXphUG9YS0hUU01ZNU5JZVdCUDFCZ0c0aExhcTlIZDFMTEtOcDgxNDJ0bC1hSV82eXdocndWV1JKOTN0TjZrcmFqVG10UzlkcHh4bzJwTURRRG9raVliNEJDUVkyaXNn?oc=5",
+      "date": "2026-12-09T08:00:00Z"
     },
     {
-      "source": "Google — USDT Bolivia",
-      "title": "Bolivia May Add USDT to National Payments, Why Not BTC? - TradingView",
-      "desc": "Bolivia May Add USDT to National Payments, Why Not BTC?&nbsp;&nbsp;TradingView",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSWlXbW5ScTExNjRlQ081bXc1aWFJTWJhVVVHdzZEYlRwOUZpNmstck9RQWRacDlaRXNnbjNoQVRHQ0MxeHRBcDUwbXlXN3UzUTlFYlhNdnRYRXBzdndqN29hdDdudXNmMXBaZ3JybmJ3Zi1aMWhYNWNhV2pGb2hFNllOekFIYmpxNHpPdU9pa2FoS0JBMkUxcktfTG9hU2dia19tSWhTR3Rlc0NrTlVTMFVR?oc=5",
-      "date": "2026-07-13T07:00:00Z"
-    },
-    {
-      "source": "Google — USDT Bolivia",
-      "title": "Bybit lanza \"BOB Advantage\": sin comisiones, un fondo de premios de 5.000 USDT y una nueva era para las criptomonedas en Bolivia - PR Newswire",
-      "desc": "Bybit lanza \"BOB Advantage\": sin comisiones, un fondo de premios de 5.000 USDT y una nueva era para las criptomonedas en Bolivia&nbsp;&nbsp;PR Newswire",
-      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPQkhibjJNeDdmVlFLVUlDS2pYbHhQQnN0ZE85ellqTDRmM09DNGo0d2JtcDM0bF9oZ2VjSDdVNm5PRWU2Skc4X2JVLUVMU0lIUkRTazE2Qm54eEFhaXRfcDY1bkhid2o1UGw0RXZOeTF2dy1RTnlWWDVDYm1jaDBoNWZlVUhoZlVFWVI4anF1UDQyaWR2REl4Z3JZRXlPbHk4UkdLWkdqVXFsc2ZRX3BxY1FXYm81Rnc3cy1NSk5Uc0RCbTlTcTJhc0U3YWlVS1M2Zm1qRXRZRUlqN2VMQXZGcU9sRHRKTEdVUDJXUXdIbDhKYTBoTzlLcC03aWdoRXBNcXNwOXM0d1BRNEFfR0d1UVBVRTlKR1ZjNzlR?oc=5",
-      "date": "2026-03-04T08:00:00Z"
+      "source": "Google — INE inflación",
+      "title": "El INE informa que cómo está la inflación hasta noviembre: revisa las cifras - Bolivia.com",
+      "desc": "El INE informa que cómo está la inflación hasta noviembre: revisa las cifras&nbsp;&nbsp;Bolivia.com",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa0ljaEpobVB4Vkhac29jTkJaYlVlRjFwNlp5MTFWQjRQSEJ5dkRpZm94bnRyZE1EdDFQUFdTcFNpeEpVUS1YMUR4UUV0NThEQVRNQVVPRHBFS25sajRXV3FnbjFuTF9CQ2dSNmM5TmN2VlQtbktDZG1iR3l5SEk5U2FISGlkS2RvTm5WMklUN09CQkRYdWJ5UDBiSV9wcW0xVW93QjNQUWx0X0g4Qm9yUXRldXZPT1Bw?oc=5",
+      "date": "2026-12-08T08:00:00Z"
     }
   ],
   "prediction": {
-    "buyTomorrow": 12.04,
-    "sellTomorrow": 12.09,
-    "changeBuy": 0.08,
-    "changeSell": 0.08,
+    "buyTomorrow": 12.01,
+    "sellTomorrow": 12.07,
+    "changeBuy": 0.07,
+    "changeSell": 0.05,
     "trend": "alza",
     "confidence": "alta",
     "basedOnDays": 7
@@ -4450,6 +4541,11 @@
       "date": "2026-12-31",
       "buy": 11.96,
       "sell": 12.01
+    },
+    {
+      "date": "2027-01-01",
+      "buy": 11.94,
+      "sell": 12.02
     }
   ]
 }
