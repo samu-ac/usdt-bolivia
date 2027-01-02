@@ -1,39 +1,39 @@
 {
-  "lastUpdated": "2027-01-02T00:59:41Z",
-  "displayDate": "viernes 1 de enero, 2027",
+  "lastUpdated": "2027-01-02T05:03:02Z",
+  "displayDate": "sabado 2 de enero, 2027",
   "binance": {
     "buy": 11.97,
-    "sell": 12.02,
+    "sell": 12.03,
     "available": true,
     "source": "binance_p2p"
   },
   "eldorado": {
-    "buy": 12.05,
-    "sell": 11.92,
+    "buy": 12.06,
+    "sell": 11.93,
     "available": true,
     "source": "api_dbb_eldorado"
   },
   "takenos": {
     "buy": 12.25,
-    "sell": 11.86,
+    "sell": 11.87,
     "available": true,
     "source": "api_dbb_takenos"
   },
   "wallbit": {
-    "buy": 12.18,
-    "sell": 11.83,
+    "buy": 12.19,
+    "sell": 11.84,
     "available": true,
     "source": "api_dbb_wallbit"
   },
   "airtm": {
-    "buy": 12.19,
+    "buy": 12.2,
     "sell": 11.59,
     "available": true,
     "source": "api_dbb_airtm"
   },
   "bybit": {
     "buy": 12.0,
-    "sell": 11.99,
+    "sell": 11.98,
     "available": true,
     "source": "api_dbb_bybit"
   },
@@ -47,11 +47,11 @@
     "officialBuy": 11.9,
     "officialSell": 11.9,
     "referentialBuy": 11.97,
-    "referentialSell": 12.02,
+    "referentialSell": 12.03,
     "vrdBuy": 9.79,
     "vrdSell": 10.0,
     "source": "api_dbb_officialRate",
-    "fetchedAt": "2027-01-02T00:59:34Z"
+    "fetchedAt": "2027-01-02T05:02:57Z"
   },
   "banks": [
     {
@@ -108,10 +108,17 @@
   "news": [
     {
       "source": "La Razón",
-      "title": "Economía prevé mantener estable el tipo de cambio durante 2027",
-      "desc": "El ministro anticipó que en enero de 2027 podrían conocerse nuevas noticias en el ámbito internacional relacionadas con la economía boliviana.\nThe post Economía prevé mantener estable el tipo de cambi…",
-      "link": "https://larazon.bo/economia-y-empresa/2027/01/01/economia-preve-mantener-estable-el-tipo-de-cambio-durante-2027/",
-      "date": "2027-01-01T23:51:54Z"
+      "title": "Hay duras críticas por la vigencia del PGE 2027 a través de un decreto",
+      "desc": "El presidente Rodrigo Paz puso en vigencia el presupuesto de Bs 335.139,8 millones sin que la Asamblea concluyera su tratamiento.\nThe post Hay duras críticas por la vigencia del PGE 2027 a través de u…",
+      "link": "https://larazon.bo/nacional/2027/01/02/hay-duras-criticas-por-la-vigencia-del-pge-2027-a-traves-de-un-decreto/",
+      "date": "2027-01-02T04:05:36Z"
+    },
+    {
+      "source": "La Razón",
+      "title": "Lamine Yamal está disponible para el derbi ante Espanyol",
+      "desc": "Al igual que Yamal, también podrían salir de inicio otros jugadores que salen de lesión, el defensor Eric García y el arquero Joan García.\nThe post Lamine Yamal está disponible para el derbi ante Espa…",
+      "link": "https://larazon.bo/marcas/2027/01/02/lamine-yamal-esta-disponible-para-el-derbi-ante-espanyol/",
+      "date": "2027-01-02T04:02:10Z"
     },
     {
       "source": "El Deber",
@@ -119,13 +126,6 @@
       "desc": "Nancy Rojas, de 58 años, había ganado el pasado 4 de octubre las elecciones municipales para la alcaldía de Sumbilca, distrito de la provincia de Huaral, situada en el norte de la región de Lima, dond…",
       "link": "https://eldeber.com.bo/mundo/alcaldesa-electa-peru-muere-horas-antes-asumir-cargo_1798845948",
       "date": "2027-01-01T23:25:48Z"
-    },
-    {
-      "source": "La Razón",
-      "title": "Hub de Viru Viru, cable Humboldt y corredores viales, entre las prioridades de 2027",
-      "desc": "Zamora señaló que la meta del Ministerio es generar mejores condiciones de infraestructura y servicio para los bolivianos. \nThe post Hub de Viru Viru, cable Humboldt y corredores viales, entre las pri…",
-      "link": "https://larazon.bo/economia-y-empresa/2027/01/01/hub-de-viru-viru-cable-humboldt-y-corredores-viales-entre-las-prioridades-de-2027/",
-      "date": "2027-01-01T22:08:47Z"
     },
     {
       "source": "El Deber",
@@ -156,13 +156,6 @@
       "date": "2027-01-01T12:43:43Z"
     },
     {
-      "source": "Google — Dólar Bolivia",
-      "title": "Dólar paralelo y oficial: así cotiza la divisa este viernes 1 de enero en Bolivia - Red Uno",
-      "desc": "Dólar paralelo y oficial: así cotiza la divisa este viernes 1 de enero en Bolivia&nbsp;&nbsp;Red Uno",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaXJiQmdIcnhNbnhoX2RBVkdxZU9LdGtvV0p6ZVpReFZFX2NZd3R3LTB2SmZrRmZLWFNnUzBPOTNpRWRjaGtEMFZaZlNQbkM1VEVyV2NkWFVKOFpoT1ExR3phVFlyOUZrS28tdFNQT1c1ZlB2QUZDR1RDUWhjRWIxekFCOFNfYUhJZFhjX3VBY2pENjViQ3hnNUlPQVNhR24zTmlfeTlOUEhaRFFuVl8wY2dZaUlENlVkRFhzNjF2eEVzM2JSWUlZUmd3?oc=5",
-      "date": "2027-01-01T12:08:27Z"
-    },
-    {
       "source": "Google — BCB reservas",
       "title": "BCB proyecta una inflación menor al 9% para el país durante este 2027 - Bolivia.com",
       "desc": "BCB proyecta una inflación menor al 9% para el país durante este 2027&nbsp;&nbsp;Bolivia.com",
@@ -189,6 +182,13 @@
       "desc": "Bolivia proyecta elevar reservas en dólares a $us 4.525 millones en 2027 y superar tras seis años al oro&nbsp;&nbsp;Visión 360",
       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPYUJsbDNWRElpTEdGTzBtbHdBbkxQZUppZFZPU3ZpajFfN215WXJlZEtzUDdsbXA3Qml3NEcxREp4SndLS1FZYzhYcFp6SFdBLXJPVi0wbXo4VGh0cjIwM1otVWJPQWRIME1FVE1pSnFvVXk0YVk5ZzdleHl5VzVKUGozdzJiZFVBOU0ySFpzTjZydDlIRGYzWFZiNUFpZFE0YVBpWGctc0F3ZFExSHlHSi13Yms2YnhqSkFpYVNfb1F6X0dSdXVjSDBFazF6TGE4VXJxcExhT0FKY1pkWTJCR2QyR2tCd2V60gHuAUFVX3lxTE50Q1NVMmVPY0ZjWWFvdlFtX2pnbjFjWTY2RWt0N0pjYllqOTdMOFE2VUJhOTJjT0hvWEFOc3Z4bUhqMVNFUmJfaXFEeFFVV1ZDYmJ2cVFHbS1YWERWUjhuQVRlVDdyaDNrNDE1UGZBblJ5REswM2F2aS1Ma0thSHlmQkc2Q0VTQzZFMlRBYUpyNl9BUTZDaGlkc0xYdGRGU1JLelVZT2tkZXdpOTFFVC1PcklRVHY0Uk9PUkVveU5sX3VqZENPWXh1NWNieUp4cGxkd1IydTN1R0Zna2ZnWWNTRGZ3TXh6STN4RVlqZFE?oc=5",
       "date": "2026-12-30T17:29:53Z"
+    },
+    {
+      "source": "Google — Dólar Bolivia",
+      "title": "Dólar en Bolivia: el tipo de cambio oficial aumenta y el paralelo registra una nueva cotización - Red Uno",
+      "desc": "Dólar en Bolivia: el tipo de cambio oficial aumenta y el paralelo registra una nueva cotización&nbsp;&nbsp;Red Uno",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNWjU1U3FxVDdCdlgzODNVMm8xWFB5Mnl3Q0JIRlFhYjVaSVFPRDVCX0JyNS1zS01tei16WWhWa3h5YmxYek9nZjVJRGZpbHRLRHhQOTI2YS1FclBSWXRUa185ZW1FSDJNSlRRbzFYQXF2Q0pkSW5MTkNLM0lqZm9xQkI0SGxlak4xVXo3eU1mXzMwLThITjVaRkhjMHVoTnEtQzNYbzFGNGdjMXRKZlBRaW1ONTRUVWZ4WTB4aTJsRThmTVVDUWZXejlpOWhCSlZMb2R0TU9rbkpJS1lN?oc=5",
+      "date": "2026-12-30T11:13:07Z"
     },
     {
       "source": "Google — Dólar Bolivia",
@@ -283,10 +283,10 @@
     }
   ],
   "prediction": {
-    "buyTomorrow": 12.03,
-    "sellTomorrow": 12.07,
-    "changeBuy": 0.06,
-    "changeSell": 0.05,
+    "buyTomorrow": 12.01,
+    "sellTomorrow": 12.06,
+    "changeBuy": 0.04,
+    "changeSell": 0.03,
     "trend": "alza",
     "confidence": "alta",
     "basedOnDays": 7
@@ -4546,6 +4546,11 @@
       "date": "2027-01-01",
       "buy": 11.97,
       "sell": 12.02
+    },
+    {
+      "date": "2027-01-02",
+      "buy": 11.97,
+      "sell": 12.03
     }
   ]
 }
