@@ -1,27 +1,27 @@
 {
-  "lastUpdated": "2027-01-01T19:14:20Z",
+  "lastUpdated": "2027-01-02T00:59:41Z",
   "displayDate": "viernes 1 de enero, 2027",
   "binance": {
-    "buy": 11.96,
+    "buy": 11.97,
     "sell": 12.02,
     "available": true,
     "source": "binance_p2p"
   },
   "eldorado": {
-    "buy": 12.03,
+    "buy": 12.05,
     "sell": 11.92,
     "available": true,
     "source": "api_dbb_eldorado"
   },
   "takenos": {
     "buy": 12.25,
-    "sell": 11.85,
+    "sell": 11.86,
     "available": true,
     "source": "api_dbb_takenos"
   },
   "wallbit": {
-    "buy": 12.17,
-    "sell": 11.82,
+    "buy": 12.18,
+    "sell": 11.83,
     "available": true,
     "source": "api_dbb_wallbit"
   },
@@ -33,25 +33,25 @@
   },
   "bybit": {
     "buy": 12.0,
-    "sell": 11.97,
+    "sell": 11.99,
     "available": true,
     "source": "api_dbb_bybit"
   },
   "saldoar": {
     "buy": 12.11,
-    "sell": 11.8,
+    "sell": 11.78,
     "available": true,
     "source": "api_dbb_saldoar"
   },
   "bcb": {
     "officialBuy": 11.9,
     "officialSell": 11.9,
-    "referentialBuy": 11.96,
+    "referentialBuy": 11.97,
     "referentialSell": 12.02,
     "vrdBuy": 9.79,
     "vrdSell": 10.0,
     "source": "api_dbb_officialRate",
-    "fetchedAt": "2027-01-01T19:14:13Z"
+    "fetchedAt": "2027-01-02T00:59:34Z"
   },
   "banks": [
     {
@@ -107,60 +107,46 @@
   ],
   "news": [
     {
-      "source": "El Deber",
-      "title": "La banca cuestiona la orden de la ASFI de capitalizar el 100% de sus ganancias de 2026",
-      "desc": "Asoban advierte que la medida puede desincentivar la inversión privada y debilitar la confianza en las reglas del país, mientras que Asofin cuestiona que se aplique por igual a todos los bancos y que …",
-      "link": "https://eldeber.com.bo/economia/banca-cuestiona-orden-asfi-capitalizar-100-ganancias-2026_1798827585",
-      "date": "2027-01-01T18:19:45Z"
-    },
-    {
       "source": "La Razón",
-      "title": "Potosí: Ecoparque Encantado de Tupiza bajo amenaza de la minería aurífera",
-      "desc": "En el municipio se habrían identificado ocho empresas dedicadas a la explotación aurífera, dos presentarían observaciones.\nThe post Potosí: Ecoparque Encantado de Tupiza bajo amenaza de la minería aur…",
-      "link": "https://larazon.bo/sociedad/2027/01/01/potosi-ecoparque-encantado-de-tupiza-bajo-amenaza-de-la-mineria-aurifera/",
-      "date": "2027-01-01T18:15:18Z"
-    },
-    {
-      "source": "La Razón",
-      "title": "Fiscalía activa búsqueda de exfiscal Guzmán por el caso Maletas",
-      "desc": "El Ministerio Público instruyó a la Policía ejecutar acciones para dar con su paradero. La exfuncionaria es investigada por su presunta vinculación con el ingreso irregular de 32 maletas al país.\nThe …",
-      "link": "https://larazon.bo/nacional/2027/01/01/fiscalia-activa-busqueda-de-exfiscal-guzman-por-el-caso-maletas/",
-      "date": "2027-01-01T18:08:02Z"
+      "title": "Economía prevé mantener estable el tipo de cambio durante 2027",
+      "desc": "El ministro anticipó que en enero de 2027 podrían conocerse nuevas noticias en el ámbito internacional relacionadas con la economía boliviana.\nThe post Economía prevé mantener estable el tipo de cambi…",
+      "link": "https://larazon.bo/economia-y-empresa/2027/01/01/economia-preve-mantener-estable-el-tipo-de-cambio-durante-2027/",
+      "date": "2027-01-01T23:51:54Z"
     },
     {
       "source": "El Deber",
-      "title": "Ministerio Público requiere dar con el paradero de la exfiscal Delmy Guzmán vinculada al caso maletas",
-      "desc": "Es buscada tras la caída del ex fiscal general Roger Mariaca",
-      "link": "https://eldeber.com.bo/santa-cruz/ministerio-publico-requiere-dar-paradero-exfiscal-delmy-guzman-vinculada-caso-maletas_1798823297",
-      "date": "2027-01-01T17:08:17Z"
+      "title": "Una alcaldesa electa en Perú muere horas antes de asumir el cargo",
+      "desc": "Nancy Rojas, de 58 años, había ganado el pasado 4 de octubre las elecciones municipales para la alcaldía de Sumbilca, distrito de la provincia de Huaral, situada en el norte de la región de Lima, dond…",
+      "link": "https://eldeber.com.bo/mundo/alcaldesa-electa-peru-muere-horas-antes-asumir-cargo_1798845948",
+      "date": "2027-01-01T23:25:48Z"
     },
     {
       "source": "La Razón",
-      "title": "Dockweiler: Arias fue aprehendido por el caso EDMME con un daño económico de Bs 65 MM",
-      "desc": "La autoridad explicó que durante la administración de Arias se hicieron contrataciones a terceros sin presupuesto, estudios ni proyectos.\nThe post Dockweiler: Arias fue aprehendido por el caso EDMME c…",
-      "link": "https://larazon.bo/ciudades/2027/01/01/dockweiler-arias-fue-aprehendido-por-el-caso-edmme-con-un-dano-economico-de-bs-65-mm/",
-      "date": "2027-01-01T16:53:25Z"
-    },
-    {
-      "source": "La Razón",
-      "title": "Comcipo convoca a consejo consultivo y plantea un paro en Potosí",
-      "desc": "El Comité Cívico Potosinista denuncia discriminación del Gobierno y exige atención a proyectos de infraestructura, agua y demandas vinculadas al litio y las regalías.\nThe post Comcipo convoca a consej…",
-      "link": "https://larazon.bo/nacional/2027/01/01/comcipo-convoca-a-consejo-consultivo-y-plantea-un-paro-en-potosi/",
-      "date": "2027-01-01T16:48:51Z"
+      "title": "Hub de Viru Viru, cable Humboldt y corredores viales, entre las prioridades de 2027",
+      "desc": "Zamora señaló que la meta del Ministerio es generar mejores condiciones de infraestructura y servicio para los bolivianos. \nThe post Hub de Viru Viru, cable Humboldt y corredores viales, entre las pri…",
+      "link": "https://larazon.bo/economia-y-empresa/2027/01/01/hub-de-viru-viru-cable-humboldt-y-corredores-viales-entre-las-prioridades-de-2027/",
+      "date": "2027-01-01T22:08:47Z"
     },
     {
       "source": "El Deber",
-      "title": "Perú cierra el 2026 con una inflación de 7,10 %, la más alta desde 2022",
-      "desc": "De acuerdo a los datos difundidos este viernes por el Instituto Nacional de Estadística e Informática (INEI), la inflación en la capital Lima, donde vive un tercio de la población del país, fue todaví…",
-      "link": "https://eldeber.com.bo/mundo/peru-cierra-2026-inflacion-7-10-alta-2022_1798817922",
-      "date": "2027-01-01T15:38:42Z"
+      "title": "Sin Gery Vargas y con Jordy Alemán, la FIFA dio a conocer la lista de árbitros bolivianos para 2027",
+      "desc": "La nómina internacional presenta ocho novedades para esta temporada y mantiene al cuestionado árbitro tarijeño, quien afronta un proceso disciplinario.",
+      "link": "https://eldeber.com.bo/deportes/gery-vargas-jordy-aleman-fifa-dio-conocer-lista-arbitros-bolivianos-2027_1798838554",
+      "date": "2027-01-01T21:22:34Z"
     },
     {
       "source": "El Deber",
-      "title": "Este sábado arranca la agenda carnavalera en el centro cruceño",
-      "desc": "El recorrido comenzará en la calle Ingavi, continuará por la calle 24 de Septiembre y concluirá en la plaza del Estudiante, donde se realizará una verbena popular y la proclamación oficial de Ana Fabi…",
-      "link": "https://eldeber.com.bo/santa-cruz/este-sabado-arranca-agenda-carnavalera-centro-cruceno_1798815223",
-      "date": "2027-01-01T14:53:43Z"
+      "title": "Fuga de gas provoca incendio en un restaurante y afecta a tres habitaciones aledañas",
+      "desc": "Tres unidades de bomberos atendieron la emergencia y tras más de tres horas de trabajo, controlaron el fuego. Un restaurante y tres habitaciones en un inmueble, fueron afectadas",
+      "link": "https://eldeber.com.bo/santa-cruz/fuga-gas-provoca-incendio-restaurante-afecta-tres-habitaciones-aledanas_1798838067",
+      "date": "2027-01-01T21:16:37Z"
+    },
+    {
+      "source": "El Deber",
+      "title": "Nabil Nacif recibió una propuesta de Blooming, pero Oriente tiene la prioridad",
+      "desc": "Desde el entorno del delantero confirmaron el acercamiento de la Academia cruceña. Sin embargo, su prioridad es renovar su vínculo con el club refinero para la temporada 2027.",
+      "link": "https://eldeber.com.bo/deportes/nabil-nacif-recibio-propuesta-blooming-oriente-tiene-prioridad_1798834195",
+      "date": "2027-01-01T20:09:55Z"
     },
     {
       "source": "Google — BCB reservas",
@@ -208,7 +194,7 @@
       "source": "Google — Dólar Bolivia",
       "title": "Tipo de cambio oficial del BCB sube a Bs 11,69 hoy - La Patria Bolivia",
       "desc": "Tipo de cambio oficial del BCB sube a Bs 11,69 hoy&nbsp;&nbsp;La Patria Bolivia",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ194eUtuYWpGTnk0SWJNOEwyVGVKTHhkV2gtR1QtZmY2TXhiY2pGT3Zlb3c4bUNSX1dBMTlPcmFLRkc2NlNyb3A4SkVvbGZ5UUFQbEJpSmtaSG9GZVBybHdDRzk1elhYd1FQN1ZpMldWNm9FdkFNdlBiVVZaWDJVT243aWtfcnl5?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5FbnVPN3F4NUlYMFppUUFBX0NMTUNUOGtBVV9wUGZaenZYWl84RU5kdGJJb2NJWHM0dXlWaGg3elZUNnIwQVFfaFdQM2lpU2FRSnROeGt5Unh4blMyTlpFc0VxT3ZITGI4SmozSzM1dVJ2V3M?oc=5",
       "date": "2026-12-29T16:54:10Z"
     },
     {
@@ -231,13 +217,6 @@
       "desc": "Dólar en Bolivia: así se cotiza este domingo el tipo de cambio oficial y paralelo&nbsp;&nbsp;eju.tv",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWDRHSXFUY0ZmUkFvaHBlWGE0c2dpcU9kUEw5bGZKaHZ1d1dIOG14UG90WnQ4OFFoT1J6dzA1OUFWV1hSZ0lwYUhObE54NmZlT01UWXNWQWxtSF8tSW1OMEFFWldrNTFDVEVTSDMtTEhmMVYtcUxxMjJJRWloUDByUzdRdW8wQVBLbGp4WFI2Q21jUEcwU3FuTm9LWXFOZ01oZTRBdGpWWQ?oc=5",
       "date": "2026-12-27T13:47:54Z"
-    },
-    {
-      "source": "Google — FMI Bolivia",
-      "title": "El BCB recibe desembolso del FMI por $us 207, 2 millones; el dinero fortalecerá las reservas - Brújula Digital",
-      "desc": "El BCB recibe desembolso del FMI por $us 207, 2 millones; el dinero fortalecerá las reservas&nbsp;&nbsp;Brújula Digital",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONV9PSlBVT01nSTZWbDlXeS02RFJycDFkOU5iQ09ZNUNHX0REdlBuNFZkcHlYaEpDMmMxODRCQlJ3RWs4TXFuYmZGN0s2NGVjSThMU0hSOWFyb0lRY3lMeVcySUoyRTkzZWpmTng3NzBlQzdyM3FJYzNKaUhKaTJqamlEeVFRQ2hSdE93VzhWN0tnV1FyU3lzcE1IdGVXVmxrRGtQcWZGdHhUWW5SS2Y5UWJ2TXlSUXBBTGlhZW0zdHN4c0dTTGpCM1l6a3k5TXZSZy1iVXJGM2ZEci01WWw4?oc=5",
-      "date": "2026-12-22T08:00:00Z"
     },
     {
       "source": "Google — FMI Bolivia",
@@ -280,12 +259,33 @@
       "desc": "Bolivia reduce su riesgo país más de 58% y busca inversiones&nbsp;&nbsp;Rumbo Minero",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcXB1bEc0Q0h3YkpQZ1BIRklWTllsTGlRcGh2SG5HUUdJSlpMU2xyZXM0Tlc2ODZNTlNMVzJUaDU5NFIwVlBGbUdSVGJVVnA2R3FvNVc5cmM4TzF3eE43SmVvR0pGOEt0X3ZEdmtxM3pqRXhRZF9STWFpMEJzamJUTWU2RnUtWkpWaV9xczNTQ1BJcE9adlFodi1xeUM?oc=5",
       "date": "2026-11-23T08:00:00Z"
+    },
+    {
+      "source": "Google — Economía Bolivia",
+      "title": "BOLIVIA REDUCE LA INFLACIÓN, MULTIPLICA SUS RESERVAS Y RECUPERA CONFIANZA INTERNACIONAL EN EL PRIMER AÑO DEL GOBIERNO DE RODRIGO PAZ - MEFP",
+      "desc": "BOLIVIA REDUCE LA INFLACIÓN, MULTIPLICA SUS RESERVAS Y RECUPERA CONFIANZA INTERNACIONAL EN EL PRIMER AÑO DEL GOBIERNO DE RODRIGO PAZ&nbsp;&nbsp;MEFP",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwZEVWZmRzVERvUzZKTzFGZUlIS0swOU5URHVUV3dLOHNPOVhDWWlfQ3lYZjM0c1dmUHNVcjNHQURUSjVpZ2E2d1V4R1N5ZWFNOUZsRDBfdmVsc3M?oc=5",
+      "date": "2026-11-20T08:00:00Z"
+    },
+    {
+      "source": "Google — USDT Bolivia",
+      "title": "Las 3 de criptomonedas para comprar en BOLIVIA hoy 🇧🇴 - Binance",
+      "desc": "Las 3 de criptomonedas para comprar en BOLIVIA hoy 🇧🇴&nbsp;&nbsp;Binance",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pQ2ltZ1lfcS1aalpMVE5kN1NZbUZ0Tk1RMUdLZUdieWVxZ3JTV0F0b2ZMSmhvODRwa3c1cDVYV2pHYmpxOFlDV092T0M1aWYtWUcxUmJHTUJQNnZjT0JSQ2htTFhRWkdh?oc=5",
+      "date": "2026-11-14T08:00:00Z"
+    },
+    {
+      "source": "Google — Economía Bolivia",
+      "title": "Latinoamérica alcanza su mayor crecimiento en inclusión financiera: ¿Bolivia? - Bolivia.com",
+      "desc": "Latinoamérica alcanza su mayor crecimiento en inclusión financiera: ¿Bolivia?&nbsp;&nbsp;Bolivia.com",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQOG9jR3Zpd2wxN0ZLMjEyc2kzdC1CR1cxWTJGTFVDelFQVTJPOTNtSzJtTlF0MmFwMUF2d244c093YjkwRmdFLXNGN3NIMF9wXzFmeFRFN3hEdVhaRzNTLWthczdQT2dWdGI3ajdpQUlDa2J5RXJJeDVZLXR2bmdFVmFNaTB6OEJZMzg4eWp3YzYtal8xQjdqWW9GR0NkcTFKZDJyNDRWLTFGaHlkeDNsTzhqdHd4eVFBeU9kNDgxaFcxbGVmYTRZRWxqSGJ2aVVFVWcxd3ZuVQ?oc=5",
+      "date": "2026-10-20T07:00:00Z"
     }
   ],
   "prediction": {
     "buyTomorrow": 12.03,
     "sellTomorrow": 12.07,
-    "changeBuy": 0.07,
+    "changeBuy": 0.06,
     "changeSell": 0.05,
     "trend": "alza",
     "confidence": "alta",
@@ -4544,7 +4544,7 @@
     },
     {
       "date": "2027-01-01",
-      "buy": 11.96,
+      "buy": 11.97,
       "sell": 12.02
     }
   ]
